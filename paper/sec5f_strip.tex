@@ -1,0 +1,62 @@
+
+\subsection{\texorpdfstring{The exponents $p_0 \le p < 3 - \sqrt3$}{The exponents p0 <= p < 3 - sqrt3}}\label{sec:strip}
+By Theorem~\ref{thm:Cstar}, for $p_c \le p < 2$ (where $\lambda_{\mathrm{loc}} = 1$) the bound is sharp at $\lambda \in (0,1)$ exactly when
+$h(\lambda, p) \ge 0$. We prove that $h(\lambda,p)>0$ for every $\lambda \in (0, 1)$ when $p_0 \le p < 3 - \sqrt3$.
+
+Put $\delta = 1 - \lambda$ and $\rho = 1 - s\delta$ with $s \in (0,1)$. The exact relations in the proof of
+Proposition~\ref{prop:F} give $Q(\rho) = s(1-s)\delta^2$ and $h = \delta \min_{0<s<1} g(\delta, s)$, where
+\[ g(\delta, s) := \frac{Z_1(\delta) + s\,\psi_p(s\delta)}{(s(1-s))^q} - k(\delta), \qquad Z_1 := \frac{C^p - 1}{\delta}, \]
+\[ \psi_p(x) := \frac{1 - (1-x)^p}{x}, \qquad k := \frac{K}{\delta} = 2C s_0^{p-2} c_0^{1-q}(C^2 + \lambda)^{q-1}, \]
+and $C = C(\delta)$ is the root near $1$ of $s_0 C^2 - \delta C - s_0(1 - \delta) = 0$; the identity
+\[ Z_1 = \frac{C^p - 1}{C - 1}\cdot\frac{C - s_0}{s_0(C+1)} \]
+involves no division by $\delta$. All of these are real-analytic near $\delta=0$. Lemma~\ref{lem:J} also uses these functions for $\delta<0$, through their analytic continuations; there $C(\delta)$ is still the root near $1$, not $\GK_p(1-\delta)$. At $\delta = 0$,
+$g(0, s) = p(A + s)/(s(1-s))^q - 2^q s_0^{p-2} c_0^{1-q}$, whose minimum over $s$ is $\Omega(p)$, attained only at $s_*$.
+
+\begin{lemma}{The involution $\lambda \mapsto 1/\lambda$}{J}
+Let $\delta^\sharp = -\delta/(1-\delta)$ (so $1 - \delta^\sharp = 1/\lambda$), $s^\sharp = s(1-\delta)/(1 - s\delta)$ and $\Theta(\delta) = (1-\delta)^{q-1}C(\delta)^p$. Then
+$C(\delta)C(\delta^\sharp) = 1$ and $g(\delta, s) = \Theta(\delta)\,g(\delta^\sharp, s^\sharp)$. Consequently, in the coordinates $\lambda = e^{-\eta}$, $\rho = e^{-\sigma\eta}$,
+the function $\Xi(\eta, \sigma) := g/V$, $V := e^{(1-q)\eta/2}C^{p/2}$, is even in $\eta$ for each $\sigma \in (0,1)$.
+\end{lemma}
+\begin{proof}
+The number $D := 1/C(\delta^\sharp)$ solves $s_0 D^2 - \delta D - s_0(1-\delta) = 0$ (divide the equation of $C(\delta^\sharp)$ by $C(\delta^\sharp)^2$ and multiply by
+$1 - \delta$, using $\delta^\sharp(1-\delta) = -\delta$); the other root is negative, so $D = C(\delta)$. Next, $1 - s^\sharp\delta^\sharp = 1/\rho$,
+$s^\sharp(1-s^\sharp) = \lambda s(1-s)/\rho^2$ and $\delta = -\lambda\delta^\sharp$, so $C^p - \rho^p = -C^p\rho^p\big(C(\delta^\sharp)^p - (1/\rho)^p\big)$ and
+the powers of $\rho$ cancel ($p = 2q$): the first term of $g$ is $\Theta(\delta)$ times its value at $(\delta^\sharp, s^\sharp)$. Also
+$C(\delta^\sharp)^2 + 1/\lambda = (C^2 + \lambda)/(C^2\lambda)$ gives $k(\delta) = C^{2q}\lambda^{q-1}k(\delta^\sharp) = \Theta(\delta)\,k(\delta^\sharp)$.
+In the coordinates $(\eta, \sigma)$ the involution is $(\eta, \sigma) \mapsto (-\eta, \sigma)$ and $\Theta(\delta) = V(\eta)/V(-\eta)$, so
+$\Xi$ is even.
+\end{proof}
+
+\begin{proposition}{The remaining exponent strip}{strip}
+Let $p_0 \le p \le 1.268$ and $0 < \lambda < 1$. Then $h(\lambda, p) > 0$. Hence $\|\Pp + \lambda\Pm\|_p = \GK_p(\lambda)$ for every real
+$\lambda$ when $p_0 \le p < 3 - \sqrt3$.
+\end{proposition}
+\begin{proof}
+By Proposition~\ref{prop:F}, $\Omega < 0$ on $(1, 1.2336025]$; interval arithmetic gives $\Omega' > 0$ on
+$[1.2336025,1.2336027]$ and $\Omega>0$ on $[1.2336027,1.268]$, with the computational record in Appendix~\ref{app:certificates}. Hence $p_0$ is the only zero of $\Omega$ in $(1,1.268]$, and $\Omega\ge0$ on $[p_0,1.268]$.
+
+\emph{Case 1: $p \in [p_0, 1.2341027]$, $0 < \delta \le 0.05$.} At $p=p_0$, $\delta=0$ and $s=s_*$, the limiting minimum is $\Omega(p_0)=0$, so $g$ has no positive lower bound near this point, and we expand in $\eta$ instead. By Lemma~\ref{lem:J}, $\partial_\eta\Xi(0, \sigma) = \partial_\eta^3\Xi(0, \sigma) = 0$, so for
+$0 < \eta \le \eta_1 := -\log 0.95$,
+\[ \Xi(\eta, \sigma) = \Xi(0, \sigma) + e_2(\sigma)\eta^2 + c_4(\xi, \sigma)\eta^4, \qquad \xi \in (0, \eta). \]
+Here $e_2(\sigma)=\tfrac12\partial_\eta^2\Xi(0,\sigma)$ and $c_4=\tfrac1{24}\partial_\eta^4\Xi$. Near $(p_0,s_*)$, where $\Xi(0,\sigma)$ is close to $0$, positivity must come from the term $e_2(\sigma)\eta^2$.
+
+Also $\Xi(0, \sigma) = g(0, \sigma) \ge \Omega(p) \ge 0$. With $\tau_4 := \eta_1^2 \sup_{[0, \eta_1]}|c_4|$, every $(\sigma, p)$ cell
+satisfies either $e_2 > \tau_4$ (then $\Xi > \Xi(0,\sigma) \ge 0$) or $\Xi(0,\sigma) > \eta_1^2(\max(0, -e_2) + \tau_4)$ (then $\Xi > 0$).
+The quotients are evaluated without division by $\eta$ through the entire function
+$E(z) = (1 - e^{-z})/z$: $\delta = \eta E(\eta)$, $s = \sigma E(\sigma\eta)/E(\eta)$,
+$1 - s = e^{-\sigma\eta}(1-\sigma)E((1-\sigma)\eta)/E(\eta)$, $s\psi_p(s\delta) = p\sigma E(p\sigma\eta)/E(\eta)$,
+$(C^p - 1)/(C - 1) = p\,E(-pL)/E(-L)$ with $L = \log C$.
+The bound $\tau_4$ comes from power series centered on subintervals of $[0, \eta_1]$, and $e_2$, $\Xi(0,\sigma)$ from the
+series at $\eta = 0$ ($\sigma \in [0.045, 0.95]$, which covers $s \in [0.05, 0.95]$ since
+$sE(\eta)\le\sigma\le s$). Indeed, $\sigma=-\log(1-s\delta)/\eta\ge s\delta/\eta=sE(\eta)$ by $-\log(1-x)\ge x$, whereas concavity gives $\log(1-s\delta)\ge s\log(1-\delta)=-s\eta$, hence $\sigma\le s$. After bisection one of the two alternatives holds on every final cell, with $\tau_4\le0.0191$; Appendix~\ref{app:certificates} gives the numbers of cells.
+Near the ends $s \le 0.05$ and $s \ge 0.95$ we have $g \ge Z_1/0.05^q - k$ and
+$g \ge (Z_1 + 0.95)/0.05^q - k$, respectively (as $\psi_p \ge 1$), and interval arithmetic shows that, for $(p,\delta)$ in the range of Case~1, these lower bounds exceed $0.2920$ and $6.320$.
+
+\emph{Case 2: $\delta \ge 0.05$ or $p \ge 1.2341027$.} Here we use interval arithmetic on boxes in $(p, \delta, s)$, with the same treatment of
+the ends in $s$ and of $\delta = 0$ (the binomial series of $((1+v)^p - 1)/v$ with a rigorous tail); the value $\delta = 1$ ($\lambda = 0$)
+is included in the boxes. A mean-value form proves $g>0$ on boxes with $0.05\le s\le0.95$, and the bounds at the ends in $s$ prove it on rectangles in $(p,\delta)$ for $s\le0.05$ and $s\ge0.95$.
+The repository~\cite{Support} also contains independent programs that check these inequalities.
+
+For $p_0\le p<3-\sqrt3$ we have $p>p_c$, so $\lambda_{\mathrm{loc}}=1$ and Theorem~\ref{thm:Cstar} turns $h>0$ into equality for $0<\lambda<1$.
+For $\lambda\in[-1,0]$ use Theorem~\ref{thm:C1}; $\lambda=1$ is trivial, and $|\lambda|>1$ follows from reciprocal symmetry. So the bound is sharp for every real ratio when $p_0\le p<3-\sqrt3$.
+\end{proof}

@@ -1,0 +1,19 @@
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsthm}
+\usepackage{geometry}
+\setlength{\emergencystretch}{3em}
+\theoremstyle{plain}
+\newtheorem{journaltheorem}{Theorem}[section]
+\newtheorem{journallemma}[journaltheorem]{Lemma}
+\newtheorem{journalproposition}[journaltheorem]{Proposition}
+\newtheorem{journalcorollary}[journaltheorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{journaldefinition}[journaltheorem]{Definition}
+\newenvironment{theorem}[2]{\begin{journaltheorem}[#1]\label{thm:#2}}{\end{journaltheorem}}
+\newenvironment{lemma}[2]{\begin{journallemma}[#1]\label{lem:#2}}{\end{journallemma}}
+\newenvironment{proposition}[2]{\begin{journalproposition}[#1]\label{prop:#2}}{\end{journalproposition}}
+\newenvironment{corollary}[2]{\begin{journalcorollary}[#1]\label{cor:#2}}{\end{journalcorollary}}
+\newenvironment{definition}[2]{\begin{journaldefinition}[#1]\label{def:#2}}{\end{journaldefinition}}
+\newenvironment{remark}[1][Remark]{\par\smallskip\noindent\textit{#1.}\ }{\par\smallskip}
+

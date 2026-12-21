@@ -1,0 +1,32 @@
+\section{Interval-arithmetic verifications}\label{app:certificates}
+This appendix records the interval calculations used in the proof of Theorem~\ref{thm:classification} and lists their domains in Table~\ref{tab:verification}. The interval calculations use outward-rounded real balls. Let $f$ be an explicitly defined real function. If the enclosure of $f$ on a box $B$ lies in $(0,\infty)$, then $f>0$ on $B$. Boxes on which the enclosure does not give the required sign are bisected, and a calculation succeeds only when every box is certified. Removable quotients are evaluated by the power series and mean-value formulas described in the corresponding proofs, with rigorous remainder bounds. In the calculations of Table~\ref{tab:verification}, floating-point optimization is used only to propose rational test points for the positive-axis test; those points are then checked by interval arithmetic.
+
+The symbols $h,g,\delta,s$ refer to the rescaled positive-axis formulas in Proposition~\ref{prop:edge} and Section~\ref{sec:strip}; the two formulas for $g$ coincide (in Section~\ref{sec:strip} the argument $p$ is suppressed). For case~(c) of the proof of Proposition~\ref{prop:edge} put $s_f=1371/5000$ and $g_f(p,\delta)=g(\delta,p,s_f)$. Write $p_0^-=1.2336025$, $p_0^+=1.2336027$ and $p_1=1.2341027$.
+
+\begin{table}[ht]
+\centering\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.15\textwidth}>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.31\textwidth}>{\raggedright\arraybackslash}p{0.17\textwidth}}
+\toprule
+Quantity & Domain & Verified conclusion & Precision; size \\
+\midrule
+$\Omega$ (Prop.~\ref{prop:F}) & $p\in[1.001,p_0^-]$ & $\Omega<0$ & 120 bits; 141 cells \\
+$\Omega',\Omega$ (Prop.~\ref{prop:strip}) & $p\in[p_0^-,p_0^+]$, respectively $[p_0^+,1.268]$ & $\Omega'>0$, respectively $\Omega>0$ & 120 bits; 1 cell and 35 cells \\
+$\mathcal F,\mathcal F'$ (Lemma~\ref{lem:Pc}) & $p\in[1.000001,1.2134]$, $[1.2136,1.5]$ and $[1.2134,1.2136]$ & $\mathcal F>0$, $\mathcal F<0$ and $\mathcal F'<0$, respectively & 192 bits; 12 cells, 13 cells and 1 cell \\
+Root of $\mathcal F$ (Lemma~\ref{lem:Pc}) & the two points $1.213490304$ and $1.213490305$ & $\mathcal F(1.213490304)>0>\mathcal F(1.213490305)$ & 192 bits; 2 points \\
+$h(\lambda_{\mathrm{loc}}(p),p)$ (Prop.~\ref{prop:edge}) & $p\in[1.000001,1.2134]$ & $(C^p-\rho^p)/(\vartheta(1-\vartheta))^q-K<0$ at $\lambda=\lambda_{\mathrm{loc}}(p)$, $\rho=\lambda+\vartheta(1-\lambda)$, one rational $\vartheta$ per cell; hence $h(\lambda_{\mathrm{loc}}(p),p)<0$ by \eqref{eq:edgeaxis} & 192 bits; 17785 cells \\
+$g_f$ (Prop.~\ref{prop:edge}) & $(p,\delta)\in[1.2134,1.2134904]\times[0,0.03]$ & the removable extension of $g_f$ is negative & 160 bits; 1023 cells \\
+$T$ (Prop.~\ref{prop:edge}) & $p\in[1.2134,1.2134904]$ & $T(p)\le0.015^2$ & 160 bits; 200 cells \\
+$g$, Case~1 (Prop.~\ref{prop:strip}) & $p\in[p_0^-,p_1]$, $0<\delta\le0.05$, $0<s<1$ & $e_2>\tau_4$ or $\Xi(0,\sigma)>\eta_1^2(\max(0,-e_2)+\tau_4)$ on every cell; tail bounds $>0.2920$ and $>6.320$ & 128 bits; 2729 final cells (1929 by the first alternative, 800 by the second), 64 coefficient subintervals \\
+$g$, Case~2 (Prop.~\ref{prop:strip}) & $[p_0^-,1.268]\times[0.05,1]\ \cup\ [p_1,1.268]\times[0,0.05]$ in $(p,\delta)$ & $g>0$ for every $0<s<1$ & 120 bits; 13168 mean-value boxes and 714 tail rectangles \\
+\bottomrule
+\end{tabular}
+\caption{Interval domains used in the proof. All decimal endpoints are exact rational numbers, and $1.000001=1+10^{-6}$. The domains of Cases~1 and~2 of Proposition~\ref{prop:strip} share boundary segments and together cover the required region. Here $p_0^-=1.2336025$, $p_0^+=1.2336027$ and $p_1=1.2341027$.}\label{tab:verification}
+\end{table}
+
+For $1.2134\le p<p_c$ the rows for $g_f$ and $T$ combine as in case~(c) of the proof of Proposition~\ref{prop:edge}: $0<\delta_{\mathrm{loc}}(p)=1-\lambda_{\mathrm{loc}}(p)\le0.03$, so
+$h(\lambda_{\mathrm{loc}}(p),p)\le\delta_{\mathrm{loc}}(p)g_f(p,\delta_{\mathrm{loc}}(p))<0$.
+
+The ends of the ranges are treated analytically: Proposition~\ref{prop:F} covers $1<p\le1.001$ for $\Omega<0$, Lemma~\ref{lem:Pc} covers the ends for $\mathcal F$, and Appendix~\ref{app:endpoint} covers $1<p\le1+10^{-6}$ for case~(b) of the proof of Proposition~\ref{prop:edge}. The Case~1 cells begin at $p_0^-<p_0$, but their conclusion is used only for $p\ge p_0$, where $\Omega(p)\ge0$ by Proposition~\ref{prop:strip}. The tails $s\to0,1$ are covered by the analytic bounds in Section~\ref{sec:strip}.
+
+The interval proofs use Arb ball arithmetic~\cite{Arb} through python-flint~0.9.0 (FLINT~3.6.0)~\cite{FLINT}. The programs, with the exact commands, inputs and outputs, are in the repository~\cite{Support}; it also contains independent programs for the inequalities $\Omega'>0$, $\Omega>0$ and $g>0$, which are not part of the recorded runs.

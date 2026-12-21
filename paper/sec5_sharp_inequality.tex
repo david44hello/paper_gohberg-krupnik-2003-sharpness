@@ -1,0 +1,116 @@
+
+\subsection{The M\"obius transformation and ellipses}\label{subsec:mobius}
+Throughout Sections~\ref{subsec:mobius}--\ref{subsec:proofsC1B} we assume $1 < p < 2$ and $\lambda \in [-1, 1)$, and we put $\mu = -\lambda$ and $C = \GK_p(\lambda)$; $K$ is given by \eqref{eq:K}. Put $\varepsilon=2q-1=p-1\in(0,1)$, and, for $\theta \in (0, \pi)$, write $s_1 = \sin((1-q)\theta)$ and $s_2 = \sin(q\theta)$; below, $\theta$ will be the argument of $Q$. As in Section~\ref{sec:real}, powers are principal; note that $x\mapsto\operatorname{Re}x^q$ is nondecreasing on $\mathbb R$, since $\cos(q\pi)<0$.
+
+For $z \ne -1$ let $w = (1 + \lambda z)/(1 + z)$, a bijection of $\mathbb{C} \setminus \{-1\}$ onto
+$\mathbb{C} \setminus \{\lambda\}$ with $\operatorname{Im} w = -(1-\lambda)\operatorname{Im} z/|1+z|^2$. From $w - \lambda = (1-\lambda)/(1+z)$ and
+$1 - w = (1-\lambda)z/(1+z)$,
+\[ Q := (w - \lambda)(1 - \bar w) = \frac{(1-\lambda)^2\, \bar z}{|1+z|^2} , \qquad
+   \operatorname{Re} Q^q = \frac{(1-\lambda)^p \operatorname{Re} z^q}{|1+z|^p} , \qquad
+   \mathcal{D}_C(z) = \frac{|1+z|^p}{(1-\lambda)^p}\, \Phi(w) , \tag{5.1}\label{eq:mob} \]
+with $\Phi(w) := (1-\lambda)^p (C^p - |w|^p) - K \operatorname{Re} Q(w)^q$, as $|w| = |1 + \lambda z|/|1+z|$. For $w = \rho e^{i\phi}$ (the angle $\phi$ is unrelated to the function $\varphi$ of Definition~\ref{def:qsub}),
+$Q = -(\rho^2 + \lambda) + (1+\lambda)\rho\cos\phi
++ i(1-\lambda)\rho\sin\phi$ runs over an ellipse $E_\rho$ (center $-(\rho^2 + \lambda)$, semi-axes $(1 \pm \lambda)\rho$). With
+$f_\rho(\phi) := \operatorname{Re} Q(\rho e^{i\phi})^q$ and $Q(\bar w) = \overline{Q(w)}$,
+\[ \min_{|w| = \rho} \Phi = (1-\lambda)^p (C^p - \rho^p) - K \max_{0 \le \phi \le \pi} f_\rho(\phi) . \tag{5.2}\label{eq:circ} \]
+
+For $\phi \in (0, \pi)$, $\operatorname{Im} Q > 0$ and $f_\rho$ is smooth; we locate its critical points. Let $\theta := \arg Q \in (0, \pi)$,
+$\omega := (1-q)\theta$ and $v := e^{i\omega} + \lambda e^{-i\omega} = (1+\lambda)\cos\omega + i(1-\lambda)\sin\omega$. Since $dQ/d\phi =
+i(w - \lambda\bar w)$, $Q^{q-1} = |Q|^{q-1}e^{-i\omega}$, $z = r e^{-i\theta}$ by \eqref{eq:mob}, and $w - \lambda\bar w = (1-\lambda)[1 + \lambda r^2 +
+(1+\lambda)\bar z]/|1+z|^2$,
+\[ f_\rho'(\phi) = -q|Q|^{q-1}\operatorname{Im}(\bar v w) = -\frac{q(1-\lambda)|Q|^{q-1}}{|1+z|^2}\, D(\theta, r) , \qquad
+   D(\theta, r) := (1+\lambda)\, r\, s_2 - (1 + \lambda r^2)\, s_1 . \tag{5.3}\label{eq:D} \]
+As $v$ and $w$ lie in the upper half-plane, $f_\rho'(\phi) = 0$ if and only if $w = \tau v$ with $\tau = \rho/|v| > 0$, if and only if
+$D(\theta, r) = 0$. At such a point, with $|v|^2 = 1 + \lambda^2 + 2\lambda\cos 2\omega$,
+\[ |Q|\sin\theta = (1-\lambda)\operatorname{Im} w = (1-\lambda)^2\tau\sin\omega , \quad \rho = \tau|v| , \quad
+   w - \lambda\bar w = (1-\lambda^2)\tau e^{i\omega} , \quad \operatorname{Re}\big[e^{-i\omega}(w + \lambda\bar w)\big] = \tau|v|^2 . \tag{5.4}\label{eq:curveid} \]
+
+The critical points lie on one curve. Fix $\theta \in (0, \pi)$; then $0 < s_1 < s_2$, as $s_2 - s_1 = 2\cos(\theta/2)\sin(\varepsilon\theta/2)$.
+For $\lambda > -1$, $D(\theta, 0) = -s_1 < 0 < (1+\lambda)(s_2 - s_1) = D(\theta, 1)$ and $\partial_r D = (1+\lambda)s_2 - 2\lambda r s_1 > 0$ on $[0, 1]$
+(if $\lambda > 0$ use $s_2 > s_1$), so $D(\theta, \cdot)$ has exactly one zero $R(\theta) \in (0, 1)$; for $\lambda = -1$, $D = -(1 - r^2)s_1$. In
+both cases
+\[ R = \frac{2s_1}{(1+\lambda)s_2 + \sqrt{(1+\lambda)^2 s_2^2 - 4\lambda s_1^2}} , \]
+with discriminant $\ge (1-\lambda)^2 s_1^2 > 0$; so
+$R$ is real-analytic, $R(\pi^-) = 1$, and $r_0 := R(0^+) \in (0, 1]$. For $\lambda = 0$, $D(\theta,\cdot)$ is linear. For $\lambda \ne 0$ its zeros have product
+$1/\lambda$: for $\lambda < 0$ the other zero is negative; for $\lambda > 0$ the other one, $1/(\lambda R)$, gives the image of
+$R e^{-i\theta}$ under the inversion $z \mapsto 1/(\lambda\bar z)$ of Lemma~\ref{lem:I}. The \emph{critical curve} is $z_\theta := R(\theta)e^{-i\theta}$,
+$0 < \theta < \pi$; put $w(\theta) := w(z_\theta)$ and $\rho(\theta) := |w(\theta)|$. So the critical points of $f_\rho$ in $(0, \pi)$ are the points
+$w(\theta)$ with $\rho(\theta) = \rho$ and, for $\lambda > 0$, their inversion images $\lambda/\overline{w(\theta)}$ with $\lambda/\rho(\theta) = \rho$.
+On the critical curve, with $r = R(\theta)$, $A_{\theta} := |1 + z_\theta|^2 = 1 + 2r\cos\theta + r^2$ and $B := |1 + \lambda z_\theta|^2$,
+\[ \begin{aligned} |Q| &= \frac{(1-\lambda)^2 r}{A_{\theta}} , \quad \rho^2 = \frac{B}{A_{\theta}} , \quad \tau = \frac{r\sin\theta}{A_{\theta} s_1} , \quad 2\tau\cos\omega - 1 = \frac{Y}{A_{\theta} s_1} , \\
+   Y &:= 2rs_2 - (1 + r^2)s_1 = (1-\lambda)\,r\,(s_2 - rs_1) > 0 . \end{aligned}\tag{5.5}\label{eq:dict} \]
+The third identity follows from \eqref{eq:curveid}; the fourth from $2\sin\theta\cos((1-q)\theta) = \sin((2-q)\theta) + s_2$ and
+$2\cos\theta\, s_1 = \sin((2-q)\theta) - s_2$; the last from $D = (rs_2 - s_1) + \lambda r(s_2 - rs_1) = 0$ and $r \le 1$.
+
+\begin{lemma}{Strict maxima on the ellipses}{A}
+At every critical point of $f_\rho$ in $(0, \pi)$,
+\[ f_\rho'' = q |Q|^{q-2} \tau^2 (1-\lambda)^2 \Big[ (1-q)(1+\lambda)^2 \cos(q\theta) - |v|^2\, \frac{\sin\omega}{\sin\theta} \Big] < 0 . \tag{5.6}\label{eq:fsecond} \]
+\end{lemma}
+\begin{proof}
+By \eqref{eq:curveid}, $Q^{q-1}Q' = i(1 - \lambda^2)\tau|Q|^{q-1}$ is purely imaginary, and $Q'' = -(w + \lambda\bar w)$. So $f_\rho'' =
+\operatorname{Re}[q(q-1)(Q^{q-1}Q')^2/Q^q + qQ^{q-1}Q''] = q(1-q)|Q|^{q-2}\tau^2(1-\lambda^2)^2\cos(q\theta) - q|Q|^{q-1}\tau|v|^2$, and
+$|Q| = (1-\lambda)^2\tau\sin\omega/\sin\theta$ gives the formula. If $\theta \ge \theta_0$, then $q\theta \in [\pi/2, \pi)$ and the bracket is
+negative. Let $\theta < \theta_0$.
+\emph{Case $\lambda \le 0$.} Here $|v|^2 \ge (1+\lambda)^2$, and $\sin\omega - (1-q)\cos(q\theta)\sin\theta = q\sin\theta\cos(q\theta) -
+\cos\theta\sin(q\theta) > 0$: for $\theta \ge \pi/2$ both terms are $\ge 0$, the first $> 0$; for $\theta < \pi/2$ it says $\tan(q\theta)/(q\theta) <
+\tan\theta/\theta$, which holds because $y\mapsto\tan y/y$ increases on $(0,\pi/2)$. So $(1-q)(1+\lambda)^2\cos(q\theta)\sin\theta \le (1+\lambda)^2\sin\omega \le |v|^2\sin\omega$, the
+first inequality strict if $\lambda > -1$, the second if $\lambda = -1$.
+\emph{Case $\lambda > 0$.} As $|v|^2 > (1+\lambda)^2\cos^2\omega$, it suffices that $g := \cos^2\omega\sin\omega - (1-q)\cos(q\theta)\sin\theta \ge 0$.
+By $\cos^2\omega\sin\omega = (\sin\omega + \sin 3\omega)/4$, $2\sin\theta\cos(q\theta) = \sin((1+q)\theta) + \sin\omega$ and $\sin 3\omega -
+\sin((1+q)\theta) = -2\cos((2-q)\theta)\sin((2q-1)\theta)$, we get $4g = J(\theta) := 2(2q-1)\sin\theta\cos(q\theta) - 2\cos((2-q)\theta)
+\sin((2q-1)\theta)$. On $(0, \theta_0)$, $\sin\theta$, $\cos(q\theta)$, $\sin((2q-1)\theta) > 0$. If $\theta \ge \pi/(2(2-q))$, then $(2-q)\theta \in [\pi/2, 3\pi/2)$
+(as $(2-q)\theta_0 = \pi/q - \pi/2$): both terms of $J$ are $\ge 0$, the first $> 0$. If $\theta < \pi/(2(2-q))$, then $J(0) = 0$ and $J' =
+(1-q)[2(2q-1)\sin\theta\sin(q\theta) + 6\sin((2-q)\theta)\sin((2q-1)\theta)] > 0$, all angles lying in $(0, \pi)$. So $J > 0$.
+\end{proof}
+
+We record three consequences of Lemma~\ref{lem:A}.
+(E1) For each $\rho > 0$, $f_\rho$ has at most one critical point in $(0, \pi)$: all are strict local maxima, and
+between two of them there would be an interior minimum. (E2) $\rho(\theta)$ is continuous, injective by (E1), and $\rho \to \infty$ as
+$\theta \to \pi$ ($z_\theta \to -1$); so $\rho$ increases strictly from $\rho_0 := \rho(0^+) = (1 + \lambda r_0)/(1 + r_0) \in [0, 1)$ to $\infty$, and
+$\rho' > 0$ since $\theta$ is a smooth function of $\rho$ (implicit function theorem, $f_\rho'' \ne 0$) and $\rho'(\theta)\,\theta'(\rho) = 1$. If $\lambda > 0$, $r_0 \le 1$ gives
+$\rho_0 \ge (1+\lambda)/2 > \sqrt\lambda$, so the inversion images lie on circles $\rho = \lambda/\rho(\theta) < \sqrt\lambda < \rho_0$: the critical curve and its inversion images
+never share a circle. (E3) If $\rho > \rho_0$, $f_\rho$ has exactly one critical point $\phi_c \in (0, \pi)$, at $w(\theta)$ with $\rho(\theta) = \rho$;
+$f_\rho' > 0$ on $(0, \phi_c)$, $f_\rho' < 0$ on $(\phi_c, \pi)$, and $\max_{[0,\pi]} f_\rho$ is attained only at $\phi_c$. If $\rho \le \rho_0$ (and
+$\rho \ge \sqrt\lambda$ when $\lambda > 0$), $f_\rho$ is monotone on $[0, \pi]$ (by (E2) no critical point of $f_\rho$ lies on such a circle: the critical curve has $\rho(\theta)>\rho_0$ and its inversion images have $\rho<\sqrt\lambda$), and $Q(\rho) - Q(-\rho) = 2(1+\lambda)\rho \ge 0$ (both real) gives
+$\max f_\rho = f_\rho(0)$, at $w = \rho$.
+
+\subsection{\texorpdfstring{The function $K_f$}{The function Kf}}\label{subsec:Kf}
+On the critical curve put $\Lambda(\theta) := \Phi(w(\theta))/(1-\lambda)^p = C^p - \rho(\theta)^p - K\operatorname{Re} z_\theta^q/|1 + z_\theta|^p
+= \mathcal{D}_C(z_\theta)/|1 + z_\theta|^p$. In the upper half-plane, $\partial_{\bar w} Q = \lambda - w$ and $\partial_w Q = 1 - \bar w$ give $(\partial_x + i\partial_y)\operatorname{Re} Q^q =
+q[Q^{q-1}(\lambda - w) + \overline{Q^{q-1}}(1 - w)] = q|Q|^{q-1}(v - 2w\cos\omega)$, and the gradient of $|w|^p$ is $p|w|^{p-2}w$. On the
+critical curve $w = \tau v$, so $\nabla\Phi(w(\theta)) = q|Q|^{q-1}(2\tau\cos\omega - 1)\,(K - K_f(\theta))\, v$ with
+\[ K_f(\theta) := \frac{2(1-\lambda)^p\rho^{p-2}\,\tau\,|Q|^{1-q}}{2\tau\cos\omega - 1}
+   = \frac{2(1-\lambda)^2 \sin\theta\; r^{2-q} B^{q-1}}{Y} \qquad (r = R(\theta)), \tag{5.7}\label{eq:Kfz} \]
+the second form by \eqref{eq:dict}; $K_f$ contains neither $C$ nor $K$. By \eqref{eq:dPhi} below, $K_f(\theta)$ is the value of $K$ at which $\Lambda$ is stationary at $\theta$. Since $\operatorname{Re}(\bar v w') = (\rho^2)'/(2\tau)$,
+\[ \frac{d}{d\theta}\Phi(w(\theta)) = \operatorname{Re}\big(\overline{\nabla\Phi}\, w'\big)
+   = q|Q|^{q-1}(2\tau\cos\omega - 1)\,\frac{\rho\rho'}{\tau}\,\big(K - K_f(\theta)\big) , \tag{5.8}\label{eq:dPhi} \]
+and by \eqref{eq:dict} and (E2), $\Lambda'(\theta) = c(\theta)\,(K - K_f(\theta))$ with $c(\theta) > 0$.
+
+\begin{lemma}{The contact point}{contact}
+We have $\rho(\theta_0) = C$, $\Lambda(\theta_0) = 0$ and $K_f(\theta_0) = K$. Moreover $z_* := z_{\theta_0} = 1/\zeta_*$ with $\zeta_*=r_*e^{i\theta_0}$ (Lemma~\ref{lem:E}), so $|z_*| = 1/r_*$.
+\end{lemma}
+\begin{proof}
+At $\theta = \theta_0$ we have $\sin\omega = c_0$ and $\cos\omega = s_0$. As $\theta_0 = \arg Q$, $s_0\operatorname{Re} Q = -c_0\operatorname{Im} Q$; with
+$Q = -(\rho^2 + \lambda) + (1+\lambda)\operatorname{Re} w + i(1-\lambda)\operatorname{Im} w$ and $w = \tau v$ this is $(\rho^2 + \lambda)s_0 = \tau|v|^2 =
+\rho|v|$, where $|v|^2 = (1+\lambda)^2 s_0^2 + (1-\lambda)^2 c_0^2$. Squaring, $s_0^2(\rho^2 - 1)(\rho^2 - \lambda^2) = (1-\lambda)^2 c_0^2\rho^2$:
+this is \eqref{eq:GK} for the ratio $\lambda$, with $X = \rho^2$; its roots are $C^2$ and $\lambda^2/C^2$. The second is excluded: for $\lambda \le 0$ it gives
+$\rho^2 + \lambda = \mu(\mu/C^2 - 1) \le 0 < \rho|v|/s_0$, with equality on the left only for $\lambda = 0$, where the second root
+$\rho = 0$ is excluded since $\rho(\theta_0) > \rho_0 > 0$ by (E2); for $\lambda > 0$, $\rho(\theta_0) > \rho_0 > \sqrt\lambda > \lambda/C$ by (E2). So
+$\rho(\theta_0) = C$, and $\Lambda(\theta_0) = 0$ as $\operatorname{Re} z_*^q = |z_*|^q\cos(q\theta_0) = 0$. Next, $\tau = \rho^2/((\rho^2 + \lambda)s_0)
+= C^2/((C^2 + \lambda)s_0)$, $|Q| = (1-\lambda)^2\tau c_0/s_0$ by \eqref{eq:curveid}, and $2\tau s_0 - 1 = (C^2 - \lambda)/(C^2 + \lambda)$; in
+\eqref{eq:Kfz}, with the first form of \eqref{eq:K}, $K_f(\theta_0)/K = (1-\lambda)C/(s_0(C^2 - \lambda)) = 1$ by \eqref{eq:GKreal}. Finally,
+$|\zeta|^p \mathcal{D}_C(1/\zeta) = C^p|\zeta + 1|^p - |\zeta + \lambda|^p$ on $\arg\zeta = \theta_0$; it vanishes at $1/z_*$, so Lemma~\ref{lem:E} gives $1/z_* = \zeta_*$.
+\end{proof}
+
+\begin{lemma}{Inversion}{I}
+Let $0 < \lambda < 1$, $z \ne 0$ and $z' := 1/(\lambda\bar z)$. Then
+\[ \mathcal{D}_C(z) - \lambda^q|z|^p \mathcal{D}_C(z') = (C^p + \lambda^q)\big(|1+z|^p - \lambda^{-q}|1 + \lambda z|^p\big) , \]
+which is positive exactly when
+$|z| > 1/\sqrt\lambda$, i.e.\ when $|w| < \sqrt\lambda$. So $\mathcal{D}_C \ge 0$ on $\{|z| \le 1/\sqrt\lambda\}$ implies $\mathcal{D}_C > 0$ on $\{|z| > 1/\sqrt\lambda\}$.
+In the $w$-plane, $z \mapsto z'$ is $w \mapsto \lambda/\bar w$.
+\end{lemma}
+\begin{proof}
+Insert $|1 + z'| = |1 + \lambda z|/(\lambda|z|)$, $|1 + \lambda z'| = |1+z|/|z|$ and $\operatorname{Re} z'^q = \operatorname{Re} z^q/(\lambda^q|z|^p)$
+($\arg z' = \arg z$, $|z'| = 1/(\lambda|z|)$) in $\mathcal{D}_C(z')$. The sign follows from $|1 + \lambda z|^2 - \lambda|1+z|^2 = (1-\lambda)(1 - \lambda|z|^2)$;
+if $|z| > 1/\sqrt\lambda$, then $|z'| < 1/\sqrt\lambda$ and $\mathcal{D}_C(z) > \lambda^q|z|^p\mathcal{D}_C(z') \ge 0$. Finally $w(z') = \lambda(1 + \bar z)/(1 + \lambda\bar z)$.
+\end{proof}
