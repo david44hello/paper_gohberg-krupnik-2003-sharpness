@@ -32,3 +32,15 @@ These results are verified in Lean 4 given the stated hypotheses described below
 
 - **Manuscript (`paper/`):** Copyright (C) Dave Goel 2026. All rights reserved.
 - **Repository code and Lean 4 formalization on current `main`:** Copyright (C) Dave Goel 2026. Licensed under the Apache License 2.0; see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). The cited `v3.90` proof tag and the frozen `supporting_calculations_r4.zip` retain their original rights notices, as explained in [`LICENSE_CHANGE.md`](LICENSE_CHANGE.md).
+
+<!-- TIMESTAMP_PROOFS_START -->
+## Cryptographic Timestamp Proofs
+
+Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
+
+- **`v4.11`** — [`timestamps/v4.11/TIMESTAMP_PROOF.md`](timestamps/v4.11/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v4.11/SHA256SUMS.txt`](timestamps/v4.11/SHA256SUMS.txt) (315 files: PDF, source archive, lean/) | RFC 3161 (DigiCert): `2026-12-21 00:45:11 UTC` (verified) | Bitcoin (OpenTimestamps): Pending Bitcoin confirmation (submitted `2026-12-21 00:45 UTC`)
+
+Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
+
+*Verify independently:* drag any `.ots` file together with its certified file onto [opentimestamps.org](https://opentimestamps.org), or verify any `.tsr` file with `openssl ts -verify`.
+<!-- TIMESTAMP_PROOFS_END -->
