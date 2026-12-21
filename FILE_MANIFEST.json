@@ -1,7 +1,7 @@
 {
   "version": "1.41",
   "author": "Dave Goel",
-  "created_utc": "2026-12-21T00:31:45.886735+00:00",
+  "created_utc": "2026-12-21T00:47:41.375492+00:00",
   "scope": "Every file outside lean/, .github/, SHA256SUMS, and timestamps/ (the Lean proof has its own check, lean/check.sh; SHA256SUMS covers the full release tree excluding timestamps/); excludes this manifest.",
   "files": [
     {
@@ -26,8 +26,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 3180,
-      "sha256": "ab4630a42ea7902189f3e50379492f6a121133b096c047af5c29df98bf75f2d6"
+      "bytes": 4155,
+      "sha256": "956c9e981883d0972afc83139981cdd19bd7e9de1ddfecee70d673e8da4578a7"
     },
     {
       "file": "illustration/README.md",
