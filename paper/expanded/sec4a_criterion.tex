@@ -1,0 +1,82 @@
+
+\subsection{\texorpdfstring{Contact at $\pm\pi/p$ and the constant $K$}{Contact at +-pi/p and the constant K}}\label{subsec:contact}
+For $C>1$ the function $G$ of Section~\ref{subsec:obstacle} is negative exactly on the open disc
+$U_C = \{|\zeta + \lambda| > C|\zeta + 1|\} = \{|\zeta + \kappa| < R\}$ with $\kappa = (C^2 - \lambda)/(C^2 - 1) > 0$ and
+$\kappa^2 - R^2 = (C^2 - \lambda^2)/(C^2 - 1) > 0$, so that $R = C(1-\lambda)/(C^2-1)$ and $0 \notin \overline{U_C}$.
+
+We abbreviate $\GK=\GK_p(\lambda)$ and write $m_{\GK}$ for $m_C$ with $C=\GK$.
+
+\begin{lemma}{Contact at the Gohberg--Krupnik value}{E}
+Let $\lambda \in [-1, 1)$ and $C > 1$. Then $m_C(\pm\theta_0) \ge 0$ if and only if $C \ge \GK_p(\lambda)$. At $C = \GK_p(\lambda)$ one has
+$m_C(\pm\theta_0) = 0$, attained only at $\zeta_* = r_* e^{\pm i\theta_0}$, $r_* = \kappa c_0$, where $|\zeta_* + \lambda| = C|\zeta_* + 1|$.
+\end{lemma}
+\begin{proof}
+On the ray $\arg\zeta = \theta_0$ we have $r^{-q} G \to +\infty$ as $r \to 0$ or $r \to \infty$; so $m_C(\theta_0) < 0$ if and only if the ray meets $U_C$,
+and $m_C(\theta_0) = 0$ if and only if it touches $\overline{U_C}$ without meeting $U_C$. Since $\cos\theta_0 < 0$, the ray meets $U_C$ if and only if the distance
+$\kappa \sin\theta_0$ from the center $-\kappa$ to the line is less than $R$. Tangency, $\kappa^2 \sin^2\theta_0 = R^2$, reads
+$(C^2 - \lambda)^2 \cos^2\theta_0 = (C^2 - \lambda^2)(C^2 - 1)$, which with $X = C^2$ is \eqref{eq:GK}; its smaller root is
+$\lambda^2/\GK^2 < 1$. So $\kappa^2\sin^2\theta_0 - R^2 = (C^2 - \lambda^2)/(C^2 - 1) - \kappa^2\cos^2\theta_0$, a continuous function of
+$C > 1$, vanishes only at $C = \GK$; it tends to $-\infty$ as $C \downarrow 1$ (where $\kappa \to \infty$) and to $\sin^2\theta_0 > 0$ as
+$C \to \infty$. Hence the ray meets $U_C$ for $1 < C < \GK$ and misses $\overline{U_C}$ for $C > \GK$. (The foot of the perpendicular,
+$-\kappa\cos\theta_0\, e^{i\theta_0}$, lies on the ray, and $0 \notin U_C$.) At tangency the contact point is the foot of the perpendicular, $\operatorname{Re}\zeta_* = -r_*^2/\kappa$, so
+$\cos\theta_0 = -r_*/\kappa$. The case $-\theta_0$ is the mirror image.
+\end{proof}
+
+For every $\lambda\in[-1,1)$ we define $K$ by the closed form \eqref{eq:K} below, with $C=\GK_p(\lambda)$; for $0<\lambda<1$ this is the constant of the introduction. It is determined by the slope of the obstacle at the contact angle: with $y_*=\log r_*$ we show that $K=-q^{-1}\partial_t\Gamma_C(y_*,\theta_0)=-m_C'(\theta_0)/q$.
+Uniqueness of the minimizing $y_*$ (Lemma~\ref{lem:E}) and locally uniform coercivity (Section~\ref{subsec:obstacle}) imply that minimizers $y_t$ of $\Gamma_C(\cdot,t)$ tend to $y_*$ as $t\to\theta_0$. Minimality gives \[ \Gamma_C(y_t,t)-\Gamma_C(y_t,\theta_0)\le m_C(t)-m_C(\theta_0)\le\Gamma_C(y_*,t)-\Gamma_C(y_*,\theta_0). \] Dividing by $t-\theta_0$ (reversing inequalities for negative increments) and using continuity of $\partial_t\Gamma_C$ gives $m_C'(\theta_0)=\partial_t\Gamma_C(y_*,\theta_0)$. It remains to show that $-q^{-1}\partial_t\Gamma_C(y_*,\theta_0)$ is given by the closed form
+\begin{equation}\label{eq:K}
+K = 2 (1 - \lambda)\, C\, s_0^{p-2} c_0^{1-q} (C^2 + \lambda)^{q-1}
+  = \frac{2 (1-\lambda)^p C^p (C^2 + \lambda)^{q-1}}{s_0\, c_0^{q-1} (C^2 - \lambda)^{p-1}} .
+\end{equation}
+Indeed, $\partial_t \Gamma_C = -2q \sin t\,[C^p (2\cosh y + 2\cos t)^{q-1} - \lambda (e^y + \lambda^2 e^{-y} + 2\lambda\cos t)^{q-1}]$, and at
+$\zeta_*$ the two bases are $|\zeta_* + 1|^2/r_*$ and $|\zeta_* + \lambda|^2/r_* = C^2 |\zeta_* + 1|^2/r_*$, so
+$-q^{-1}\partial_t\Gamma_C(y_*,\theta_0) = 2 s_0\, r_*^{1-q} C^{p-2} (C^2 - \lambda)\, |\zeta_* + 1|^{p-2}$. With $r_* = c_0 (C^2 - \lambda)/(C^2 - 1)$ and
+\[ |\zeta_* + 1|^2 = r_*^2 - 2 r_*^2/\kappa + 1 = 1+\kappa c_0^2(\kappa-2) = \frac{(1 - \lambda)^2 (C^2 + \lambda)}{(C^2 - 1)(C^2 - \lambda)} , \]
+by $\kappa^2c_0^2=\kappa^2-R^2=(C^2-\lambda^2)/(C^2-1)$ (tangency, proof of Lemma~\ref{lem:E}),
+this is
+\[ 2 s_0 c_0^{1-q} (1 - \lambda)^{p-2} C^{p-2} (C^2 + \lambda)^{q-1} (C^2 - \lambda)^{3-p} , \]
+and \eqref{eq:GKreal} turns it into both forms of \eqref{eq:K}.
+For $\lambda = 0$, $K = 2 c_0^{1-q}/s_0$, the constant $b_p$ of the Hollenbeck--Verbitsky inequality \cite[(1.12)--(1.13)]{HV}.
+
+\subsection{The one-variable criterion and strict inequality for ratios near 1}\label{subsec:criterion}
+
+\begin{proposition}{One-variable criterion}{Q}
+Let $1<p<2$ and $\lambda\in[-1,1)$, and put $C=\GK_p(\lambda)$. Then $\|\Pp + \lambda \Pm\|_p = C$ if and only if $m_{\GK}(t) \ge K \cos(q|t|)$ for all $|t| \le \pi$, and if and only if
+\[ \mathcal{D}_C(z) := C^p |1 + z|^p - |1 + \lambda z|^p - K \operatorname{Re} z^q \ \ge\ 0 \qquad (z \in \mathbb{C}). \tag{$*$} \]
+\end{proposition}
+\begin{proof}
+The second equivalence is the definition of $m_C$ after $z \mapsto 1/z$: for $\zeta=1/z$ one has $|\zeta|^p\mathcal{D}_C(1/\zeta)=C^p|\zeta+1|^p-|\zeta+\lambda|^p-K|\zeta|^q\cos(q\arg\zeta)$, so $(*)$ holds if and only if
+$r^{-q}\bigl(C^p|1+re^{it}|^p-|\lambda+re^{it}|^p\bigr)\ge K\cos(qt)$ for all $r>0$ and $|t|\le\pi$.
+\emph{``If''.} The $2\pi$-periodic extension of $t \mapsto K\cos(q|t|)$, $|t|\le\pi$, is $q$-subtrigonometric: it solves $\varphi'' + q^2 \varphi = 0$ except at the odd multiples of $\pi$, and
+there its derivative jumps from $-Kq \sin(q\pi)$ to $+Kq\sin(q\pi)$, an upward jump. It lies below $m_{\GK}$, so Theorem~\ref{thm:R} gives
+$\|\Pp + \lambda\Pm\|_p \le \GK$; the reverse inequality is the Gohberg--Krupnik bound.
+\emph{``Only if''.} By Theorem~\ref{thm:R} there is a $2\pi$-periodic $q$-subtrigonometric $\varphi \le m_{\GK}$. Since $m_{\GK}(\pm\theta_0) = 0$ (Lemma~\ref{lem:E})
+and $\varphi(-\theta_0) + \varphi(\theta_0) \ge 0$ by Lemma~\ref{lem:chord} with $s=\pi/(2q)$,
+we have $\varphi(\pm\theta_0) = 0$. Hence, on the arch $[-\theta_0, \theta_0]$ of length $\pi/q$, $\varphi(t)=A_{\varphi}\cos(qt)+B_{\varphi}\sin(qt)$ for some constants $A_{\varphi},B_{\varphi}$ \cite[Proposition~3.4(2)]{HKV}; since $\varphi(\theta_0)=0$ and $q\theta_0=\pi/2$, we get $B_{\varphi}=0$, so $\varphi = A_{\varphi}\cos(qt)$.
+By Section~\ref{subsec:contact}, $m_{\GK}$ is differentiable at $\theta_0$ with $m'_{\GK}(\theta_0)=-Kq$. Since $m_{\GK} - \varphi \ge 0$ with equality at
+$\theta_0$, comparing left derivatives gives $m_{\GK}'(\theta_0) + A_{\varphi}q \le 0$, so $A_{\varphi} \le K$. On the right, \cite[Lemma~3.1]{HKV} gives $\varphi'(\theta_0^+) \ge \varphi'(\theta_0^-)$, and $\varphi'(\theta_0^-) = -A_{\varphi}q$, so $\varphi'(\theta_0^+) \ge -A_{\varphi}q$; and
+tangency gives $\varphi'(\theta_0^+) \le m_{\GK}'(\theta_0) = -Kq$; hence $A_{\varphi} = K$ and $\varphi'(\theta_0^+) = -Kq$. A $q$-subtrigonometric
+function lies, on any interval of length at most $\pi/q$, above the sinusoid with its value and right derivative at the left end \cite[Lemma~3.2]{HKV}; at
+$\theta_0$ this sinusoid is $K\cos(qt)$, since $\varphi(\theta_0)=0$ and $\varphi'(\theta_0^+)=-Kq$, and $[\theta_0, \pi]$ has length $\pi - \pi/p < \pi/q$. So $m_{\GK} \ge \varphi \ge K\cos(qt)$ on $[\theta_0, \pi]$,
+on the arch $m_{\GK} \ge \varphi = K \cos(qt)$, and the rest follows by evenness.
+\end{proof}
+
+\begin{proposition}{Strict inequality near $\lambda = 1$}{F}
+Let $1<p<2$, and let $A$, $s_*$ and $\Omega$ be as defined before Theorem~\ref{thm:classification}. If $\Omega(p) < 0$, then $\|\Pp + \lambda\Pm\|_p > \GK_p(\lambda)$ for all $\lambda < 1$ sufficiently close to $1$. Moreover $\Omega < 0$ on
+$(1, 1.2336025]$. With Proposition~\ref{prop:strip} it follows that the zero $p_0$ of $\Omega$ in $(1,1.268]$ (Section~\ref{sec:intro}) satisfies $1.2336025<p_0<1.2336027$, and that $\Omega<0$ on $(1,p_0)$.
+\end{proposition}
+\begin{proof}
+Put $\delta = 1 - \lambda$. On the positive axis, the map $r\mapsto\rho = (r + \lambda)/(r + 1)$ sends $(0, \infty)$ onto $(\lambda, 1)$ and
+$m_C(0) = \inf_{\lambda < \rho < 1} (1-\lambda)^p (C^p - \rho^p)/Q(\rho)^q$, $Q(\rho) = (1-\rho)(\rho - \lambda)$. Equation~\eqref{eq:GKreal} gives the
+exact relations $s_0 (C^2 - 1) = \delta (C - s_0)$ and $C^2 - \lambda = \delta C / s_0$. Hence, as $\delta\to0$, $C \to 1$, $(C^p - 1)/\delta \to pA$, and the
+closed form of $K$ becomes $K/\delta = 2 C s_0^{p-2} c_0^{1-q} (C^2 + \lambda)^{q-1} \to 2^q s_0^{p-2} c_0^{1-q}$. At the point
+$\rho_* = 1 - s_*\delta$ we have $Q(\rho_*) = s_*(1-s_*)\delta^2$ exactly and $(C^p - \rho_*^p)/\delta \to p(A + s_*)$, so
+\[ \limsup_{\delta \to 0} \frac{m_{\GK}(0)}{\delta} \le p\,\frac{A + s_*}{(s_*(1-s_*))^q} . \]
+If $\Omega(p) < 0$ then $m_{\GK}(0) < K$ for small $\delta$, so $(*)$ fails on the positive real axis and Proposition~\ref{prop:Q} gives $\|\Pp + \lambda\Pm\|_p > \GK$.
+(The value $s_*$ minimizes $s \mapsto (A+s)/(s(1-s))^q$, which tends to $+\infty$ at both ends and has one critical point; any $s$ would do
+for the upper bound.)
+It remains to determine the sign of $\Omega$. On $[1.001,1.2336025]$ interval arithmetic shows that $\Omega<0$ (Appendix~\ref{app:certificates}).
+On $(1,1.001]$ we have $p\,(A+s_*)/(s_*(1-s_*))^q\le p\,2^{p-1}/s_0$ (take $s=1/2$), so
+$\Omega < 0$ if $p\,2^{q-1} < s_0^{p-1} c_0^{1-q}$. The left side is at most $0.7081$. By Jordan's inequality $s_0 \ge 2(p-1)/p$, so $s_0^{p-1}\ge(p-1)^{p-1}\ge0.001^{0.001}>0.9931$, since $x^x$ decreases on $(0,1/e)$. Together with $c_0 \ge \cos(0.001\pi)$,
+this makes the right side larger than $0.993$, which exceeds $0.7081$. Hence $\Omega<0$ on $(1,1.001]$.
+\end{proof}

@@ -1,0 +1,99 @@
+
+
+\subsection{\texorpdfstring{The function $\GK_p$}{The function GKp}}\label{subsec:GK}
+The matrix that defines $\GK_p(\alpha,\beta)$ in the introduction gives $\GK_p(\alpha,\beta)=|\alpha|\GK_p(\beta/\alpha)$ when $\alpha\ne0$,
+$\GK_p(0,\beta)=|\beta|/\sin(\pi/p)$, and $\GK_2(\alpha,\beta)=\max(|\alpha|,|\beta|)$.
+The squared Frobenius norm and the squared modulus of the determinant of this matrix are
+$|\alpha|^2+|\beta|^2+|\beta-\alpha|^2\cot^2(\pi/p)$ and $|\alpha\beta|^2$.
+They determine its singular values and are unchanged by interchanging $\alpha$ and $\beta$, conjugating both coefficients or replacing $p$ by $p'$.
+Together with homogeneity, this gives
+\[
+\GK_p(\bar\rho)=\GK_p(\rho),\qquad
+\GK_p(\rho)=|\rho|\GK_p(1/\rho)\ (\rho\ne0),\qquad
+\GK_p(\rho)=\GK_{p'}(\rho).
+\]
+In the normalized case, $\GK_p(\rho)^2$ is the larger root of
+\begin{equation}\label{eq:GK}
+X^2 - \bigl(1 + |\rho|^2 + |1-\rho|^2 \cot^2\theta_0\bigr) X + |\rho|^2 = 0 ,
+\end{equation}
+that is, the square of the larger singular value of the matrix $\bigl(\begin{smallmatrix} 1 & (\rho - 1)\cot\theta_0 \\ 0 & \rho \end{smallmatrix}\bigr)$.
+In particular $\GK_p(0) = 1/\sin(\pi/p)$
+and, for $1 < p < 2$, $\GK_p(-1) = \tan(\pi/(2p))$: the norms of $\Pp$ \cite{HV} and of $H$ \cite{Pich}. Pichorides works with real-valued functions, but for real $a,b$ the real and complex norms of $aI+bH$ coincide \cite[p.~251]{HKV}. For $\rho = \lambda\in[-1,1)$ and
+$1 < p < 2$, \eqref{eq:GK} is equivalent to
+\begin{equation}\label{eq:GKreal}
+(1 - \lambda)\, C = s_0 \,(C^2 - \lambda), \qquad C = \GK_p(\lambda), \quad s_0 = \sin\theta_0 ,
+\end{equation}
+as one checks by squaring; $C$ is the larger root of this quadratic, namely $C=\bigl((1-\lambda)+\sqrt{(1-\lambda)^2+4\lambda s_0^2}\bigr)/(2s_0)$.
+
+\subsection{Reduction to an obstacle problem}\label{subsec:obstacle}
+For a trigonometric polynomial $f$ put $z = \Pp f$ and $w = \overline{\Pm f}$: both are analytic polynomials, $w(0) = 0$, $f = z + \bar w$ on
+$\T$, and every such pair arises. Hence, by density, $N_p(\rho) \le C$ if and only if
+\begin{equation}\label{eq:pairs}
+\int_\T G_C(z, w)\, \frac{d\theta}{2\pi} \ge 0, \qquad G_C(z, w) := C^p |z + \bar w|^p - |z + \rho\bar w|^p ,
+\end{equation}
+for all polynomials $z, w$ with $w(0) = 0$. Where $zw \ne 0$ put $y = \log(|z|/|w|)$ and $t = \arg(zw)$. Since
+$|z + \bar w|^2 = |zw|\,(2\cosh y + 2\cos t)$ and $|z + \rho \bar w|^2 = |zw|\,(e^y + |\rho|^2 e^{-y} + 2\operatorname{Re}(\bar\rho e^{it}))$,
+\[
+G_C(z, w) = |zw|^q\, \Gamma_C(y, t), \qquad
+\Gamma_C(y, t) := C^p (2\cosh y + 2\cos t)^q - \bigl(e^y + |\rho|^2 e^{-y} + 2 \operatorname{Re}(\bar\rho e^{it})\bigr)^q .
+\]
+The \emph{obstacle} is $m_C(t) := \inf_{y \in \mathbb{R}} \Gamma_C(y, t)$. Testing \eqref{eq:pairs} with $z\equiv1$, $w\equiv0$ shows that $N_p(\rho)\ge1$, and testing it with $z\equiv0$,
+$w(\zeta)=\zeta$ shows that $N_p(\rho)\ge|\rho|$. From now on we assume that $C > \max(1, |\rho|)$. Then $\Gamma_C(y, t) \ge (C^p - 1 + o(1)) e^{qy}$ as $y \to +\infty$ and
+$\Gamma_C(y,t) \ge (C^p - |\rho|^p + o(1)) e^{-qy}$ as $y \to -\infty$, uniformly in $t$; so the infimum is attained in a fixed interval
+$[-Y_0, Y_0]$, and $m_C$ is finite and continuous. If $\rho$ is real, $m_C$ is even. In terms of $\zeta = e^{y + it}$ and $G(\zeta) = G_C(\zeta, 1) = C^p |\zeta + 1|^p - |\zeta + \rho|^p$ we have
+$\Gamma_C(y, t) = |\zeta|^{-q}\, G(\zeta)$, so $m_C(t) = \inf_{r > 0} r^{-q} G(r e^{it})$.
+
+\begin{definition}{}{qsub}
+A $2\pi$-periodic $\varphi : \mathbb{R} \to [-\infty, \infty)$ is \emph{$q$-subtrigonometric} if it is finite and
+$\zeta \mapsto |\zeta|^q \varphi(\arg\zeta)$ is subharmonic on $\mathbb{C} \setminus \{0\}$.
+\end{definition}
+In polar coordinates $\Delta(r^q \varphi(\theta)) = r^{q-2}(\varphi'' + q^2\varphi)$, so $\varphi$ is $q$-subtrigonometric if and only if $\varphi$
+is continuous and $\varphi'' + q^2 \varphi \ge 0$ in the sense of distributions on $\mathbb{R}$ (``trigonometrically $q$-convex'' functions,
+\cite[Lecture~8]{Levin}). Equivalently, by \cite[Proposition~3.3]{HKV} applied locally with $q$ in place of $p$, $x\mapsto\varphi(x/q)$ is trigonometrically convex with frequency one in the sense of \cite[(3.1)]{HKV}; indeed $f(x)=\varphi(x/q)$ satisfies $f''+f=q^{-2}(\varphi''+q^2\varphi)(x/q)$. We apply the results of \cite[Section~3]{HKV} to $\varphi$ through this rescaling.
+
+\begin{theorem}{Obstacle characterization}{R}
+Let $1 < p < \infty$, $\rho \in \mathbb{C}$ and $C > \max(1, |\rho|)$. Then $N_p(\rho) \le C$ if and only if there is a $q$-subtrigonometric
+$\varphi$ with $\varphi \le m_C$ on $\mathbb{R}$. Hence $N_p(\rho) = \inf\{C : \text{such a } \varphi \text{ exists}\}$.
+\end{theorem}
+\begin{proof}
+\emph{``If''.} The function $S(\zeta) = |\zeta|^q \varphi(\arg\zeta)$ is subharmonic on $\mathbb{C} \setminus \{0\}$ and tends to $0$ at $0$ ($\varphi$ is
+bounded), so it extends subharmonically to $\mathbb{C}$ with $S(0) = 0$. Then, as in \cite[Remark~2.3]{HV}, $\Psi(z, w) = S(zw)$ is plurisubharmonic and
+$\Psi \le G_C$: where $zw \ne 0$, $\Psi = |zw|^q \varphi(t) \le |zw|^q m_C(t) \le G_C$; where $zw = 0$, $\Psi = 0 \le G_C$, since
+$G_C(z, 0) = (C^p - 1)|z|^p$ and $G_C(0, w) = (C^p - |\rho|^p)|w|^p$. For polynomials with $w(0) = 0$ the sub-mean-value property of
+the subharmonic function $\zeta\mapsto\Psi(z(\zeta), w(\zeta))$ on the disc gives $\int_\T G_C(z, w)\,d\theta/(2\pi) \ge \int_\T \Psi(z, w)\,d\theta/(2\pi) \ge \Psi(z(0), 0) = 0$; apply \eqref{eq:pairs}.
+
+\emph{``Only if''.} Let $g$ be a polynomial with $g(0) = 0$, $g \not\equiv 0$, and write $g = \zeta^k B h$ with $k \ge 1$, $B$ a
+finite Blaschke product and $h$ zero-free in the open disc. For a real trigonometric polynomial $y(\theta)$ let $Y$ be the polynomial
+with $\operatorname{Re} Y = y$ on $\T$ and $\operatorname{Im} Y(0) = 0$, and put $z = B h^{1/2} e^{Y/2}$, $w = \zeta^k h^{1/2} e^{-Y/2}$.
+Note that $h$ is a polynomial. Write $h=h_0\prod_j(\zeta-e^{i\gamma_j})$ with $h_0$ zero-free on the closed disc; then $h_0^{1/2}$ is holomorphic near the closed disc, and each $(\zeta-e^{i\gamma_j})^{1/2}$ has a branch in the disc algebra, since $\zeta-e^{i\gamma_j}$ takes values in a closed half-plane with $0$ on its boundary. Thus $h^{1/2}=h_0^{1/2}\prod_j(\zeta-e^{i\gamma_j})^{1/2}$ is in the disc algebra, and hence so are $z$ and $w$; moreover $w(0) = 0$, $zw = g$, and $|z|^2 = |g| e^y$, $|w|^2 = |g| e^{-y}$ on $\T$. Since $f = z + \bar w$ is
+continuous with $\Pp f = z$, $\Pm f = \bar w$, the bound $N_p(\rho) \le C$ gives
+\begin{equation}\label{eq:lift}
+\int_\T |g|^q\, \Gamma_C\bigl(y(\theta), \arg g(\theta)\bigr) \frac{d\theta}{2\pi} \ge 0 \qquad \text{for every real trigonometric polynomial } y .
+\end{equation}
+To choose $y$, fix $\varepsilon > 0$. For each $t$ choose $y_t \in [-Y_0, Y_0]$ with $\Gamma_C(y_t, t) < m_C(t) + \varepsilon$; since
+$\Gamma_C(y_t, \cdot)$ and $m_C$ are continuous, this persists on an open arc around $t$, so there is a step function $\tilde y$ with values in $[-Y_0, Y_0]$ and
+$\Gamma_C(\tilde y(t), t) < m_C(t) + \varepsilon$ for all $t$. Let $u = \tilde y(\arg g)$, a bounded measurable function on $\T$. The Fej\'er means of $u$
+are real trigonometric polynomials bounded by $Y_0$ that converge to $u$ almost everywhere; dominated convergence in \eqref{eq:lift} gives
+$\int_\T |g|^q (m_C(\arg g) + \varepsilon)\,d\theta/(2\pi) \ge 0$. Since $\varepsilon>0$ is arbitrary, $\int_\T M(g)\, d\theta/(2\pi) \ge 0$ for every polynomial $g$ with $g(0) = 0$, where
+$M(\zeta) = |\zeta|^q m_C(\arg\zeta)$, $M(0) = 0$, is continuous on $\mathbb{C}$.
+
+Now apply Cole's theorem (see~\cite{Gamelin}) in the form \cite[Theorem~2.1]{HKV} (the case $E=\{0\}$ there): a continuous $M$ with $\int_{\T}M(g)\,d\theta/(2\pi)\ge0$ for every analytic polynomial $g$ satisfying $g(0)=0$ has a subharmonic minorant nonnegative at $0$. Our $M$ satisfies these hypotheses, so it has such a minorant. Take the upper-semicontinuous regularization of the supremum of all subharmonic minorants of $M$. The family is locally bounded above by the continuous function $M$, so this regularization is subharmonic and still lies below $M$; it is therefore the largest minorant, denoted $\underline{M}$. Then $\underline{M} \le M$ and $\underline{M}(0) \ge 0$. For
+$\tau > 0$, $\zeta \mapsto \tau^{-q} \underline{M}(\tau\zeta)$ is a subharmonic minorant of $\tau^{-q} M(\tau\zeta) = M(\zeta)$; so it is $\le \underline{M}$, and
+by symmetry $\underline{M}(\tau\zeta) = \tau^q \underline{M}(\zeta)$. Hence $\underline{M}(\zeta) = |\zeta|^q \varphi(\arg\zeta)$ with $\varphi(t) = \underline{M}(e^{it}) \le m_C(t)$.
+If $\varphi(t_0) = -\infty$, then $\underline{M} = -\infty$ on a ray; this is impossible, since a ray is not polar and $\underline{M} \not\equiv -\infty$. Thus $\varphi$ is finite and its homogeneous extension is the subharmonic function $\underline{M}$; by Definition~\ref{def:qsub}, $\varphi$ is
+$q$-subtrigonometric.
+\end{proof}
+
+\subsection{An angular chord inequality}
+\begin{lemma}{Chord inequality}{chord}
+Let $\varphi$ be $q$-subtrigonometric, $c \in \mathbb{R}$ and $0 < s \le \pi/q$. Then
+$\varphi(c - s) + \varphi(c + s) \ge 2 \cos(qs)\, \varphi(c)$.
+\end{lemma}
+\begin{proof}
+Let $\nu(t) = \sin\bigl(q(s - |t - c|)\bigr)$ for $|t - c| \le s$ and $\nu = 0$ otherwise. Then $\nu \ge 0$ (as $qs \le \pi$), $\nu$ is Lipschitz
+with compact support, and $\nu' $ jumps by $q$ at $c \pm s$ and by $-2q\cos(qs)$ at $c$, so
+$\nu'' + q^2 \nu = q\,(\delta_{c-s} + \delta_{c+s}) - 2q \cos(qs)\, \delta_c$. Pairing the positive distribution $\varphi'' + q^2\varphi$ with
+$\nu$ (approximate $\nu$ by smooth functions; $\varphi$ is continuous) gives
+$0 \le q\,[\varphi(c-s) + \varphi(c+s) - 2\cos(qs)\varphi(c)]$.
+\end{proof}
+\noindent Sections~3 and~4 use only the case $s=\pi/(2q)$, the arch inequality of \cite[Proposition~3.4(1)]{HKV}; for $s>\pi/(2q)$ the lemma gives, through Theorem~\ref{thm:R}, further necessary conditions for $N_p(\rho)\le C$.

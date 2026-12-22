@@ -1,0 +1,51 @@
+
+\subsection{Circle and real-line norms}
+Let $T_{\mathbb R}$ be the Fourier multiplier on $L^p(\mathbb R)$ with symbol
+$m(\xi)=\alpha$ for $\xi>0$ and $m(\xi)=\beta$ for $\xi<0$.
+The value at zero is immaterial on $\mathbb R$. On the circle, let $T_+$ and $T_-$ be the Fourier multipliers with symbol $m(n)$ for $n\ne0$
+and with value $\alpha$, respectively $\beta$, at $n=0$, and let $T_0=(T_++T_-)/2$.
+Thus $T_+=\alpha\Pp+\beta\Pm$, whereas $T_0=aI+bH_0$ for the conjugate-function operator $H_0$ (so $H_0 1=0$),
+with $a=(\alpha+\beta)/2$ and $b=(\beta-\alpha)/(2i)$.
+
+\begin{lemma}{Norm correspondence}{normcorrespondence}
+For every $1<p<\infty$ and $\alpha,\beta\in\mathbb C$,
+\[
+\|T_+\|_{L^p(\mathbb T)}=\|T_-\|_{L^p(\mathbb T)}
+=\|T_0\|_{L^p(\mathbb T)}=\|T_{\mathbb R}\|_{L^p(\mathbb R)}.
+\]
+\end{lemma}
+\begin{proof}
+Fix $0<\nu<1$, a trigonometric polynomial $F$ and a nonzero Schwartz function $g$ whose Fourier transform has compact support.
+For all sufficiently small $h>0$, the Fourier supports of
+$g(hx)e^{i\nu x}e^{inx}$ lie entirely in the positive half-line for $n\ge0$ and in the negative half-line for $n<0$.
+Consequently the multiplier acts exactly as
+\[
+T_{\mathbb R}\bigl(g(hx)e^{i\nu x}F(x)\bigr)
+=g(hx)e^{i\nu x}(T_+F)(x).
+\]
+For any continuous $2\pi$-periodic $A$, averaging over periods gives
+\[
+\lim_{h\downarrow0}h\int_{\mathbb R}|g(hx)|^p A(x)\,dx
+=\left(\int_{\mathbb R}|g(x)|^p\,dx\right)
+\left(\int_{\mathbb T}A(t)\,\frac{dt}{2\pi}\right).
+\]
+Apply this identity to $A=|T_+F|^p$ and $A=|F|^p$. It follows that $\|T_+\|\le\|T_{\mathbb R}\|$.
+Using $e^{-i\nu x}$ instead proves $\|T_-\|\le\|T_{\mathbb R}\|$; since $T_0=(T_++T_-)/2$, the triangle inequality gives the same bound for $T_0$.
+
+Conversely, take a Schwartz function $f$ with $\widehat f\in C_c^\infty(\mathbb R\setminus\{0\})$ and set
+\[
+F_N(t)=\sum_{k\in\mathbb Z}f\bigl(N(t+2\pi k)\bigr).
+\]
+Its $n$th Fourier coefficient is $(2\pi N)^{-1}\widehat f(n/N)$, where $\widehat f(\xi)=\int f(x)e^{-ix\xi}\,dx$.
+Only finitely many coefficients are nonzero, and the constant coefficient vanishes.
+Because $m(n/N)=m(n)$ for $n\ne0$, applying any of $T_+,T_-,T_0$ to $F_N$ gives $\sum_{k\in\mathbb Z}(T_{\mathbb R}f)\bigl(N(t+2\pi k)\bigr)$, the corresponding periodization of $T_{\mathbb R}f$.
+Both $f$ and $T_{\mathbb R}f$ are Schwartz. Their rapidly decreasing tails therefore give
+\[
+\lim_{N\to\infty}2\pi N\|F_N\|_{L^p(\mathbb T)}^p=\|f\|_{L^p(\mathbb R)}^p,
+\qquad
+\lim_{N\to\infty}2\pi N\|T_jF_N\|_{L^p(\mathbb T)}^p=\|T_{\mathbb R}f\|_{L^p(\mathbb R)}^p
+\]
+for $j\in\{+,-,0\}$. Hence $\|T_{\mathbb R}f\|_p\le\|T_j\|\|f\|_p$.
+Such $f$ are dense in $L^p(\mathbb R)$ for $1<p<\infty$ (cut off the Fourier transform smoothly, first at infinity and then near zero), which proves the reverse inequalities.
+\end{proof}
+In particular, the classical norms in \cite{HKV,HV,Pich} apply to the projection convention used here.

@@ -1,0 +1,64 @@
+\begin{lemma}{Endpoint estimate}{endpoint}
+For $1<p\le1+10^{-6}$, $h(\lambda_{\mathrm{loc}}(p),p)<-1.88$.
+\end{lemma}
+\begin{proof}
+Let $1<p\le1+10^{-6}$, $a=\pi/p'$, and $\bar a=3.2\times10^{-6}$; then $0<a<\bar a$,
+$s_0=\sin a=\sin(\pi/p)$ and $c_0=\cos a=-\cos(\pi/p)$. Put
+\[
+d^2=\frac{s_0^2}{c_0^4}\left(\frac{p\pi}{4a}-1-c_0^2\right),\qquad
+\lambda=\frac{1-d}{1+d},\qquad \delta=1-\lambda=\frac{2d}{1+d},\qquad Q_A=\frac{\delta}{s_0}.
+\]
+Here $\lambda=\lambda_{\mathrm{loc}}(p)$. Since $p=\pi/(\pi-a)$,
+\[
+p-1\le a/3,\quad a-a^3/6\le s_0\le a,\quad 1-a^2/2\le c_0\le1,
+\quad \frac{\pi a}{4}(1-3a)\le d^2\le\frac{\pi a}{4}(1+a).
+\]
+For the last enclosure, its lower bound follows by using
+$s_0^2\ge a^2(1-a^2/3)$ and $p\pi/(4a)-1-c_0^2\ge\pi/(4a)-2$;
+the upper bound follows from $c_0^{-4}\le1+3a^2$ and
+$(1+a/3)(1+3a^2)\le1+a$ on this interval.
+These bounds imply
+\[
+\sqrt a\le \delta\le1.8\sqrt a,\qquad a^{-1/2}\le Q_A\le2a^{-1/2},\qquad 2d\le1.8\sqrt a.
+\]
+Write $C=\GK_p(\lambda)$. Equation~\eqref{eq:GKreal}, a quadratic in $C$, gives
+$C=(Q_A+\sqrt{Q_A^2+4\lambda})/2$, hence $C^2\le Q_A^2+2$ and $C\le Q_A+Q_A^{-1}\le2Q_A$.
+Inequality~\eqref{eq:edgeaxis} with $\vartheta=1/2$, that is, $\rho=(1+\lambda)/2$, gives
+\[
+h(\lambda,p)\le U_1-U_2-K,\qquad U_1=(2C)^p,\qquad U_2=(2\rho)^p.
+\]
+With $x=(p-1)\log(2C)$, we have $0\le x\le(a/3)\log(8/\sqrt a)<1$.
+The estimate $e^x\le1+2x$ therefore yields
+\[
+U_1\le2Q_A+\frac2{Q_A}+\frac83Q_Aa\log\frac8{\sqrt a},\qquad
+U_2\ge2\rho=\frac2{1+d}\ge2-2d.
+\]
+For the lower bound on $K$, let $r$ be the contact modulus and put
+$v=r-\lambda/r=\sqrt{\delta^2+4\lambda s_0^2}/c_0$.
+The contact equation $r+\lambda/r=(1+\lambda)/c_0$ implies
+\[
+\frac1{c_0}\le r\le\frac{1+s_0^2/\delta}{c_0},\qquad
+v\le\frac{\delta(1+2s_0^2/\delta^2)}{c_0},\qquad |re^{i\pi/p}+\lambda|\ge r-\lambda\ge \delta.
+\]
+Write $G=\mathcal P(e^{pL}-1)$ with $\mathcal P=|\zeta+\lambda|^p$ and $L=\log C-\log|w|$, as in the proof of Theorem~\ref{thm:L}. At the contact $L=0$, so $e^{qy_*}\partial_t\Gamma_C=G_t=p\mathcal P L_t$, and $L_t=-\delta/(s_0v)$ by \eqref{eq:contactvalues}; so $\partial_t\Gamma_C=-p r^{-q}|\zeta_*+\lambda|^p\delta/(s_0v)$. With $K=-\partial_t\Gamma_C/q$ from Section~\ref{subsec:contact}, $q=p/2<1$ and $Q_A=\delta/s_0$, this yields
+\[
+K=2Q_A\,r^{-q}\frac{|re^{i\pi/p}+\lambda|^p}{v}
+\ge2Q_A\frac{c_0^2\delta^{p-1}}{(1+s_0^2/\delta)(1+2s_0^2/\delta^2)}
+\ge2Q_A(1-E_K),
+\]
+where
+\[
+E_K=(p-1)\log(1/\delta)+a^2+\frac{s_0^2}{\delta}+\frac{2s_0^2}{\delta^2}
+\le\frac a6\log\frac1a+a^2+a^{3/2}+2a.
+\]
+In the second lower bound for $K$ we used $\delta^{p-1}\ge1-(p-1)\log(1/\delta)$,
+$c_0^2\ge1-a^2$, and $(1+u)^{-1}\ge1-u$ for $u\ge0$; all the subtracted terms are less than one here.
+Combining the bounds gives
+\[
+h(\lambda_{\mathrm{loc}}(p),p)\le-2+R(a),\qquad
+R(a)=\sqrt a\left[2+\frac{16}3\log\frac8{\sqrt a}+1.8+\frac23\log\frac1a+8+4\sqrt a+4a\right].
+\]
+Every term in $R$ is increasing on $(0,\bar a]$: in particular $\sqrt a\log(1/a)$ increases for $a<e^{-2}$.
+Finally $\sqrt{\bar a}<0.001789$, $\log(8/\sqrt{\bar a})<8.5$, and $\log(1/\bar a)<12.66$ give $R(\bar a)<0.12$.
+Thus $h(\lambda_{\mathrm{loc}}(p),p)<-1.88$ throughout the endpoint interval.
+\end{proof}

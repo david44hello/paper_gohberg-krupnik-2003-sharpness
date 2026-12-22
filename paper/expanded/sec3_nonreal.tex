@@ -1,0 +1,70 @@
+
+In this section $1<p<\infty$, $p\ne2$ and $\rho\in\mathbb C$; $G$ and $m_C$ are as in Section~\ref{subsec:obstacle}, and $\GK=\GK_p(\rho)$ is given by \eqref{eq:GK}. We show that for non-real $\rho$ the obstacle at $C=\GK$ violates the arch inequality; this gives Theorem~\ref{thm:classification}(a).
+If $\rho \ne 1$, then $\GK > \max(1, |\rho|)$: the left side of the quadratic in \eqref{eq:GK} equals $(X - 1)(X - |\rho|^2) - |1-\rho|^2 \cot^2\theta_0 \, X$, which is
+negative at $X = \max(1, |\rho|^2)$.
+
+A $2\pi$-periodic $q$-subtrigonometric function $\varphi$ satisfies the \emph{arch inequality} $\varphi(t) + \varphi(t + \pi/q) \ge 0$
+for all $t$ \cite[Proposition~3.4(1)]{HKV} (it is also Lemma~\ref{lem:chord} with $s = \pi/(2q)$), and $\pi/q = 2\pi/p$. With Theorem~\ref{thm:R} this gives the \emph{arch test}: for every $C > \max(1, |\rho|)$,
+\[ m_C(t_1) + m_C(t_1 + 2\pi/p) < 0 \ \text{ for some } t_1 \quad \Longrightarrow \quad \|\Pp + \rho \Pm\|_p > C . \tag{3.1}\label{eq:arch} \]
+
+\subsection{The angular window}
+Let $C > \max(1, |\rho|)$ and $\rho \ne 1$. Expanding $|\rho + \zeta|^2 - C^2 |1 + \zeta|^2 > 0$ shows that
+\[ U_C := \{\zeta : G(\zeta) < 0\} = \{\zeta : |\zeta + \rho| > C |\zeta + 1|\} \]
+is the open disc with center $c = -(C^2 - \rho)/(C^2 - 1)$ and radius $R$, $R^2 = |c|^2 - (C^2 - |\rho|^2)/(C^2 - 1)$. It contains $-1$ and
+does not contain $0$ (since $|\rho| < C$). Because $G(r e^{it})/r^q \to +\infty$ as $r \to 0$ and as $r \to \infty$, we have $m_C(t) < 0$
+exactly when the ray $\arg \zeta = t$ meets $U_C$, and $m_C(t) = 0$ when the ray is tangent to $\partial U_C$ (the infimum is then attained at
+the tangent point). So $\{t : m_C(t) < 0\}$ is the open \emph{window} $(\arg c - \psi, \arg c + \psi)$, where $\psi = \psi(C) \in (0, \pi/2)$ is
+half the angle that $U_C$ subtends at $0$: $\sin\psi = R/|c|$, that is,
+\[ \cos^2 \psi(C) = \frac{(C^2 - |\rho|^2)(C^2 - 1)}{|C^2 - \rho|^2} . \tag{3.2}\label{eq:window} \]
+
+\begin{lemma}{Window width at the Gohberg--Krupnik value}{W}
+Let $\rho \ne 1$. Then $C = \GK_p(\rho)$ is the unique $C > \max(1, |\rho|)$ at which the window has width $2\psi(C) = 2\pi/\max(p, p')$.
+\end{lemma}
+\begin{proof}
+Since $\psi \in (0, \pi/2)$ and $\pi/\max(p, p') \in (0, \pi/2)$, the condition is $\cos^2\psi = \cos^2\theta_0$ (note
+$\cos^2(\pi/p) = \cos^2(\pi/p')$). With $X = C^2$, \eqref{eq:window} turns it into $(X - |\rho|^2)(X - 1) = \cos^2\theta_0 \, (X^2 - 2X \operatorname{Re}\rho + |\rho|^2)$,
+that is, after division by $\sin^2\theta_0$,
+\[ X^2 - \frac{1 + |\rho|^2 - 2 \cos^2\theta_0 \operatorname{Re}\rho}{\sin^2\theta_0}\, X + |\rho|^2 = 0 . \]
+Since $(1 + |\rho|^2)/\sin^2\theta_0 = (1 + |\rho|^2)(1 + \cot^2\theta_0)$, the middle coefficient is $1 + |\rho|^2 + |1 - \rho|^2\cot^2\theta_0$:
+this is the quadratic of \eqref{eq:GK}. Its roots have product $|\rho|^2$, so the smaller root is $|\rho|^2/\GK^2 < 1$ and is excluded by $C > 1$.
+\end{proof}
+
+
+
+\subsection{Non-real ratios}
+\begin{theorem}{Strict inequality off the real line}{A}
+Let $p \ne 2$ and $\rho \in \mathbb{C} \setminus \mathbb{R}$. Then $\|\Pp + \rho \Pm\|_p > \GK_p(\rho)$.
+\end{theorem}
+\begin{proof}
+Put $C = \GK_p(\rho)$; $C > \max(1, |\rho|)$ since $\rho \ne 1$.
+
+The two tangent lines from $0$ to $\partial U_C$ touch it at $\zeta_1, \zeta_2$; their arguments are zeros of $m_C$ that are $2\pi/p$ apart. Indeed, these points
+have the same modulus $r = (|c|^2 - R^2)^{1/2}$ and the arguments $\arg c \mp \psi$. By Lemma~\ref{lem:W} the angular gap is $2\pi/\max(p, p')$. If $p > 2$
+it is $2\pi/p$. If $p < 2$ it is $2\pi/p' = 2\pi - 2\pi/p$. After a relabeling, in both cases $t_2 \equiv t_1 + 2\pi/p \pmod{2\pi}$, where
+$t_k = \arg \zeta_k$. By the window description, $m_C(t_1) = m_C(t_2) = 0$, attained at radius $r$.
+
+At the fixed radius $r$ put $\mu(t) := G(r e^{it})/r^q$. Then $m_C \le \mu$ and $\mu(t_1) = \mu(t_2) = 0$, so
+\[ M(t) := m_C(t) + m_C(t + 2\pi/p) \ \le\ \widetilde M(t) := \mu(t) + \mu(t + 2\pi/p), \qquad \widetilde M(t_1) = 0 . \]
+
+To compute the first-order term of $\widetilde M$ at $t_1$, write $w = (\zeta + \rho)/(\zeta + 1)$ and $L = \log C - \log |w|$. Then
+$G = |\rho + \zeta|^p (e^{pL} - 1)$, and $L(\zeta_k) = 0$. So at $\zeta_k$,
+$(d/dt)\,G(r e^{it}) = p\, |\rho + \zeta_k|^p \, dL/dt$ and $dL/dt = -\operatorname{Re}\big(i\zeta\, w'/w\big)$, with
+$w'/w = (1 - \rho)/\big((\zeta + \rho)(\zeta + 1)\big)$. The ray through $\zeta_k$ is tangent to the level circle $|w| = C$ at $\zeta_k$, so
+$\operatorname{Re}(\zeta_k w'/w) = 0$, and therefore $|\operatorname{Re}(i\zeta_k w'/w)| = |\zeta_k w'/w|$. With $|\zeta_k + \rho| = C |\zeta_k + 1|$:
+\[ |\mu'(t_k)| = p\, |1 - \rho|\, r^{1-q}\, C^{p-1}\, |\zeta_k + 1|^{p-2} > 0 . \]
+The signs of $\mu'(t_1)$ and $\mu'(t_2)$ are opposite. The circle $|\zeta| = r$ meets $\partial U_C$ orthogonally at $\zeta_1$ and $\zeta_2$, and its arc between them lies in
+$U_C$. So, as $t$ increases, $\mu$ changes from positive to negative at one end of the window and from negative to positive at the other. Hence
+\[ \widetilde M'(t_1) = \pm\, p\, |1 - \rho|\, r^{1-q}\, C^{p-1} \big( |\zeta_1 + 1|^{p-2} - |\zeta_2 + 1|^{p-2} \big) . \]
+
+This first-order term vanishes only for real $\rho$. Since $p \ne 2$, $\widetilde M'(t_1) = 0$ if and only if $|\zeta_1 + 1| = |\zeta_2 + 1|$, that is,
+if and only if $-1$ lies on the perpendicular bisector of the chord $\zeta_1\zeta_2$. Both $0$ and $c$ are equidistant from $\zeta_1$ and $\zeta_2$, so this
+bisector is the line through $0$ and $c$, and the condition becomes $c \in \mathbb{R}$, that is, $C^2 - \rho \in \mathbb{R}$, or equivalently $\rho \in \mathbb{R}$.
+
+Hence, for $\rho \notin \mathbb{R}$, we get $\widetilde M'(t_1) \ne 0$ and $\widetilde M(t_1) = 0$. So $M(t) \le \widetilde M(t) < 0$ for
+some $t$ near $t_1$, and \eqref{eq:arch} gives $\|\Pp + \rho\Pm\|_p > C$.
+\end{proof}
+
+\begin{remark}[Remark (real ratios)]
+For real $\rho = \lambda$ the configuration is symmetric about the real axis and $\widetilde M'(t_1) = 0$, so the arch test must be decided at second
+order. Theorem~\ref{thm:L} does this when $\lambda>\lambda_{\mathrm{loc}}(p)$; unlike the first-order bound above, it needs a nondegenerate minimum in the radial variable.
+\end{remark}

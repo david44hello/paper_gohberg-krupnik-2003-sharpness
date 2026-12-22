@@ -7,7 +7,7 @@
 - **Short edition (latest version):** https://doi.org/10.5281/zenodo.23732817
 - **Short edition (`v5`):** https://doi.org/10.5281/zenodo.25533893
 - **Permanent record:** https://mathpreprints.org/WUARX.KVABQ
-- **Expanded companion (with further results):** https://doi.org/10.5281/zenodo.23732847
+- **Expanded version (with further results), v5:** https://doi.org/10.5281/zenodo.25542782 · https://mathpreprints.org/FKHDJ.VNSLF
 - **Timestamp proofs:** [https://github.com/david44hello/paper_gohberg-krupnik-2003-sharpness/tree/main/timestamps](https://github.com/david44hello/paper_gohberg-krupnik-2003-sharpness/tree/main/timestamps)
 
 ## Lean 4 Verification
@@ -17,6 +17,7 @@ Lean 4 source: https://github.com/david44hello/paper_gohberg-krupnik-2003-sharpn
 ## Repository Contents
 
 - [`paper/gohberg_krupnik_sharpness_short_v5.pdf`](paper/gohberg_krupnik_sharpness_short_v5.pdf) and [`paper/gohberg_krupnik_sharpness_short_v5.tex`](paper/gohberg_krupnik_sharpness_short_v5.tex) (with 16 companion `.tex` input files in `paper/`) — Short edition (`v5`, 24 pages).
+- `paper/expanded/` — Expanded version (v5, 27 pages): `gohberg_krupnik_sharpness_miscellanea_v5.pdf` and its LaTeX source `gohberg_krupnik_sharpness_miscellanea_v5.tex`. The Lean statements cover its Sections 1–5, not Section 6.
 - [`lean/`](lean/) — Lean 4 formalization on `main` (existing tags `v3.40`, `v3.70`, and `v3.90` preserved untouched; short edition `v5` cites proof tag `v3.90`).
 - [`interval/`](interval/) — interval calculations verifying the nine Appendix B numerical inequalities.
 - [`FILE_MANIFEST.json`](FILE_MANIFEST.json) — SHA-256 inventory of non-`lean/` files excluding `.github/`, `SHA256SUMS`, `timestamps/`, and itself.

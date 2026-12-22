@@ -28,8 +28,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5193,
-      "sha256": "7b133a8cbe7ae243b37342e0b28c89f59edd7a3e81de1e7f0f082a35492a0ce3"
+      "bytes": 5470,
+      "sha256": "6c1c8072805af88325a06b977f0cb6c14d0eb9c7c572c5ee5bc2587033bfd2b5"
     },
     {
       "path": "SHA256SUMS",
@@ -420,6 +420,11 @@
       "path": "lean/CLAIMS.json",
       "bytes": 228141,
       "sha256": "5e4746ee49af2fdda774e3cf9c6a27581faee46fd309b300c141a4f2967b1d30"
+    },
+    {
+      "path": "lean/GKSharp.lean",
+      "bytes": 122,
+      "sha256": "16d6ed42463a97691ef2a1332d6dafd98d34fe7ceb1edfaa0faa52d9577e4be5"
     },
     {
       "path": "lean/GKSharp/Audit.lean",
@@ -1882,11 +1887,6 @@
       "sha256": "664bbb402854081d86b8963540cc84c574f51a16075147901432df58fa7bd89d"
     },
     {
-      "path": "lean/GKSharp.lean",
-      "bytes": 122,
-      "sha256": "16d6ed42463a97691ef2a1332d6dafd98d34fe7ceb1edfaa0faa52d9577e4be5"
-    },
-    {
       "path": "lean/OPEN_ROWS.txt",
       "bytes": 331,
       "sha256": "748ab1078d713926f1a611a2d83e625153d8104702de6950ed9a776e4799f184"
@@ -1965,6 +1965,101 @@
       "path": "paper/endpoint_estimate.tex",
       "bytes": 3210,
       "sha256": "ea832ad2a5fce383b3acfc802c2c356dfd5c0626f788a52af954fbb33faed604"
+    },
+    {
+      "path": "paper/expanded/calculation_certificates.tex",
+      "bytes": 4919,
+      "sha256": "88eca3ff202c3e7b77d7ddbc90ba0625b1c61cf1fd3bb0f8868cdf3f768fcf36"
+    },
+    {
+      "path": "paper/expanded/endpoint_estimate.tex",
+      "bytes": 3210,
+      "sha256": "ea832ad2a5fce383b3acfc802c2c356dfd5c0626f788a52af954fbb33faed604"
+    },
+    {
+      "path": "paper/expanded/fig_disk.tex",
+      "bytes": 2140,
+      "sha256": "dd3917e5047bc06e39a9ed04e683a890bfb27ebfeca7c6327e2dbe21db4234ac"
+    },
+    {
+      "path": "paper/expanded/fig_obstacle.tex",
+      "bytes": 79159,
+      "sha256": "111f58006e539bf6d75ef7b76a1a1f60b5d01f9e3e2d4f3dbefdcec88f1afefa"
+    },
+    {
+      "path": "paper/expanded/fig_regions.tex",
+      "bytes": 9096,
+      "sha256": "9ca568000e6c632735a2fb9f5ea9ed7beb786abc7917b56d05afe0cacbd7f379"
+    },
+    {
+      "path": "paper/expanded/fig_regions_pair.tex",
+      "bytes": 9961,
+      "sha256": "293535e5c876414a5bf6e959a351b8277c70048adefd8c9bc5d2eceed4e985b6"
+    },
+    {
+      "path": "paper/expanded/gohberg_krupnik_sharpness_miscellanea_v5.pdf",
+      "bytes": 797536,
+      "sha256": "73d28e73657e6743c3442f817b443f5ccc1f0e2ec9f9874b914c0da5826736c7"
+    },
+    {
+      "path": "paper/expanded/gohberg_krupnik_sharpness_miscellanea_v5.tex",
+      "bytes": 33114,
+      "sha256": "cbe755c9d7791295a8851d5efe307174b33d1789dc6ac93ba543d64190838563"
+    },
+    {
+      "path": "paper/expanded/norm_correspondence.tex",
+      "bytes": 2907,
+      "sha256": "04146a0fa5d3182f66ed5abd022711c3195c52b39e7f4ea0bd323a91d5c77afd"
+    },
+    {
+      "path": "paper/expanded/preamble.tex",
+      "bytes": 1015,
+      "sha256": "62a406e3e20616e8a677892cecdd2613bbf856ae39da39053f371e3c2c5e6996"
+    },
+    {
+      "path": "paper/expanded/sec2_obstacle.tex",
+      "bytes": 9957,
+      "sha256": "dbef93849682fd6e026747683e73d1eea708143cbd93cffcd106370526520ee9"
+    },
+    {
+      "path": "paper/expanded/sec3_nonreal.tex",
+      "bytes": 6236,
+      "sha256": "bb3845db0d2831caed2e3004df13880c1f855af1c7b87f3f1d1f61692bd4ca6e"
+    },
+    {
+      "path": "paper/expanded/sec4a_criterion.tex",
+      "bytes": 9452,
+      "sha256": "ef65f5b1afe74a97ca6a1ec48a99558d5cb701688a995c2f7c789e818690e996"
+    },
+    {
+      "path": "paper/expanded/sec4b_failure.tex",
+      "bytes": 13372,
+      "sha256": "bbbed307109ded081d55b16b0d6d6c5c2591609c6708a1da11d2e7d636204518"
+    },
+    {
+      "path": "paper/expanded/sec5_sharp_inequality.tex",
+      "bytes": 12875,
+      "sha256": "e2b32c04b9dcfb7d8cc086af80be5cfa23909fba046ee6e49bb4ca9520f35862"
+    },
+    {
+      "path": "paper/expanded/sec5d_monotone.tex",
+      "bytes": 15971,
+      "sha256": "fd59678f3c2adeea23fae4423980f6bc809c515ab168def842980c6b909c1070"
+    },
+    {
+      "path": "paper/expanded/sec5e_cstar.tex",
+      "bytes": 2887,
+      "sha256": "72f0c729968945e73c7c1552b9dd11e05ffef084b555b76f0f9fff4ddb711465"
+    },
+    {
+      "path": "paper/expanded/sec5f_strip.tex",
+      "bytes": 6548,
+      "sha256": "3e6e1c98eddae0001299748c153e9538309347cb7b1a56e1b0cc84b0ee0faf51"
+    },
+    {
+      "path": "paper/expanded/sec6_further.tex",
+      "bytes": 13277,
+      "sha256": "26c01a5acaf43ad0a6a2096cdcd56fd73adb8bb6bf317d3592023a80337ad850"
     },
     {
       "path": "paper/fig_disk.tex",

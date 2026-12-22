@@ -1,0 +1,146 @@
+
+\subsection{\texorpdfstring{Monotonicity of $K_f$}{Monotonicity of Kf}}\label{sec:monotone}
+In this subsection we assume $-1<\lambda<1$; the endpoint $\lambda=-1$ is treated directly in the proof of Theorem~\ref{thm:C1}.
+Fix $\theta \in (0, \pi)$ and put the angles $a = \theta/2$, $b = \varepsilon a$ (so $a + b = q\theta$, $a - b = (1-q)\theta$). On the critical curve the
+radius $r = R(\theta) \in (0,1)$ is written as $r = \sin(\gamma - b)/\sin(\gamma + b)$ with $\gamma \in (b, \pi/2)$, and $X := \cos 2\gamma$.
+Write $D=(rs_2-s_1)+\lambda r(s_2-rs_1)$. With $r=\sin(\gamma-b)/\sin(\gamma+b)$, product-to-sum gives $s_1-rs_2=\sin2b\,\sin(a-\gamma)/\sin(\gamma+b)$ and $s_2-rs_1=\sin2b\,\sin(\gamma+a)/\sin(\gamma+b)$, so $D=0$ becomes
+\[ \mu = -\lambda = \frac{\sin(\gamma - a)\sin(\gamma + b)}{\sin(\gamma + a)\sin(\gamma - b)} . \tag{5.9}\label{eq:gamma} \]
+Hence $\lambda < 0$ for $\gamma > a$, $\lambda = 0$ at $\gamma = a$, and $\lambda > 0$ for $\gamma < a$. The identities \[ \begin{aligned} \lambda r&=-\frac{\sin(\gamma-a)}{\sin(\gamma+a)},\qquad s_2-rs_1=\frac{\sin(\gamma+a)\sin2b}{\sin(\gamma+b)},\\ |1+\lambda z_\theta|&=\frac{\sin2a}{\sin(\gamma+a)} \end{aligned} \] follow from \eqref{eq:gamma}, the formula for $r$ and the sine addition formulas; the last identity follows by squaring, since both sides are positive. Inserting them into the second form of \eqref{eq:Kfz} for
+$K_f$ gives $K_f = 2(1 + \mu) \exp L(a, \gamma)$ with $L = (1-q)\log\sin(\gamma - b) + q \log\sin(\gamma + b) + \varepsilon \log\sin 2a
+- \varepsilon\log\sin(\gamma + a) - \log \sin 2b$. With $u_1 = \theta$, $u_2 = \varepsilon\theta$, $u_3 = (1-\varepsilon)\theta$ let
+\[ \begin{aligned} \Pi(X) = {}& -(1-\varepsilon)^2 \sin u_1 \sin u_2\, X^2 + 2\varepsilon \sin u_3 (\sin u_1 - \sin u_2)\, X \\
+ &+ (1 + \varepsilon^2)\sin u_1 \sin u_2 - 2\varepsilon \sin u_1 \sin u_2 \cos u_3 - 2\varepsilon \sin^2 u_3 . \end{aligned} \]
+
+\begin{lemma}{Sign formula}{signformula}
+Along the level set $\lambda = \mathrm{const}$ of \eqref{eq:gamma}, for every $\lambda \in (-1, 1)$,
+\[ \frac{d \log K_f}{da} = \frac{\Pi(X)}{2 \sin\theta \, \sin(\varepsilon\theta)\, \sin(a - b)\,[\cos(a - b) - X \cos(a + b)]} , \]
+and the denominator is positive. Hence $K_f$ increases exactly where $\Pi(X) > 0$.
+\end{lemma}
+\begin{proof}
+First suppose $\lambda\ne0$. Let $M = \log|\sin(\gamma - a)| + \log\sin(\gamma + b) - \log\sin(\gamma + a) - \log\sin(\gamma - b)$, so the level set is $M = \log|\mu|$ and, by implicit differentiation along it,
+$d\log K_f/da = \mathcal E/M_\gamma$ with $\mathcal E = L_a M_\gamma - L_\gamma M_a$. With $p$ fixed and $b=\varepsilon a$, differentiation gives \[ \begin{aligned} L_a&=\varepsilon\big[q\cot(\gamma+b)-(1-q)\cot(\gamma-b)-\cot(\gamma+a)+2\cot2a-2\cot2b\big],\\ L_\gamma&=(1-q)\cot(\gamma-b)+q\cot(\gamma+b)-\varepsilon\cot(\gamma+a),\\ M_a&=-\cot(\gamma-a)-\cot(\gamma+a)+\varepsilon\big[\cot(\gamma+b)+\cot(\gamma-b)\big],\\ M_\gamma&=\cot(\gamma-a)+\cot(\gamma+b)-\cot(\gamma+a)-\cot(\gamma-b). \end{aligned} \] To clear the cotangents, put \[ \begin{aligned} U&=\sin(\gamma-a)\sin(\gamma+a)=\frac{\cos2a-X}{2},\\ V&=\sin(\gamma-b)\sin(\gamma+b)=\frac{\cos2b-X}{2},\\ N&=\sin2a\,V-\sin2b\,U,\qquad S=UV. \end{aligned} \] Cotangent sums and differences give \[ \begin{aligned} SM_\gamma&=N,&SM_a&=(\varepsilon U-V)\sin2\gamma,\\ SL_\gamma&=\tfrac12[(U-\varepsilon V)\sin2\gamma+\varepsilon N],\\ SL_a&=\tfrac\varepsilon2[(\varepsilon U-V)\sin2\gamma+N]+2\varepsilon UV(\cot2a-\cot2b). \end{aligned} \] In $S^2\mathcal E=(SL_a)(SM_\gamma)-(SL_\gamma)(SM_a)$ the terms $\pm\tfrac\varepsilon2(\varepsilon U-V)N\sin2\gamma$ cancel. Since $\sin^22\gamma=1-X^2$, \[ \mathcal ES=\frac{\varepsilon N^2-(U-\varepsilon V)(\varepsilon U-V)(1-X^2)}{2UV}+2\varepsilon(\cot2a-\cot2b)N. \]
+Write the first term as $\Pi_1(X)/2$, where $\Pi_1:=[\varepsilon N^2-(U-\varepsilon V)(\varepsilon U-V)(1-X^2)]/(UV)$. Its numerator vanishes where $U=0$ and where $V=0$: there $1-X^2$ equals $\sin^22a$, respectively $\sin^22b$, and $N$ equals $V\sin2a$, respectively $-U\sin2b$. So $\Pi_1$ is a quadratic polynomial in $X$. Its leading coefficient is $-(1-\varepsilon)^2$, and at $X=\pm1$ one finds $\Pi_1(\pm1)=4\varepsilon\sin^2(a-b)=2\varepsilon(1-\cos u_3)$. Hence $\Pi_1(X)=-(1-\varepsilon)^2X^2+1+\varepsilon^2-2\varepsilon\cos u_3$. Since $\sin2a\sin2b(\cot2a-\cot2b)=-\sin u_3$ and $2N=\sin u_3-(\sin u_1-\sin u_2)X$, this gives $2\sin u_1\sin u_2\,\mathcal ES=\Pi(X)$. From
+$\cot x - \cot y = \sin(y - x)/(\sin x \sin y)$,
+$M_\gamma = \sin(a - b)\,[\sin(\gamma + a)\sin(\gamma + b) + \sin(\gamma - a)\sin(\gamma - b)]/S = \sin(a - b)[\cos(a-b) - X\cos(a+b)]/S$.
+The factor $S$ cancels. Finally, $\cos(a - b) + \cos(a + b) = 2\cos a\cos b$ and $\cos(a - b) - \cos(a + b) = 2\sin a \sin b$ are positive, so
+$\cos(a - b) - X\cos(a + b) > 0$ for $|X| \le 1$. For $\lambda=0$ we pass to the limit in the final identity. The explicit root $R(\theta)$ in Section~\ref{subsec:mobius} is real-analytic in $\lambda$ near zero, and $K_f$ is positive and real-analytic there for each $0<\theta<\pi$.
+The coordinate $\gamma$ also varies smoothly: the derivative of $\sin(\gamma-b)/\sin(\gamma+b)$ with respect to $\gamma$ is $\sin(2b)/\sin^2(\gamma+b)>0$.
+Thus both sides of the formula in Lemma~\ref{lem:signformula} extend continuously to $\lambda=0$, where its denominator remains strictly positive.
+\end{proof}
+
+As in Section~\ref{subsec:mobius}, let $\omega = (1-q)\theta$. Then $\omega \in (0, \pi/(m+1))$, where $m := q/(1-q) = p/(2-p) > 1$, so that $q\theta = m\omega$. Put
+\[ \Psi_m(\omega) := \frac{m^2 \sin^2\omega - \sin^2(m\omega)}{\sin^4 \omega} , \qquad
+   W(\theta) := (1-\varepsilon)^2 \sin\theta \sin(\varepsilon\theta) - \varepsilon \sin^2((1-\varepsilon)\theta) . \]
+
+\begin{lemma}{One-variable form}{onevar}
+On the critical curve at parameter $\lambda \in (-1, 1)$, $K_f'(\theta)$ has the sign of $4(m^2-1)\lambda/(1+\lambda)^2-\Psi_m(\omega)$. In particular, $K_f$ increases at $\theta$ if and only if
+\[ \Psi_m(\omega) \;<\; \frac{4 (m^2 - 1)\, \lambda}{(1 + \lambda)^2} . \]
+\end{lemma}
+\begin{proof}
+Put $c_q = \cos(q\theta)$, $c_{\omega} = \cos\omega > 0$, $W_0 = (1-\varepsilon)^2 \sin\theta\sin(\varepsilon\theta)$. Using
+$c_{\omega}^2 - c_q^2 = \sin\theta \sin(\varepsilon\theta)$, $\sin u_3\, c_q/c_{\omega} = \sin u_1 - \sin u_2$ and, for the constant term, $\sin^2u_3=\sin^2u_1+\sin^2u_2-2\sin u_1\sin u_2\cos u_3$, one checks, by comparing the coefficients of $X^2$, $X$ and $1$, the identity
+\[ \Pi(X) = \frac{W}{c_{\omega}^2}\,(c_q^2 + c_{\omega}^2 - 2c_qc_{\omega}X) - W_0 \Big(X - \frac{c_q}{c_{\omega}}\Big)^2 . \tag{5.10}\label{eq:Pi} \]
+Let $\sigma = \sqrt{1 - X^2}\,\sin\omega$ and $\nu = c_q - Xc_{\omega}$. Since $\cos(2\gamma \mp \omega) = Xc_{\omega} \pm \sigma$, \eqref{eq:gamma} reads
+$\mu = (\nu - \sigma)/(\nu + \sigma)$, i.e.\ $\nu = ((1-\lambda)/(1+\lambda))\,\sigma$; here $\nu + \sigma =
+2\sin(\gamma + a)\sin(\gamma - b) > 0$. Then $c_q^2 + c_{\omega}^2 - 2c_qc_{\omega}X = \nu^2 + \sigma^2\cot^2\omega$,
+$c_q/c_{\omega} - X = \nu/c_{\omega}$ and $W_0 - W = \varepsilon\sin^2 2\omega$, so \eqref{eq:Pi} becomes
+\[ \Pi(X) = \frac{\sigma^2 \cot^2\omega}{c_{\omega}^2}\,\Big[\, W - 4\varepsilon\Big(\frac{1-\lambda}{1+\lambda}\Big)^2 \sin^4\omega \,\Big] . \]
+With $\theta = (m+1)\omega$, $\varepsilon\theta = (m-1)\omega$, $(1-\varepsilon)\theta = 2\omega$ and $\sin((m+1)\omega)\sin((m-1)\omega) =
+\sin^2(m\omega) - \sin^2\omega$ one finds $W/(4\varepsilon \sin^4\omega) = 1 - \Psi_m(\omega)/(m^2 - 1)$. Since $1 - (1-\lambda)^2/(1+\lambda)^2 =
+4\lambda/(1+\lambda)^2$, the sign of $\Pi$ is the sign of $4(m^2-1)\lambda/(1+\lambda)^2 - \Psi_m(\omega)$, and the lemma follows from Lemma~\ref{lem:signformula}.
+\end{proof}
+
+\begin{lemma}{Monotonicity for $\lambda \le 0$}{Bneg}
+For every $1 < p < 2$ and $\lambda \in (-1, 0]$, $K_f$ is strictly decreasing on $(0, \pi)$.
+\end{lemma}
+\begin{proof}
+The right side in Lemma~\ref{lem:onevar} is $\le 0$, while $\Psi_m(\omega) > 0$: since $\sin x / x$ decreases on $(0, \pi)$ and
+$\omega < m\omega < \pi - \omega$, we have $0 < \sin(m\omega) < m \sin\omega$ (the first inequality as $m\omega < \pi$).
+\end{proof}
+
+\begin{lemma}{Monotonicity for $p \ge 3 - \sqrt3$}{Bplus}
+If $3 - \sqrt 3 \le p < 2$, then $K_f$ is strictly decreasing on $(0, \pi)$ for every $\lambda \in (-1, 1)$.
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem:onevar} and $4\lambda/(1+\lambda)^2 < 1$ it suffices to show that $\Psi_m \ge m^2 - 1$, that is, $W \le 0$ on $(0,\pi)$. All of
+$\theta$, $\varepsilon\theta$, $(1-\varepsilon)\theta$ lie in $(0, \pi)$; by $\sin y = y\prod_n (1 - y^2/(n\pi)^2)$ and $\log(1-u) = -\sum_k u^k/k$,
+with $\xi_n = \theta/(n\pi) \in (0,1)$,
+\[ \log \frac{\varepsilon \sin^2((1-\varepsilon)\theta)}{(1-\varepsilon)^2 \sin\theta \sin(\varepsilon\theta)}
+ = \sum_{n \ge 1}\sum_{k \ge 1} \frac{\xi_n^{2k}}{k}\,\big[1 + \varepsilon^{2k} - 2(1-\varepsilon)^{2k}\big] \]
+(the prefactors $\varepsilon(1-\varepsilon)^2\theta^2$ cancel). The $k = 1$ bracket is $-(\varepsilon^2 - 4\varepsilon + 1) \ge 0$ for
+$\varepsilon \ge 2 - \sqrt3$; for $k \ge 2$, $2(1-\varepsilon)^{2k} \le 2(4 - 2\sqrt3)^2 < 0.58$. So the logarithm is positive and $W < 0$.
+\end{proof}
+
+\begin{lemma}{A single turning point for $p < 4/3$}{U}
+For $1 < m < 2$ (i.e.\ $1 < p < 4/3$), $\Psi_m$ is strictly increasing on $(0, \pi/2)$. Consequently, for every $\lambda \in (0, 1)$, $K_f$ is
+either strictly decreasing on $(0, \pi)$, or, for some $\theta_\lambda\in(0,\pi)$, strictly increasing on $(0, \theta_\lambda]$ and strictly decreasing on $[\theta_\lambda, \pi)$.
+\end{lemma}
+\begin{proof}
+Let $t=\sin^2\omega$ and $Y_m(t)=\cos(2m\omega)$. Since $(dt/d\omega)^2=4t(1-t)$ and $d^2t/d\omega^2=2-4t$, the equation $d^2Y_m/d\omega^2+4m^2Y_m=0$ becomes
+\[
+ t(1-t)Y_m''+(\tfrac12-t)Y_m'+m^2Y_m=0.
+\]
+Since $\cos(2m\omega)$ is even in $\omega$, it is an analytic function of $\omega^2$, and so of $t=\sin^2\omega$, near $0$. Writing $Y_m=\sum_{n\ge0}y_nt^n$ gives $y_0=1$ and
+\[
+ y_{n+1}=\frac{n^2-m^2}{(n+1)(n+\tfrac12)}y_n.
+\]
+The resulting series has radius of convergence at least $1$; both $\sum_n y_n\sin^{2n}\omega$ and $\cos(2m\omega)$ are analytic for $|\omega|<\pi/2$ and agree near $0$, so they agree on $(-\pi/2,\pi/2)$. This gives
+\[
+\sin^2(m\omega)=\tfrac12(1-Y_m(t))=\sum_{n\ge1}\frac{2^{2n-1}m^2\prod_{j=1}^{n-1}(j^2-m^2)}{(2n)!}t^n.
+\]
+Consequently
+\[ \Psi_m(\omega) = \frac{m^2 t - \sin^2(m\omega)}{t^2} = \sum_{n \ge 0} \beta_n t^n , \qquad
+   \beta_n = \frac{2^{2n+3}\, m^2 (m^2 - 1) \prod_{j=2}^{n+1} (j^2 - m^2)}{(2n+4)!} . \]
+For $1 < m < 2$ every factor is positive, so $\Psi_m$ is a power series in $t$ with positive coefficients, and $t$ increases on
+$(0,\pi/2)\supset(0,\pi/(m+1))$. By Lemma~\ref{lem:onevar}, the set on which $K_f$ increases is an initial interval.
+At $\omega_e=\pi/(m+1)$, $\sin(m\omega_e)=\sin\omega_e$, so
+\[
+\Psi_m(\omega_e)=\frac{m^2-1}{\sin^2\omega_e}>m^2-1>\frac{4(m^2-1)\lambda}{(1+\lambda)^2}.
+\]
+Thus $K_f$ decreases near $\theta=\pi$, which gives the dichotomy.
+\end{proof}
+
+\subsection{Proofs of Theorems~\ref{thm:C1} and~\ref{thm:B}}\label{subsec:proofsC1B}
+\begin{proposition}{Reduction}{red}
+Let $1 < p < 2$ and $\lambda \in [-1, 1)$. If $K_f$ is strictly decreasing on $(0, \pi)$, then $\mathcal{D}_C \ge 0$ on $\mathbb{C}$, with equality only at
+$z_*$ and $\bar z_*$.
+\end{proposition}
+\begin{proof}
+As $K_f(\theta_0) = K$, by \eqref{eq:dPhi} the function $\Lambda$ decreases strictly on $(0, \theta_0]$ and increases strictly on
+$[\theta_0, \pi)$. So $\Lambda(\theta) > \Lambda(\theta_0) = 0$ for $\theta \ne \theta_0$, the limit $\Lambda(0^+)$ exists and is positive, and $\Phi(\rho_0) =
+(1-\lambda)^p\Lambda(0^+) > 0$, since $w(\theta) \to \rho_0$ and $\Phi$ is continuous.
+
+Let $I := [0, \rho_0]$ if $\lambda \le 0$ and $I := [\sqrt\lambda, \rho_0]$ if $\lambda > 0$. In the interior of $I$,
+$Q_{\mathbb{R}} := Q(\rho) = (\rho - \lambda)(1 - \rho) > 0$ and
+\[ \Phi'(\rho) = -(1-\lambda)^p p\rho^{p-1} - Kq Q_{\mathbb{R}}^{q-1}(1 + \lambda - 2\rho) = qQ_{\mathbb{R}}^{q-1}(2\rho - 1 - \lambda)\big[K - K_{\mathbb{R}}(\rho)\big] ,
+   \ \ K_{\mathbb{R}} := \frac{2(1-\lambda)^p\rho^{p-1}Q_{\mathbb{R}}^{1-q}}{2\rho - 1 - \lambda} . \]
+For $\rho \le \rho_1 := (1+\lambda)/2$ both terms of the middle expression are $\le 0$, the first $< 0$. On $(\rho_1, 1)$, $(\log K_{\mathbb{R}})' =
+[\varepsilon/\rho - 2/(2\rho - 1 - \lambda)] - (1-q)(2\rho - 1 - \lambda)/Q_{\mathbb{R}} < 0$, since $\varepsilon(2\rho - 1 - \lambda) < 2\rho$. Suppose
+$\rho_0 > \rho_1$. As $\theta \to 0^+$, we have $w(\theta) \to \rho_0$, $\operatorname{Re} v > 0$ and $K - K_f(\theta) < 0$, so $\operatorname{Re}\nabla\Phi(w(\theta))
+< 0$. Since $\Phi$ is $C^1$ near $\rho_0$ (because $Q_{\mathbb{R}}(\rho_0) > 0$), it follows that $\Phi'(\rho_0) \le 0$, i.e.\ $K_{\mathbb{R}}(\rho_0) \ge K$; hence $K_{\mathbb{R}} > K$
+and $\Phi' < 0$ on $(\rho_1, \rho_0)$. Thus $\Phi' < 0$ in the interior of $I$ (for $\lambda = -1$, $I = \{0\}$) and $\Phi$ is continuous on $I$, so $\Phi \ge \Phi(\rho_0) > 0$ on $I$.
+
+Now let $\rho \ge 0$, and $\rho \ge \sqrt\lambda$ if $\lambda > 0$. If $\rho > \rho_0$, \eqref{eq:circ} and (E3) give
+$\min_{|w| = \rho}\Phi = (1-\lambda)^p\Lambda(\theta)$ with $\rho(\theta) = \rho$: this is nonnegative, and it vanishes only for $\rho = C$, at $w(\theta_0)$ and
+$\overline{w(\theta_0)}$. If $\rho \in I$, the minimum is $\Phi(\rho) > 0$ by (E3) and the bound on $I$ just proved. By \eqref{eq:mob}, $\mathcal{D}_C \ge 0$ on $\mathbb{C} \setminus \{-1\}$ (on
+$\{|z| \le 1/\sqrt\lambda\} \setminus \{-1\}$ if $\lambda > 0$), with zeros only at $z_*$ and $\bar z_*$.
+
+At the point $z=-1$, continuity gives $\mathcal{D}_C(-1) \ge 0$. As $C^p|1+z|^p - |1 + \lambda z|^p$ is $C^1$ ($p > 1$) and $\operatorname{Re}(-1 + iy)^q =
+\cos(q\pi) + q\sin(q\pi)|y| + O(y^2)$, $\mathcal{D}_C(-1 + iy) = \mathcal{D}_C(-1) + cy - Kq\sin(q\pi)|y| + o(y)$ for some real $c$; so $-1$ is not a local minimum. If $\mathcal{D}_C(-1)$ were $0$, then $-1$ would be a minimum, since $\mathcal{D}_C\ge0$; hence $\mathcal{D}_C(-1)>0$.
+
+For $\lambda>0$, Lemma~\ref{lem:I} extends $\mathcal{D}_C \ge 0$ from $\{|z| \le 1/\sqrt\lambda\}$ to $\mathbb{C}$, without new zeros.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:C1}] Let $1 < p < 2$. For $\lambda \in (-1, 0]$, $K_f$ is strictly decreasing by Lemma~\ref{lem:Bneg}. For $\lambda = -1$,
+$R \equiv 1$, $B = 4\sin^2(\theta/2)$, $Y = 4\cos(\theta/2)\sin(\varepsilon\theta/2)$, and \eqref{eq:Kfz} gives $K_f =
+2^p\sin^{\varepsilon}(\theta/2)/\sin(\varepsilon\theta/2)$, with $(\log K_f)' = (\varepsilon/2)[\cot(\theta/2) - \cot(\varepsilon\theta/2)] < 0$.
+Propositions~\ref{prop:red} and~\ref{prop:Q} give $\|\Pp + \lambda\Pm\|_p = \GK_p(\lambda)$, with equality in $(*)$ only at $z_*$ and $\bar z_*$. For
+$p > 2$ use $N_p(\lambda) = N_{p'}(\lambda)$ and $\GK_p = \GK_{p'}$ (Section~\ref{subsec:GK}); for $p = 2$ both sides are $\max(1, |\lambda|)$.
+\end{proof}
+\begin{proof}[Proof of Theorem~\ref{thm:B}] We first prove (a) for $3 - \sqrt3 \le p \le 3 + \sqrt3$. Let $3 - \sqrt3 \le p < 2$. For $\lambda \in (-1, 1)$, $K_f$ is strictly decreasing by Lemma~\ref{lem:Bplus}, and
+Propositions~\ref{prop:red} and~\ref{prop:Q} give $N_p(\lambda) = \GK_p(\lambda)$; the case $\lambda = -1$ is covered by Theorem~\ref{thm:C1}, and $\lambda = 1$ is trivial
+($\Pp + \Pm = I$, $\GK_p(1) = 1$). For $|\lambda| > 1$, $N_p(\lambda) = |\lambda| N_p(1/\lambda)$ (Section~\ref{sec:intro}) and $\GK_p(\lambda) =
+|\lambda|\GK_p(1/\lambda)$ (in \eqref{eq:GK}, $\lambda \mapsto 1/\lambda$ amounts to $X \mapsto X/\lambda^2$). Duality covers $2 < p \le 3 + \sqrt3
+= (3 - \sqrt3)'$, and $p = 2$ is trivial. Part (a) for $p_0 \le p < 3 - \sqrt3$ (and, by duality, $3 + \sqrt3 < p \le p_0'$) is
+Proposition~\ref{prop:strip} in Section~\ref{sec:strip}; part (b) is Proposition~\ref{prop:F} and duality. Part~(c) follows from (a) and Theorem~\ref{thm:A}.
+\end{proof}

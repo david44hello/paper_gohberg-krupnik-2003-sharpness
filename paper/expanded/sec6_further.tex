@@ -1,0 +1,81 @@
+
+\section{Further results}\label{sec:further}
+
+This section collects further results; none of them is used in Sections 1--5. The chord inequality of Lemma~\ref{lem:chord} holds for half-widths up to $\pi/q$, not only for the arch; applied to the obstacle, wider chords give lower bounds for the norm, strictly above the Gohberg--Krupnik bound, each proved at one explicit choice of $C$, $c$ and $s$ (Proposition~\ref{prop:lowerbounds}). We also show that the window of Section~3 already yields the Gohberg--Krupnik bound, compare the two ways in which sharpness fails for positive ratios, show that the exponent $3-\sqrt3$ in Lemma~\ref{lem:Bplus} is optimal, give a second proof of Proposition~\ref{prop:strip}, and report runs of the programs on false claims, which they did not certify. In this section $\rho$ again denotes a complex ratio, as in Sections~1--3.
+
+\subsection{Wide chords and explicit lower bounds}\label{subsec:wide}
+
+The arch test~\eqref{eq:arch} uses the chord inequality of Lemma~\ref{lem:chord} with half-width $s=\pi/(2q)=\pi/p$. Wider chords give further necessary conditions.
+
+\begin{lemma}{Wide chords}{WC}
+Let $1<p<2$, $\rho\in\mathbb C$ and $C>\max(1,|\rho|)$, and suppose that $N_p(\rho)\le C$. Then for every $c\in\mathbb R$ and every $s\in[\pi/p,\pi]$,
+\begin{equation}\label{eq:WC}
+m_C(c-s)+m_C(c+s)\ \ge\ 2\cos(qs)\,m_C(c).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+By Theorem~\ref{thm:R} there is a $q$-subtrigonometric $\varphi\le m_C$. Since $q<1$, we have $s\le\pi<\pi/q$, so Lemma~\ref{lem:chord} applies; and $\cos(qs)\le0$ because $qs\in[\pi/2,q\pi]$. Hence
+\[ m_C(c-s)+m_C(c+s)\ \ge\ \varphi(c-s)+\varphi(c+s)\ \ge\ 2\cos(qs)\,\varphi(c)\ \ge\ 2\cos(qs)\,m_C(c). \qedhere \]
+\end{proof}
+
+For $s=\pi/p$ the right side of~\eqref{eq:WC} vanishes and the lemma is the arch test. If \eqref{eq:WC} fails for some choice of $c$ and $s$, then $N_p(\rho)>C$. Because $m_C$ enters the left side minus the right side of \eqref{eq:WC} with the nonnegative coefficients $1$, $1$ and $-2\cos(qs)$, a failure can be certified by \emph{upper} bounds for $m_C$: by definition $m_C(t)\le\Gamma_C(y,t)$ for every real $y$. Such upper bounds are explicit values of an elementary function and can be enclosed by interval arithmetic. For $p>2$ one applies the lemma at $p'$, using $N_p(\rho)=N_{p'}(\bar\rho)$.
+
+Taking $c=0$ and $s$ slightly larger than $\theta_0$ gives a second proof that the positive-axis test is necessary (the implication $h(\lambda,p)<0\Rightarrow N_p(\lambda)>\GK_p(\lambda)$ of Section~\ref{subsec:second}).
+
+\begin{corollary}{First-order wide chord}{WC0}
+Let $1<p<2$ and $\lambda\in(-1,1)$. If $h(\lambda,p)<0$, then $N_p(\lambda)>\GK_p(\lambda)$.
+\end{corollary}
+
+\begin{proof}
+Put $C=\GK_p(\lambda)$, so that $h(\lambda,p)=m_C(0)-K$; since $\lambda\ne1$, $C>\max(1,|\lambda|)$ (Section~3), so Lemma~\ref{lem:WC} applies. The obstacle is even, since $\lambda$ is real. Take $c=0$ and $s=\theta_0+d$ with small $d>0$. By Lemma~\ref{lem:E} and Section~\ref{subsec:contact}, $m_C(\theta_0)=0$ and $m_C$ is differentiable at $\theta_0$ with $m_C'(\theta_0)=-qK$, so $m_C(s)=-qKd+o(d)$. Also $\cos(q\theta_0)=0$ and the derivative of $\cos(qs)$ at $s=\theta_0$ is $-q$, so $\cos(qs)=-qd+o(d)$. Therefore
+\[ m_C(-s)+m_C(s)-2\cos(qs)\,m_C(0)\ =\ 2qd\,\bigl(m_C(0)-K\bigr)+o(d), \]
+which is negative for small $d>0$. This violates~\eqref{eq:WC}, so $N_p(\lambda)>C$ by Lemma~\ref{lem:WC}.
+\end{proof}
+\noindent This proof does not use the results of \cite[Section~3]{HKV}, which the proof of Proposition~\ref{prop:Q} needs.
+
+Proposition~\ref{prop:lowerbounds} below treats two sample pairs. For $\lambda=\frac12$ and $p=21/20$ the ratio lies below $\lambda_{\mathrm{loc}}(21/20)=0.5545\ldots$, so Theorem~\ref{thm:L} does not apply; strict inequality follows from Proposition~\ref{prop:Q}, since~\eqref{eq:edgeaxis} with $\vartheta=\frac12$ gives $h(\frac12,\frac{21}{20})<-0.15$. For $\lambda=\frac35$ and $p=8$, strict inequality follows from Theorem~\ref{thm:L} at $p'=8/7$, since $\frac35>\lambda_{\mathrm{loc}}(8/7)=0.5447\ldots$. The two bounds of Proposition~\ref{prop:lowerbounds} also bound the gap $N_p(\lambda)-\GK_p(\lambda)$ from below. Each is proved by showing that~\eqref{eq:WC} fails at one explicit choice of $C$, $c$ and $s$, using upper bounds for $m_C$.
+
+\begin{proposition}{Two explicit lower bounds}{lowerbounds}
+\[ \|\Pp+\tfrac12\Pm\|_{21/20}\ >\ 3.53\ >\ \GK_{21/20}(\tfrac12)=3.4977039\ldots, \qquad \|\Pp+\tfrac35\Pm\|_{8}\ >\ 1.468\ >\ \GK_{8}(\tfrac35)=1.4570\ldots \]
+\end{proposition}
+
+\begin{proof}
+For the first bound take $p=21/20$, $C=353/100$, $c=0$, $s=\pi-51741/10^6$, $y_0=41/250$ and $y_1=3/250$. Since $m_C$ is even, $m_C(\pm s)\le\Gamma_C(y_1,s)$; also $m_C(0)\le\Gamma_C(y_0,0)$ and $\cos(qs)<0$. Hence the quantity
+\[ S:=2\,\Gamma_C(y_1,s)-2\cos(qs)\,\Gamma_C(y_0,0) \]
+is an upper bound for the left side of~\eqref{eq:WC} minus its right side. Interval arithmetic at $160$ bits gives $S<-0.00196$, so~\eqref{eq:WC} fails and $\|\Pp+\frac12\Pm\|_{21/20}>353/100=3.53$ by Lemma~\ref{lem:WC}.
+
+For the second bound, $N_8(\frac35)=N_{8/7}(\frac35)$ by duality. Take $p=8/7$, $C=367/250$, $c=0$, $s=\pi-27361/200000$, $y_0=13/25$ and $y_1=101/1000$; the same evaluation gives $S<-0.00074$, so $\|\Pp+\frac35\Pm\|_{8/7}>367/250=1.468$. The repository~\cite{Support} also contains two further programs, not part of the recorded runs, that prove both bounds again.
+\end{proof}
+
+\subsection{The Gohberg--Krupnik bound from the window}\label{subsec:window}
+
+The window of Section~3.1 also gives the lower bound $N_p(\rho)\ge\GK_p(\rho)$ itself. Let $p\ne2$, $\rho\ne1$ and $\max(1,|\rho|)<C<\GK_p(\rho)$ (for $p=2$ or $\rho=1$ we have $\GK_p(\rho)=\max(1,|\rho|)$, and the bound is the one in Section~\ref{subsec:obstacle}). As $C$ decreases to $\max(1,|\rho|)$, the right side of~\eqref{eq:window} tends to $0$ (its denominator stays positive, since $\rho\ne1$), so $\psi(C)\to\pi/2$. Since $\psi$ is continuous and, by Lemma~\ref{lem:W}, $\psi(C)=\pi/\max(p,p')$ only at $C=\GK_p(\rho)$, we have $\psi(C)>\pi/\max(p,p')$ for every such $C$: the open window $\{t:m_C(t)<0\}$ is longer than $2\pi/\max(p,p')$.
+
+If $p>2$, the window then contains two angles $t$ and $t+2\pi/p$. If $p<2$, the two angles $t$ and $t+2\pi/p$ split the circle into arcs of lengths $2\pi/p$ and $2\pi/p'$, and $t$ can be chosen so that the window contains the closed arc of length $2\pi/p'$, hence both of its endpoints. In both cases $m_C(t)+m_C(t+2\pi/p)<0$, so the arch test~\eqref{eq:arch} gives $\|\Pp+\rho\Pm\|_p>C$. Letting $C\uparrow\GK_p(\rho)$ gives $\|\Pp+\rho\Pm\|_p\ge\GK_p(\rho)$. Thus the circle form of the Gohberg--Krupnik bound follows from Theorem~\ref{thm:R} and Lemma~\ref{lem:W}, without~\cite{GK} or Lemma~\ref{lem:normcorrespondence}.
+
+\subsection{The two failure mechanisms for positive ratios}\label{subsec:failsize}
+
+Both ways in which sharpness fails for $0<\lambda<1$ are chord conditions at $\theta_0$: Theorem~\ref{thm:L} is the arch test at second order, and Corollary~\ref{cor:WC0} is the wide-chord inequality~\eqref{eq:WC} at first order. Let $1<p<p_c$, and let $\lambda_1(p)$ be as in Section~\ref{subsec:second}. The first-order condition starts to fail at smaller ratios: $\lambda_1(p)<\lambda_{\mathrm{loc}}(p)$ by Proposition~\ref{prop:edge}, so the positive-axis test already fails at ratios where the second-order condition still holds. For example, at $p=1.05$, numerically $\lambda_1\approx0.391$ while $\lambda_{\mathrm{loc}}=0.5545\ldots$, and the ratio $\lambda=\frac12$ of the first bound in Proposition~\ref{prop:lowerbounds} lies between the two.
+
+We evaluated $h(\cdot,p)$ in double precision at $200$ equally spaced ratios in $[0.01,0.999]$, for eleven values of $p$ between $1.0005$ and $1.2134$ (this scan is not part of the supporting calculations). In each case $h(\cdot,p)$ changed sign exactly once on this grid, so the set $\{\lambda\in(0,1):h(\lambda,p)\ge0\}$ appeared to be an interval $(0,\lambda_1(p)]$. If this holds for every $1<p<p_c$, then $h\ge0$ forces $\lambda\le\lambda_1(p)<\lambda_{\mathrm{loc}}(p)$, so the second condition of Theorem~\ref{thm:Cstar} is redundant there (the question left open after Theorem~\ref{thm:classification}), and the sharp positive ratios are exactly $(0,\lambda_1(p)]$. We do not prove this interval property.
+
+\subsection{The exponent \texorpdfstring{$3-\sqrt3$}{3-sqrt(3)} is optimal in Lemma~\ref{lem:Bplus}}\label{subsec:optimal}
+
+\begin{proposition}{Optimality of $3-\sqrt3$}{optimal}
+If $1<p<3-\sqrt3$, then for every $\lambda<1$ sufficiently close to $1$ the function $K_f$ is not monotone on $(0,\pi)$.
+\end{proposition}
+
+\begin{proof}
+Write $\varepsilon=p-1$, so $p<3-\sqrt3$ means $\varepsilon<2-\sqrt3$. In the proof of Lemma~\ref{lem:Bplus}, the logarithm of $\varepsilon\sin^2((1-\varepsilon)\theta)/\bigl((1-\varepsilon)^2\sin\theta\sin(\varepsilon\theta)\bigr)$ is the double series with brackets $1+\varepsilon^{2k}-2(1-\varepsilon)^{2k}$. For $\varepsilon<2-\sqrt3$ the bracket with $k=1$, namely $-(\varepsilon^2-4\varepsilon+1)$, is negative. The terms with $k=1$ sum to $-(\varepsilon^2-4\varepsilon+1)\theta^2/6$, since $\sum_n(n\pi)^{-2}=1/6$. Each bracket has absolute value at most $2$ and $\sum_{k\ge2}\xi^{2k}/k\le\xi^4/(2(1-\xi^2))$, so the remaining terms are bounded in absolute value by $(\pi^4/90)(\theta/\pi)^4/(1-(\theta/\pi)^2)=O(\theta^4)$. Hence the logarithm is negative for small $\theta>0$, that is, $W(\theta)>0$. By the identity $W/(4\varepsilon\sin^4\omega)=1-\Psi_m(\omega)/(m^2-1)$ from the proof of Lemma~\ref{lem:onevar}, this means $\Psi_m(\omega)<m^2-1$ at the corresponding $\omega=(1-q)\theta$. Since $4(m^2-1)\lambda/(1+\lambda)^2\to m^2-1$ as $\lambda\to1$, Lemma~\ref{lem:onevar} shows that $K_f$ increases at this $\theta$ for every $\lambda$ sufficiently close to $1$. On the other hand, at $\omega_e=\pi/(m+1)$ we have $\sin(m\omega_e)=\sin\omega_e$, so $\Psi_m(\omega_e)=(m^2-1)/\sin^2\omega_e>m^2-1$, and $K_f$ decreases near $\theta=\pi$ for every $\lambda\in(0,1)$, as in the proof of Lemma~\ref{lem:U}. So $K_f$ is not monotone.
+\end{proof}
+\noindent Since $p_0<3-\sqrt3$, Proposition~\ref{prop:red} does not apply on $[p_0,3-\sqrt3)$ for $\lambda$ near $1$; this is why Section~\ref{sec:strip} proves the positive-axis test directly.
+
+\subsection{\texorpdfstring{A second proof of Proposition~\ref{prop:strip}}{A second proof of the remaining exponent strip}}\label{subsec:secondroute}
+
+In the proof of Proposition~\ref{prop:strip}, the Case~1 corner $p\in[p_0,1.2341027]$, $0<\delta\le0.05$ is handled by the expansion in $\eta$ that Lemma~\ref{lem:J} provides. An independent program proves $g>0$ on the smaller corner $[p_0,1.2337027]\times(0,0.01]$ in $(p,\delta)$ by Taylor's formula in the original coordinates. Fix $p$, put $s_*=s_*(p)$ and $\mathbf v=(s-s_*,\delta)^{\mathsf T}$, and let $\nabla^2 g(\delta,s)$ be the Hessian of $g$ with respect to the ordered pair $(s,\delta)$. At the base point $s=s_*$, $\delta=0$ the derivative of $g$ in $s$ vanishes, since $s_*$ minimizes $g(0,\cdot)$. The derivative in $\delta$ is $\frac12(pA+1-q)\,\Omega(p)$, with $pA+1-q>0$. Indeed, differentiating $g(\delta,s_*)=\Theta(\delta)g(\delta^\sharp,s^\sharp)$ (Lemma~\ref{lem:J}) at $\delta=0$, with $\Theta(0)=1$, $\Theta'(0)=pA+1-q$ (because $C'(0)=A$), $d\delta^\sharp/d\delta=-1$ and $\partial_sg(0,s_*)=0$, gives $2\,\partial_\delta g(0,s_*)=(pA+1-q)\,\Omega(p)$. Thus
+\[ g(\delta,s)=\Omega(p)\,\bigl(1+\tfrac12(pA+1-q)\,\delta\bigr)+\int_0^1(1-t)\,\mathbf v^{\mathsf T}\nabla^2 g\bigl(t\delta,s_*+t(s-s_*)\bigr)\mathbf v\,dt. \]
+Since $\Omega(p)\ge0$ for $p\ge p_0$, it suffices that the Hessian is positive definite. The program proves this at 120 bits on the rectangle $1/4\le s\le27/100$, $0\le\delta\le0.01$, for every $p\in[1.2336025,1.2337027]$, using 1385 boxes. Since $[1/4,27/100]$ contains $s_*(p)$, the rectangle contains every segment from $(s_*,0)$ to one of its points. Values of $s$ outside $[1/4,27/100]$ are covered by mean-value boxes and the tail bounds in $s$, and a second, independent program covers the rest of the strip, $[1.2336025,1.268]\times[0.01,1]$ and $[1.2337027,1.268]\times[0,0.01]$ (7938 boxes and 920 tail rectangles). These two programs are in the repository~\cite{Support} but are not part of the recorded runs of Appendix~\ref{app:certificates}. At $p=p_0$, $s=s_*$, $\delta=0$ the Schur complement $(g_{\delta\delta}-g_{s\delta}^2/g_{ss})/2$ equals $e_2(\sigma_*)\approx0.1092$, where $\sigma_*=s_*(p_0)$: at $p=p_0$ both are the coefficient of $\delta^2$ in $\min_s g(\delta,s)$, since $\delta=\eta+O(\eta^2)$ and $V=1+O(\eta)$. So the two methods agree there.
+
+\subsection{Checks of the programs}\label{subsec:checks}
+The programs were also run on false claims, and they did not certify them. For instance, the program for case~(c) of the proof of Proposition~\ref{prop:edge} did not certify $g<0$ when $s=1/50$ replaces $s=1371/5000$; the program for the sign of $\Omega$ did not certify $\Omega<0$ on $[1.2336027-10^{-9},1.2336027]$, where $\Omega>0$; and the program for Case~2 of Proposition~\ref{prop:strip} did not certify $g>3\times10^{-4}$ on a box where the numerical minimum of $g$ is $2.93\times10^{-4}$.

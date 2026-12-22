@@ -1,0 +1,20 @@
+
+\subsection{An exact criterion for positive ratios}\label{subsec:Cstar}
+\noindent\emph{Proof of Theorem~\ref{thm:Cstar}.} Let $1 < p < 2$ and $0 < \lambda < 1$. Recall from Section~\ref{subsec:Kf} that the function $\Lambda(\theta)=\mathcal{D}_C(z_\theta)/|1+z_\theta|^p$ satisfies $\Lambda'(\theta) = c(\theta)\,(K - K_f(\theta))$ with $c(\theta) > 0$, $\Lambda(\theta_0) = 0$ and $K_f(\theta_0) = K$.
+
+\emph{``If''.} Assume $h(\lambda, p) \ge 0$ and $\lambda < \lambda_{\mathrm{loc}}(p)$. By Lemma~\ref{lem:Pc}(b), the left side of \eqref{eq:localfail} is less than $1$. We first show that $K_f'(\theta_0)<0$. At $\theta=\theta_0$ we have $m\omega=q\theta_0=\pi/2$ and $\sin\omega=c_0$, so $\Psi_m(\omega)=(m^2c_0^2-1)/c_0^4$. Since $m^2/(m^2-1)=pp'/4$ and $1/(m^2-1)=pp'/4-1$,
+\[ \frac{\Psi_m(\omega)}{m^2-1}=\frac{1-(pp'/4)s_0^2}{c_0^4} , \]
+so $\Psi_m(\omega)>4(m^2-1)\lambda/(1+\lambda)^2$ is equivalent to $(pp'/4)s_0^2+4\lambda c_0^4/(1+\lambda)^2<1$. Lemma~\ref{lem:onevar} therefore gives $K_f'(\theta_0)<0$.
+\par Since $3-\sqrt3<4/3$, Lemma~\ref{lem:U} (for $p<4/3$) and Lemma~\ref{lem:Bplus} (for $p\ge3-\sqrt3$)
+together cover $1<p<2$. They show that $K_f$ is either decreasing, or increasing on $(0,\theta_\lambda]$ and decreasing afterwards; in the second case
+$\theta_\lambda < \theta_0$, because $K_f'(\theta_0)<0$ whereas $K_f'\ge0$ on $(0,\theta_\lambda]$. Hence $\{K_f < K\} = (0, \theta_a) \cup (\theta_0, \pi)$ for some $\theta_a \in [0, \theta_0)$, so $\Lambda$ increases on
+$(0, \theta_a)$, decreases to $\Lambda(\theta_0) = 0$ on $(\theta_a, \theta_0)$, and increases on $(\theta_0, \pi)$. Thus
+$\Lambda \ge \min(\Lambda(0^+), 0)$ and $\Lambda > 0$ away from $\theta_0$ unless $\Lambda(0^+) < 0$.
+\par But $\Lambda(0^+) =
+\Phi(\rho_0)/(1-\lambda)^p$ with $\rho_0$ real, i.e.\ a value of $\mathcal{D}_C/|1+z|^p$ on the positive axis, which is $\ge 0$ because $h\ge0$ means $\mathcal{D}_C(x)\ge0$ for every $x>0$. On a circle $|w| = \rho > \rho_0$ the minimum of $\Phi$ is attained at
+the critical point (Lemma~\ref{lem:A}, (E3)) and equals $(1-\lambda)^p \Lambda(\theta(\rho)) \ge 0$. For $\sqrt\lambda\le\rho\le\rho_0$, by (E3) the minimum of $\Phi$ on $|w|=\rho$ is attained at $w=\rho$. These points form the real
+segment $[\sqrt\lambda,\rho_0]$ and correspond to positive $z=(1-w)/(w-\lambda)$, so $h\ge0$ gives $\Phi\ge0$ on these circles; Lemma~\ref{lem:I} treats $|w|<\sqrt\lambda$. So $(*)$ holds (at $z=-1$ by continuity), and
+Proposition~\ref{prop:Q} gives $\|\Pp + \lambda\Pm\|_p = \GK_p(\lambda)$.
+
+\emph{``Only if''.} If $h(\lambda, p) < 0$, then $(*)$ fails on the positive axis and the norm exceeds $\GK$ (Proposition~\ref{prop:Q}). If $\lambda >
+\lambda_{\mathrm{loc}}(p)$, Theorem~\ref{thm:L} gives the same. At $\lambda = \lambda_{\mathrm{loc}}(p)$ ($1 < p < p_c$), $h < 0$ by Proposition~\ref{prop:edge}, so again the norm exceeds $\GK$. \qed
