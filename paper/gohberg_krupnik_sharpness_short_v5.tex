@@ -1,0 +1,216 @@
+\documentclass[10pt]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{xurl}
+\usepackage[hypertexnames=false]{hyperref}
+\interfootnotelinepenalty=10000
+\skip\footins=7pt plus 6pt minus 3pt
+\hypersetup{colorlinks,linkcolor=black,citecolor=black,urlcolor=blue}
+\hypersetup{pdftitle={When is the Gohberg--Krupnik (1992) lower bound for aI+bH sharp? Exactly when Re(a conj(b)) = 0, for 1.2336... <= p <= 5.2807..., p != 2},pdfauthor={Dave Goel}, pdfsubject={2020 MSC: 42A50, 47A30; 31A05, 65G30}, pdfkeywords={Riesz projection, Hilbert transform, best constants, Gohberg--Krupnik bound, subharmonic minorant, interval arithmetic}}
+\input{preamble.tex}
+\usepackage{booktabs}
+\usepackage{array,placeins}
+\usepackage{pgfplots}
+\usetikzlibrary{patterns}
+\pgfplotsset{compat=1.18}
+\numberwithin{equation}{section}
+\geometry{margin=0.9in, top=0.8in, bottom=0.9in}
+\newcommand{\Pp}{P_{+}}
+\newcommand{\Pm}{P_{-}}
+\newcommand{\GK}{\mathrm{GK}}
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\open}[1]{\textbf{[OPEN: #1]}}
+
+\title{When is the Gohberg--Krupnik (1992) lower bound\\ for $aI+bH$ sharp?\\ Exactly when $\operatorname{Re}(a\bar b)=0$, for $1.2336\ldots\le p\le 5.2807\ldots$, $p\ne2$}
+\author{Dave Goel}
+\date{}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\begin{center}\vspace{-1.4\baselineskip}\small \href{https://doi.org/10.5281/zenodo.23732818}{November 2, 2026, 11:48 UTC}\footnotemark[1] \textperiodcentered{} \href{https://mathpreprints.org/WUARX.KVABQ}{mathpreprints.org/WUARX.KVABQ}\end{center}\vspace{0.2\baselineskip}
+
+\begin{abstract}
+Let $P_+$ and $P_-$ be the Riesz projections on the complex space $L^p(\mathbb T)$, $1<p<\infty$, onto the nonnegative and the negative frequencies, and let $H=-i(P_+-P_-)$, so that $aI+bH=\alpha P_++\beta P_-$ with $\alpha=a-ib$ and $\beta=a+ib$.
+Gohberg and Krupnik gave a lower bound for $\|aI+bH\|_p$, and Hollenbeck, Kalton and Verbitsky (2003) remarked that it is not sharp in general.
+We characterize when it is sharp.
+For $p\ne2$ and $\alpha\ne0$ the bound is not sharp whenever the ratio $\beta/\alpha$ is not real, and it is sharp whenever $\beta/\alpha$ is real and nonpositive.
+There is an explicitly defined $p_0\approx1.2336026$ such that the bound is sharp for every real ratio exactly when $p_0\le p\le p_0/(p_0-1)$; outside this interval it is not sharp for any real ratio below and sufficiently close to $1$. In terms of the coefficients, for $p_0\le p\le p_0/(p_0-1)\approx5.2807742$ and $p\ne2$ the bound is sharp exactly when $\operatorname{Re}(a\bar b)=0$, that is, when $\alpha=0$ or $\beta/\alpha$ is real.
+For $1<p<2$ and each real ratio $\lambda=\beta/\alpha\in(0,1)$ we give an exact criterion: an inequality on the positive real axis, together with the condition that $\lambda$ be smaller than an explicit threshold depending on $p$; the symmetries $\alpha\leftrightarrow\beta$ and $p\leftrightarrow p'$, where $p'=p/(p-1)$, cover the remaining real ratios and exponents. For $1<p<p_0$ the bound is sharp for all $\lambda$ near $0$, and on a band of intermediate ratios the outcome of the criterion is known only in part.
+The cases of $H$ itself, of a single projection and of $p=2$ are classical. We do not determine the norm where the bound is not sharp.
+The proof is computer-assisted and uses rigorous interval arithmetic on compact domains.\footnotemark[2]
+\end{abstract}
+\begingroup\small\leftskip=2.5em\rightskip=2.5em
+\noindent\textit{2020 Mathematics Subject Classification.} Primary 42A50, 47A30; Secondary 31A05, 65G30.
+\par\noindent\textit{Key words.} Riesz projection, Hilbert transform, best constants, Gohberg--Krupnik bound, subharmonic minorant, interval arithmetic.\par
+\endgroup
+\footnotetext[1]{\raggedright Public chronology (UTC; \href{https://github.com/david44hello/paper_gohberg-krupnik-2003-sharpness/tree/main/timestamps}{timestamp proofs} on GitHub):
+\begin{itemize}[leftmargin=1.05em,topsep=0.5pt,itemsep=0.2pt,parsep=0pt]\raggedright
+\item \textbf{2026-11-02, 11:48 UTC} --- v3.90: \href{https://doi.org/10.5281/zenodo.23732818}{doi:10.5281/zenodo.23732818} (latest \href{https://doi.org/10.5281/zenodo.23732817}{23732817}) $\cdot$ \href{https://github.com/david44hello/paper_gohberg-krupnik-2003-sharpness/tree/v3.90}{GitHub v3.90}
+\item \textbf{2026-11-23, 16:17 UTC} --- v4.10: \href{https://doi.org/10.5281/zenodo.24472404}{doi:10.5281/zenodo.24472404} $\cdot$ \href{https://hexagonmath.org/2611.00917}{Hexagon 2611.00917}
+\item \textbf{2026-12-21, 00:45 UTC} --- v4.11: \href{https://doi.org/10.5281/zenodo.25467181}{doi:10.5281/zenodo.25467181} $\cdot$ \href{https://github.com/david44hello/paper_gohberg-krupnik-2003-sharpness/tree/v4.11}{GitHub v4.11}
+\item \textbf{2026-12-22, 16:04 UTC} --- v5: \href{https://doi.org/10.5281/zenodo.25533893}{doi:10.5281/zenodo.25533893} $\cdot$ \href{https://github.com/david44hello/paper_gohberg-krupnik-2003-sharpness/tree/v5}{GitHub v5}
+\end{itemize}
+Expanded version, with further results~\cite{Companion}: \url{https://doi.org/10.5281/zenodo.23732847}}
+\footnotetext[2]{\raggedright Lean~4 source: \url{https://github.com/david44hello/paper_gohberg-krupnik-2003-sharpness/tree/v3.90/lean} (checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32). 306 of 347 checked statements are proved unconditionally (including Lemmas~3.1, 4.1, and 5.5--5.11, and the ``if'' part of Theorem~2.2 for a given bounded projection $P_+$, and single proof steps stated from earlier steps of this paper), and 41 (including Theorems~1.1, 3.2, 4.4, 5.1, 5.2, and~5.3, and the ``only if'' part of Theorem~2.2) are proved using 2 explicitly declared cited axioms (the Hollenbeck--Verbitsky norm of the circle projection, and the minorant direction of Cole's theorem in the form of Theorem~2.1 of Hollenbeck, Kalton, and Verbitsky, not formalized in Lean) and nine interval checks of Appendix~B passed as theorem inputs (for Theorems~1.1(c),(d), 5.2, and~5.3, Lemma~4.6(a), and Propositions~4.3, 4.7, and~5.14, computed by the archived programs of this paper, not formalized in Lean). Of these 41 statements, one only restates a cited axiom, and one takes the equivalence in Theorem~2.2 as its input. Lean states the test $\operatorname{Re}(a\bar b)=0$ in its equivalent form, $\alpha=0$ or $\beta/\alpha$ real. Outside the 347 statements, the existence of the real-line operator in Lemma~1.2 uses the Hollenbeck--Verbitsky bound on the real line (Theorem~3.1), not formalized in Lean.}
+
+\section{Introduction}\label{sec:intro}
+
+Let $\Pp$ and $\Pm$ be the Riesz projections on the complex Lebesgue space $L^p(\T)$ of the circle with normalized angular measure, $1<p<\infty$: the projection $\Pp$ retains the Fourier frequencies $n\ge0$, including the constants, and $\Pm=I-\Pp$ retains the frequencies $n<0$. With $H=-i(\Pp-\Pm)$, every operator $aI+bH$ with complex coefficients is a combination of the two projections,
+\[ aI+bH=\alpha\Pp+\beta\Pm,\qquad \alpha=a-ib,\quad \beta=a+ib. \]
+Our $H$ maps the constant $1$ to $-i$, whereas the usual conjugate-function operator $H_0$ annihilates constants; Lemma~\ref{lem:normcorrespondence} shows that the norm of $aI+bH$ is the same under both conventions and on the real line.
+Gohberg and Krupnik proved the lower bound
+\[ \|\alpha\Pp+\beta\Pm\|_p\ \ge\ \GK_p(\alpha,\beta):=\left\|\begin{pmatrix}\alpha&(\beta-\alpha)\cot(\pi/p)\\0&\beta\end{pmatrix}\right\|_{\ell^2\to\ell^2}; \]
+see \cite{GK} and \cite[(1.8)]{HKV}, where it is stated on $L^p(\mathbb R)$ and the matrix norm is written out explicitly; Lemma~\ref{lem:normcorrespondence} transfers it to the circle. The bound holds with equality in the classical cases: for $H$ itself, whose norm was found by Pichorides~\cite{Pich} and, independently, by Cole (see~\cite{Gamelin}); for a single projection, whose norm $1/\sin(\pi/p)$ was conjectured by Gohberg and Krupnik and found by Hollenbeck and Verbitsky~\cite{HV}; and for $p=2$, where orthogonality gives $\|\alpha\Pp+\beta\Pm\|_2=\max(|\alpha|,|\beta|)$. Hollenbeck, Kalton and Verbitsky~\cite[p.~240]{HKV} write that the bound was believed to be sharp for all complex $a,b$ and that in general it is not; they do not determine the set of complex $a,b$ for which it fails, and for real $a,b$ they determine the exact norm \cite[Theorem~4.1]{HKV}. We call the bound \emph{sharp} if equality holds and \emph{not sharp} otherwise. Theorem~\ref{thm:classification} below characterizes when each case occurs.
+
+\par For $\alpha\ne0$, homogeneity gives $\|\alpha\Pp+\beta\Pm\|_p=|\alpha|N_p(\beta/\alpha)$, where $N_p(\rho):=\|\Pp+\rho\Pm\|_{L^p(\T)\to L^p(\T)}$, and correspondingly we write $\GK_p(\rho):=\GK_p(1,\rho)$. Throughout, $p'=p/(p-1)$, $q=p/2$ and $\theta_0=\pi/p$. The isometry $Uf(e^{it})=e^{-it}f(e^{-it})$ interchanges $\Pp$ and $\Pm$, because it sends frequency $n$ to $-n-1$; the conjugate-linear isometry $Jf(e^{it})=\overline{f(e^{-it})}$ preserves both frequency spaces and conjugates scalar coefficients; and both projections are self-adjoint for the sesquilinear $L^p$--$L^{p'}$ pairing $\langle f,g\rangle=\int_{\T}f\bar g\,dt/(2\pi)$. Consequently
+\[
+N_p(\rho)=N_p(\bar\rho),\qquad N_p(\rho)=|\rho|N_p(1/\rho)\ (\rho\ne0),\qquad N_p(\rho)=N_{p'}(\bar\rho).
+\]
+Together with the corresponding symmetries of $\GK_p$ in Section~\ref{subsec:GK}, these identities reduce the question to $|\rho|\le1$ and $1<p<2$; for $\rho=1$ both sides equal $1$. If $\alpha=0$, the norm is $|\beta|/\sin(\pi/p)$, since $U$ conjugates $\Pm$ isometrically to $\Pp$ and $\|\Pp\|_p=1/\sin(\pi/p)$~\cite{HV}; so the bound is sharp. When the ratio $\rho$ is real we write it as~$\lambda$. In the table below, $p_0\approx1.2336026$ is the exponent defined before Theorem~\ref{thm:classification}, $p_0'=p_0/(p_0-1)$, and $\tau(p)$ is the threshold of \cite[Theorem~5.5]{HKV} recalled under \emph{Relation to other work} below.
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.43\textwidth}>{\raggedright\arraybackslash}p{0.47\textwidth}}
+\toprule
+\textbf{Best result before this paper} & \textbf{New result} \\
+\midrule
+norms of $H$~\cite{Pich,Gamelin} and $P_+$~\cite{HV}; \cite{HKV} (2003): not sharp in general & for $p_0 \le p \le p_0'$, $p \ne 2$: $N_p(\rho) = \GK_p(\rho) \iff \rho\in\mathbb{R}$; for $p<p_0$ or $p>p_0'$, the bound is not sharp for real ratios $\lambda<1$ sufficiently close to $1$ \\
+\cite{HKV} found the exact norms for real $a,b$ ($|\rho|=1$) & $N_p(\rho) > \GK_p(\rho)$ for every non-real $\rho$, $p \ne 2$ \\
+$\lambda = -1$ \cite{Pich} (1972) and $\lambda = 0$ \cite{HV} (2000) are classical endpoints & $N_p(\lambda) = \GK_p(\lambda)$ for every real $\lambda\le0$ \\
+\cite[Theorem~5.5]{HKV} found the threshold $\tau(p)$ of a related inequality for real-valued functions & $\lambda \in (0,1)$, $1<p<2$: $N_p(\lambda) = \GK_p(\lambda) \iff$ two explicit conditions \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Results.}
+\begin{itemize}
+\item \textbf{Classification.} Theorem~\ref{thm:classification} characterizes, for all complex $\alpha,\beta$ and all $1<p<\infty$, when the bound is sharp, a question not settled in \cite{HKV}.
+\item \textbf{Non-real ratios.} For $p\ne2$ the inequality $N_p(\rho)\ge\GK_p(\rho)$ is strict for every non-real ratio (Theorem~\ref{thm:A}). These include the ratios of all real pairs $a,b$ with $ab\ne0$ ($|\rho|=1$, $\rho\ne\pm1$); for these \cite{HKV} found the exact norm but did not say at which of them it exceeds the bound.
+\item \textbf{Nonpositive ratios.} The bound is sharp for every real $\lambda\le0$: Theorem~\ref{thm:C1} treats $-1\le\lambda\le0$, recovering the classical values at $\lambda=-1$ \cite{Pich} and $\lambda=0$ \cite{HV}, and $\lambda<-1$ follows by reciprocal symmetry.
+\item \textbf{Positive ratios.} Theorem~\ref{thm:Cstar} gives an exact criterion for each $\lambda\in(0,1)$, and Theorem~\ref{thm:B} gives the exponents for which the bound is sharp for every real ratio; for real-valued functions, \cite[Theorem~5.5]{HKV} found a related threshold.
+\end{itemize}
+
+Figure~\ref{fig:disk} compares Theorem~\ref{thm:classification}, for one exponent, with what was known before this paper.
+
+\begin{figure}[t]
+\centering
+\input{fig_disk.tex}
+\caption{The disc $|\rho|\le1$ of ratios; the other ratios reduce to it by $N_p(\rho)=|\rho|N_p(1/\rho)$. Left: what was known before this paper, for any $p\ne2$: the ratios $\rho=-1$~\cite{Pich,Gamelin}, $\rho=0$~\cite{HV} and $\rho=1$, where the bound is sharp, and the circle $|\rho|=1$ of real $a,b$, where \cite[Theorem~4.1]{HKV} found the exact norm but did not say at which of these ratios it exceeds the bound. A question mark marks the ratios at which sharpness was not known before this paper (left) and the band in which it is still known only in part (right). Right: Theorem~\ref{thm:classification} for $p=1.1$. For every non-real $\rho$, and for real $\lambda$ with $\lambda_{\mathrm{loc}}(1.1)\le\lambda<1$ ($\lambda_{\mathrm{loc}}(1.1)=0.513\ldots$), the bound is not sharp; it is sharp for $-1\le\lambda\le\lambda_1(1.1)$ and for $\lambda=1$; the hatched piece of the real axis is the band of Figure~\ref{fig:regions} at $p=1.1$. The value $\lambda_1(1.1)\approx0.389$, defined in Section~\ref{subsec:second}, was computed numerically. For $p_0\le p\le p_0'$, $p\ne2$, the bound is sharp on the whole segment $[-1,1]$.}\label{fig:disk}
+\end{figure}
+
+The criterion for $0<\lambda<1$ involves a constant $K$ and a threshold $\lambda_{\mathrm{loc}}(p)$, which come from the slope and the second variation at $\theta_0$ of an obstacle described after Theorem~\ref{thm:classification}. A number $\Omega(p)$ controls the first condition below as $\lambda\uparrow1$ (Proposition~\ref{prop:F}). For $1<p<2$ put $s_0=\sin\theta_0$, $c_0=-\cos\theta_0>0$ and $A=(1-s_0)/(2s_0)$. Let $s_*$ be the unique root in $(0,1)$ of $(2q-1)s^2+(1-q+2qA)s-qA=0$, and put
+\[ \Omega(p)=p\frac{A+s_*}{(s_*(1-s_*))^q}-2^q s_0^{p-2}c_0^{1-q} . \]
+For $0<\lambda<1$ let $C=\GK_p(\lambda)$ and $K=2(1-\lambda)C s_0^{p-2}c_0^{1-q}(C^2+\lambda)^{q-1}$. Put $T(p)=s_0^2(pp'/4-1-c_0^2)/c_0^4$ and
+\[ \lambda_{\mathrm{loc}}(p)=\begin{cases}(1-\sqrt{T(p)})/(1+\sqrt{T(p)}),&T(p)>0,\\1,&T(p)\le0.\end{cases} \]
+The two conditions of the criterion are
+\begin{equation}\label{eq:introcrit} C^p(1+x)^p-(1+\lambda x)^p\ge Kx^q\quad\hbox{for every }x>0,\qquad \lambda<\lambda_{\mathrm{loc}}(p). \end{equation}
+The first condition is the restriction to $z=x>0$ of the inequality
+\[ C^p |1 + z|^p - |1 + \lambda z|^p - K \operatorname{Re} z^q \ \ge\ 0 \qquad (z \in \mathbb{C}), \]
+with the principal branch of $z^q$. Proposition~\ref{prop:Q}, where this inequality is labeled $(*)$, shows that it is equivalent to sharpness for these $\lambda$. We call the first condition in \eqref{eq:introcrit} the \emph{positive-axis test}; when $\Omega(p)<0$ it fails for all $\lambda$ sufficiently close to $1$ (Proposition~\ref{prop:F}). Let $p_c\approx1.213490304$ be the unique zero in $(1,2)$ of $pp'-4(1+\cos^2(\pi/p))$ (Lemma~\ref{lem:Pc}). Then $T(p)>0$ exactly for $1<p<p_c$.
+
+Propositions~\ref{prop:F} and~\ref{prop:strip} show that $\Omega$ has exactly one zero $p_0\approx1.2336026$ in $(1,1.268]$, with $\Omega<0$ on $(1,p_0)$ and $\Omega>0$ on $(p_0,1.268]$. Since the bound is sharp for every real ratio when $3-\sqrt3\le p<2$ (Section~\ref{subsec:proofsC1B}) and $3-\sqrt3<1.268$, the sign of $\Omega$ beyond $1.268$ is not needed.
+
+\begin{theorem}{Sharpness classification}{classification}
+Let $1<p<\infty$ and $p_0'=p_0/(p_0-1)$.
+\par(a) If $p\ne2$ and $\rho\notin\mathbb R$, then $N_p(\rho)>\GK_p(\rho)$.
+\par(b) If $\lambda\le0$ is real, then $N_p(\lambda)=\GK_p(\lambda)$.
+\par(c) The equality $N_p(\lambda)=\GK_p(\lambda)$ holds for every real $\lambda$ if and only if $p_0\le p\le p_0'$. If $p<p_0$ or $p>p_0'$, then $N_p(\lambda)>\GK_p(\lambda)$ for every $\lambda<1$ sufficiently close to $1$.
+\par(d) If $1<p<2$ and $0<\lambda<1$, then $N_p(\lambda)=\GK_p(\lambda)$ if and only if both conditions in \eqref{eq:introcrit} hold.
+\end{theorem}
+\noindent Parts~(a), (b) and~(c) are proved as Theorem~\ref{thm:A}, Theorem~\ref{thm:C1} (with the reciprocal symmetry for $\lambda<-1$) and Theorem~\ref{thm:B}(a),(b), respectively, and part~(d) as Theorem~\ref{thm:Cstar}; for $p>2$ part~(d) applies with $p'$ in place of $p$, since $N_p(\lambda)=N_{p'}(\lambda)$ and $\GK_p=\GK_{p'}$. Ratios $\lambda>1$ reduce to $1/\lambda$ by the reciprocal symmetries above, and the bound is sharp for $\lambda=1$, for $p=2$ and for $\alpha=0$. In terms of $a$ and $b$: for $\alpha\ne0$ the ratio $\beta/\alpha$ is real exactly when $\operatorname{Re}(a\bar b)=0$, because $\beta\bar\alpha=(a+ib)(\bar a+i\bar b)$ has imaginary part $2\operatorname{Re}(a\bar b)$. If $\alpha=0$, then $a=ib$ and $\operatorname{Re}(a\bar b)=0$ as well. Hence, by Theorem~\ref{thm:B}(c), for $p_0\le p\le p_0'$ and $p\ne2$ the bound is sharp exactly when $\operatorname{Re}(a\bar b)=0$.
+
+When $1<p<p_c$ we have $\lambda_{\mathrm{loc}}(p)<1$, so the second condition of \eqref{eq:introcrit} is not automatic. Proposition~\ref{prop:edge} shows that the positive-axis test already fails at $\lambda=\lambda_{\mathrm{loc}}(p)$, and we do not know whether the second condition is ever needed in this range. When $p_c\le p<p_0$ the second condition is automatic, so sharpness is equivalent to the positive-axis test, and the test fails for $\lambda$ close to $1$. In both ranges let $(0,\lambda_1(p)]$ be the largest interval of the form $(0,\lambda]$ on which the positive-axis test holds (Section~\ref{subsec:second}); then $\lambda_1(p)<1$, and $\lambda_1(p)<\lambda_{\mathrm{loc}}(p)$ when $p<p_c$ (Propositions~\ref{prop:F} and~\ref{prop:edge}). So the bound is sharp for $0<\lambda\le\lambda_1(p)$, and we do not know whether the set of ratios in $(0,1)$ at which the bound is sharp is exactly this interval. When $p_0\le p<2$ the bound is sharp for every real ratio. Figure~\ref{fig:regions} shows these ranges and the two curves.
+
+The proofs rest on a reduction to an obstacle problem. Write $f=z+\bar w$ with $z$ and $w$ analytic. Up to the positive factor $|zw|^q$, the integrand of $\int_{\T}\bigl(C^p|f|^p-|\Pp f+\rho\Pm f|^p\bigr)\,d\theta/(2\pi)$ then depends only on $\log(|z|/|w|)$ and on the angle $\arg(zw)$, and minimizing over the first variable gives an obstacle $m_C(t)$. By Cole's theorem in the form \cite[Theorem~2.1]{HKV} and a plurisubharmonic argument (Theorem~\ref{thm:R}), $N_p(\rho)\le C$ holds if and only if some $q$-subtrigonometric function, that is, a $2\pi$-periodic $\varphi$ for which $|\zeta|^q\varphi(\arg\zeta)$ is subharmonic, lies below $m_C$. Such a function $\varphi$ satisfies the arch inequality $\varphi(t)+\varphi(t+2\pi/p)\ge0$ \cite[Proposition~3.4(1)]{HKV}. At $C=\GK_p(\rho)$ the obstacle vanishes at two angles $2\pi/p$ apart, so a function below it satisfies the arch inequality with equality there. For a non-real ratio the two contact slopes do not balance. Moving both angles slightly then makes the sum of the obstacle values negative, and no $q$-subtrigonometric function can lie below $m_C$ (Theorem~\ref{thm:A}).
+
+\begin{figure}[t]
+\centering
+\input{fig_regions_pair.tex}
+\caption{Sharpness of the bound for real ratios $0<\lambda<1$, shown for $1<p<1.3$. Left: before this paper, to our knowledge, no ratio $0<\lambda<1$ had been settled for $p\ne2$. Right: Theorem~\ref{thm:classification}. The bound is sharp on and below the lower curve $\lambda=\lambda_1(p)$, defined for $p<p_0$ (Section~\ref{subsec:second}), and for every $\lambda$ when $p_0\le p<2$. For $p<p_c$ it is not sharp on and above the upper curve $\lambda=\lambda_{\mathrm{loc}}(p)$; this curve reaches $\lambda=1$ at $p=p_c$. In the hatched band the criterion of Theorem~\ref{thm:classification}(d) still applies to each $\lambda$, but its outcome is known only in part; for example, when $p_c\le p<p_0$ the bound is not sharp for any $\lambda<1$ sufficiently close to $1$ (Theorem~\ref{thm:classification}(c)). We do not know whether it is sharp anywhere in the band. The upper curve is the closed form for $\lambda_{\mathrm{loc}}$; the lower curve was computed numerically, for illustration only, and the proofs do not use it.}\label{fig:regions}
+\end{figure}
+
+\par For real ratios, symmetry cancels this first-order obstruction. The two contact zeros then force a $q$-subtrigonometric function below the obstacle to be a cosine on the arch between them. Its slope at the contact fixes the coefficient $K$ of~\eqref{eq:K}, and trigonometric convexity shows that such a function exists if and only if $K\cos(q|t|)\le m_C(t)$, $C=\GK_p(\lambda)$, on the whole circle. This reduces sharpness to the pointwise inequality $(*)$ in one complex variable (Proposition~\ref{prop:Q}). Strict inequality for real ratios can come from the second-order term at the contact angle: along a smooth branch of radial critical points the obstacle has a local upper bound, and when $\lambda>\lambda_{\mathrm{loc}}(p)$ this bound violates the arch inequality near the contact angles (Theorem~\ref{thm:L}). It can also come from failure of the positive-axis test. Evaluated at a suitable point as $\lambda\uparrow1$, the test has a leading term with the sign of $\Omega(p)$, so it fails near $1$ when $\Omega(p)<0$ (Proposition~\ref{prop:F}); a separate estimate shows that it also fails at $\lambda=\lambda_{\mathrm{loc}}(p)<1$ (Proposition~\ref{prop:edge}). Figure~\ref{fig:obstacle} shows the obstacle and the cosine for one ratio at two exponents.
+
+\begin{figure}[t]
+\centering
+\input{fig_obstacle.tex}
+\caption{Proposition~\ref{prop:Q} at the ratio $\lambda=0.7$, for two exponents. Green: the obstacle lies above the cosine; red: the cosine lies above the obstacle. Top row: the obstacle and the cosine, both divided by $K$, that is, $m_{\GK}(t)/K$ (solid) and $\cos(q|t|)$ (dashed), $q=p/2$, over the whole width $-\pi\le t\le\pi$. Bottom row: their difference $(m_{\GK}(t)-K\cos(q|t|))/K$. In the top row, both curves vanish at the contact angles $t=\pm\pi/p$ (dotted lines), and their slopes agree there (Section~\ref{subsec:contact}). By Proposition~\ref{prop:Q}, the bound is sharp exactly when $m_{\GK}(t)\ge K\cos(q|t|)$ for every $t$. Left: $p=1.5$, where the bound is sharp for every real ratio (Theorem~\ref{thm:B}(a)). Right: $p=1.1$; since $0.7>\lambda_{\mathrm{loc}}(1.1)=0.513\ldots$, the bound is not sharp (Theorem~\ref{thm:L}). In the computed curves of this panel the cosine lies above the obstacle on almost the whole circle, including $t=0$, where the comparison of $m_{\GK}(0)$ with $K$ is the positive-axis test (Theorem~\ref{thm:Cstar}). The curves were computed numerically, for illustration only, and the proofs do not use them.}\label{fig:obstacle}
+\end{figure}
+
+\par To prove sufficiency we establish $(*)$ by a critical-point analysis in the spirit of the proof of \cite[Lemma~2.4]{HV}. After the M\"obius change of variable $w=(1+\lambda z)/(1+z)$, the left side of $(*)$ equals, up to a positive factor, $(1-\lambda)^p(C^p-|w|^p)-K\operatorname{Re}Q^q$ with $Q=(w-\lambda)(1-\bar w)$. On a circle $|w|=\mathrm{const}$ the first term is constant and $Q$ runs over an ellipse, so minimizing over the circle means maximizing $\operatorname{Re}Q^q$ over that ellipse. The interior critical points form one explicit curve, together with its inversion images when $\lambda>0$. Along the curve the derivative of the quotient of the left side of $(*)$ by $|1+z|^p$ has the sign of $K-K_f$, where the function $K_f$ does not involve $C$ or $K$, and $K_f=K$ at the contact angle $\theta_0$. If $K_f$ decreases throughout, this quotient has its only minimum at $\theta_0$, where it vanishes. If $K_f$ first increases and then decreases, and $K_f'(\theta_0)<0$, which is what $\lambda<\lambda_{\mathrm{loc}}(p)$ gives, then the only other possible minimum is the end of the curve on the positive real axis, which the positive-axis test controls. This gives Theorem~\ref{thm:Cstar}.
+\par For $\lambda\le0$, and for every $\lambda\in(-1,1)$ when $3-\sqrt3\le p<2$, the function $K_f$ is strictly decreasing; the second case uses the product formula for the sine. For $p<4/3$ a power series with positive coefficients shows that $K_f$ has at most one turning point. Since $3-\sqrt3<4/3$, these two ranges of $p$ cover $(1,2)$ (Section~\ref{sec:monotone}). For the exponent range of Theorem~\ref{thm:B} it remains to prove that the positive-axis test holds for every $\lambda\in(0,1)$ when $p_0\le p<3-\sqrt3$. This step uses interval arithmetic, with analytic bounds at the endpoints and in the tails (Section~\ref{sec:strip}). It is delicate at $p=p_0$ as $\lambda\to1$, where the leading term of the test vanishes, and there we expand in $\eta=-\log\lambda$. Interval arithmetic, again with analytic bounds at the ends of the ranges, also proves the signs of $\Omega$, the enclosure of $p_c$ and strict inequality at the local threshold, including the range just below $p_c$; Appendix~\ref{app:certificates} (Table~\ref{tab:verification}) lists all domains.
+
+\paragraph{Relation to other work.} For $1<p<2$, \cite[Theorem~5.5]{HKV} determines the number $\tau(p)\in(0,1)$ such that, for real-valued $u$ and $v=H_0u$, \[ \|(u^2+t^2v^2)^{1/2}\|_p\le(1+t^2\tan^2(\pi/(2p)))^{1/2}\|u\|_p \] holds for all $u$ when $\tau(p)\le t\le1$ and fails for some $u$ when $0<t<\tau(p)$. For real mean-zero $u$, put $\lambda=(1-t)/(1+t)$; then $u+itv=(1+t)(\Pp+\lambda\Pm)u$. On this subspace the constant in the displayed inequality becomes, after division by $1+t$, $(1+t^2\tan^2(\pi/(2p)))^{1/2}/(1+t)$, whereas our criterion compares the norm on all complex inputs with $\GK_p(\lambda)$. For example, at $t=1$, that is, $\lambda=0$, the normalized constant is $1/(2\cos(\pi/(2p)))=\sin(\pi/(2p))\,\GK_p(0)$, strictly smaller than $\GK_p(0)=1/\sin(\pi/p)$.
+\par Ding, Grafakos and Zhu~\cite{DGZ} give a direct proof on the real line of the norm formula for real coefficients. For real $a,b$, Long~\cite{Long} shows that the completely bounded norm of $aI+bH$ on $L^p(\mathbb R)$ equals the norm found in~\cite{HKV}, and notes in \cite[Remark~8.9]{Long} that this formula does not extend to arbitrary complex coefficients (see also \cite[Remark~1.8]{Long}).
+
+An expanded version of this paper, with further results, is posted on Zenodo~\cite{Companion}.
+
+
+\input{norm_correspondence.tex}
+
+\section{The Gohberg--Krupnik bound and the obstacle problem}
+This section records the symmetries of $\GK_p$ (Section~\ref{subsec:GK}), reduces the inequality $N_p(\rho)\le C$ to an obstacle problem (Theorem~\ref{thm:R}), and proves a chord inequality (Lemma~\ref{lem:chord}); Sections~3 and~4 use the last two.
+\input{sec2_obstacle.tex}
+
+\section{Strict inequality for non-real ratios}
+\input{sec3_nonreal.tex}
+
+\section{Real ratios: the criterion and strict inequality}\label{sec:real}
+This section proves the one-variable criterion (Proposition~\ref{prop:Q}), on which Section~5 rests, and three strict inequalities for positive ratios: near $\lambda=1$ when $\Omega(p)<0$ (Proposition~\ref{prop:F}), for $\lambda>\lambda_{\mathrm{loc}}(p)$ (Theorem~\ref{thm:L}) and at $\lambda=\lambda_{\mathrm{loc}}(p)$ (Proposition~\ref{prop:edge}). Throughout, the ratio is real and is denoted by $\lambda\in[-1,1)$, and, unless stated otherwise, $1<p<2$. From now on the letter $\rho$ denotes a modulus $|w|$ of $w=(\zeta+\lambda)/(\zeta+1)$ (in particular a point of $(\lambda,1)$ when $\zeta>0$), not a ratio. Powers are principal ($-\pi<\arg z\le\pi$), so $\operatorname{Re}z^q=|z|^q\cos(q\arg z)$ is continuous on $\mathbb C$, with value $0$ at $z=0$.
+\input{sec4a_criterion.tex}
+
+\subsection{Strict inequality at second order and the local threshold}\label{subsec:second}
+\input{sec4b_failure.tex}
+
+\section{Sharpness for real ratios}
+By Proposition~\ref{prop:Q}, sharpness for a ratio $\lambda\in[-1,1)$ is equivalent to the inequality $(*)$, and in this section we prove $(*)$ in the cases, with $1<p<2$, where Theorems~\ref{thm:C1}--\ref{thm:Cstar} assert sharpness. Sections~\ref{subsec:mobius}--\ref{subsec:proofsC1B} prove Theorem~\ref{thm:C1} and the case $3-\sqrt3\le p<2$ of Theorem~\ref{thm:B}(a), Section~\ref{subsec:Cstar} proves Theorem~\ref{thm:Cstar}, and Section~\ref{sec:strip} treats the remaining exponents $p_0\le p<3-\sqrt3$; part~(b) of Theorem~\ref{thm:B} is Proposition~\ref{prop:F}.
+\begin{theorem}{Sharpness for nonpositive ratios}{C1}
+For every $1 < p < \infty$ and every $\lambda \in [-1, 0]$, $\|\Pp + \lambda \Pm\|_p = \GK_p(\lambda)$. For $1 < p < 2$ equality in $(*)$
+holds only at $z = e^{\pm i \pi/p}/r_*$, with $r_*$ the contact modulus of Lemma~\ref{lem:E}.
+\end{theorem}
+\begin{theorem}{The exponent range for all real ratios}{B}
+Let $p_0$ and $p_0'$ be as in Theorem~\ref{thm:classification} ($p_0\approx1.2336026$, $p_0'\approx5.2807742$).
+\par(a) If $p_0 \le p \le p_0'$, then $\|\Pp + \lambda \Pm\|_p = \GK_p(\lambda)$ for every $\lambda \in \mathbb{R}$.
+\par(b) If $p < p_0$ or $p > p_0'$, then $\|\Pp + \lambda \Pm\|_p > \GK_p(\lambda)$ for every $\lambda < 1$ sufficiently close to $1$.
+\par(c) If $p_0 \le p \le p_0'$, $p \ne 2$ and $\alpha\ne0$, then $\|\alpha\Pp + \beta\Pm\|_p = \GK_p(\alpha, \beta)$ if and only if $\beta/\alpha \in \mathbb{R}$. If $\alpha=0$, the bound is always sharp.
+\end{theorem}
+\begin{theorem}{An exact positive-ratio criterion}{Cstar}
+Let $1 < p < 2$ and $0 < \lambda < 1$. Then $\|\Pp + \lambda \Pm\|_p = \GK_p(\lambda)$ if and only if $m_{\GK}(0) \ge K$ (the first condition in \eqref{eq:introcrit}) and
+$\lambda < \lambda_{\mathrm{loc}}(p)$, where $\lambda_{\mathrm{loc}}$ is the threshold defined in Section~\ref{sec:intro} (see Theorem~\ref{thm:L} and Lemma~\ref{lem:Pc}; so $\lambda_{\mathrm{loc}} = 1$ for $p \ge p_c$).
+\end{theorem}
+
+\input{sec5_sharp_inequality.tex}
+\input{sec5d_monotone.tex}
+\input{sec5e_cstar.tex}
+\input{sec5f_strip.tex}
+
+\appendix
+\section{\texorpdfstring{An estimate near the endpoint $p=1$}{An estimate near the endpoint p=1}}\label{app:endpoint}
+This appendix proves the estimate used in case~(b) of the proof of Proposition~\ref{prop:edge}.
+\input{endpoint_estimate.tex}
+\input{calculation_certificates.tex}
+
+\FloatBarrier\par\bigskip\noindent\begin{minipage}{\linewidth}\section*{Acknowledgments}
+This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness.\par\end{minipage}\par
+
+
+\begin{thebibliography}{99}
+\bibitem{DGZ} Y.~Ding, L.~Grafakos, K.~Zhu, On the norm of the operator $aI+bH$ on $L^p(\mathbb R)$, Bull. Korean Math. Soc. 55 (2018), 1209--1219.
+\bibitem{FLINT} The FLINT team, FLINT: Fast Library for Number Theory, version 3.6.0 (2026), \url{https://flintlib.org}; python-flint, version 0.9.0 (2026), \url{https://github.com/flintlib/python-flint}.
+\bibitem{Gamelin} T.~W.~Gamelin, \emph{Uniform algebras and Jensen measures}, London Math. Soc. Lecture Note Ser. 32, Cambridge Univ. Press, Cambridge, 1978.
+\bibitem{Companion} D.~Goel, When is the Gohberg--Krupnik (1992) lower bound for $aI+bH$ sharp? Exactly when $\operatorname{Re}(a\bar b)=0$, for $1.2336\ldots\le p\le 5.2807\ldots$, $p\ne2$. An expanded version, with other miscellanea, Zenodo (2026), \url{https://doi.org/10.5281/zenodo.23732847}. \bibitem{Support} D.~Goel, Supporting calculations for the Gohberg--Krupnik sharpness classification (2026), software repository, \url{https://github.com/david44hello/paper_gohberg-krupnik-2003-sharpness/tree/v3.90}. \bibitem{GK} I.~Gohberg, N.~Krupnik, \emph{One-dimensional linear singular integral equations}, Vols.~I, II, Oper. Theory Adv. Appl. 53, 54, Birkh\"auser, Basel, 1992 (Russian original 1973). \bibitem{HKV} B.~Hollenbeck, N.~J.~Kalton, I.~E.~Verbitsky, Best constants for some operators associated with the Fourier and Hilbert transforms, Studia Math. 157 (2003), 237--278.
+\bibitem{HV} B.~Hollenbeck, I.~E.~Verbitsky, Best constants for the Riesz projection, J. Funct. Anal. 175 (2000), 370--392.
+\bibitem{Arb} F.~Johansson, Arb: efficient arbitrary-precision midpoint-radius interval arithmetic, IEEE Trans. Comput. 66 (2017), 1281--1292.
+\bibitem{Levin} B.~Ya.~Levin, \emph{Lectures on entire functions}, Transl. Math. Monogr. 150, Amer. Math. Soc., Providence, RI, 1996.
+\bibitem{Long} Z.~Long, Sharp noncommutative Hilbert and Riesz inequalities: classification and spectral corrections, \href{https://arxiv.org/abs/2610.10158v2}{arXiv:2610.10158v2} (2026).
+\bibitem{Pich} S.~K.~Pichorides, On the best values of the constants in the theorems of M.~Riesz, Zygmund and Kolmogorov, Studia Math. 44 (1972), 165--179.
+
+
+
+
+
+
+
+
+\end{thebibliography}
+\end{document}

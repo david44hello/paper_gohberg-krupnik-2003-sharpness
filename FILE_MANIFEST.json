@@ -1,603 +1,2095 @@
 {
-  "version": "1.41",
-  "author": "Dave Goel",
-  "created_utc": "2026-12-21T00:47:41.375492+00:00",
-  "scope": "Every file outside lean/, .github/, SHA256SUMS, and timestamps/ (the Lean proof has its own check, lean/check.sh; SHA256SUMS covers the full release tree excluding timestamps/); excludes this manifest.",
+  "version": "v5",
   "files": [
     {
-      "file": ".gitignore",
+      "path": ".github/workflows/lean_build.yml",
+      "bytes": 2814,
+      "sha256": "8c90c1ed5b3b7c9c7ec4595fe0152f2fe1d2fe8c4c2eeb913ce0f23982344860"
+    },
+    {
+      "path": ".gitignore",
       "bytes": 36,
       "sha256": "47dab8fc5c5f7714abf751bebc16e07f63b06f1bfc2d3cdfa8235709eb94f5b5"
     },
     {
-      "file": "LICENSE",
+      "path": "LICENSE",
       "bytes": 11358,
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     {
-      "file": "LICENSE_CHANGE.md",
+      "path": "LICENSE_CHANGE.md",
       "bytes": 6756,
       "sha256": "356a6c147d2c5190c39620b5117aab61e0c8bcdc7338d02e2161a3144293ee2a"
     },
     {
-      "file": "NOTICE",
+      "path": "NOTICE",
       "bytes": 35,
       "sha256": "97ebe2984c6b9f0cfe433671a358313abc7a015207d82080ad45cde78dfdd5b9"
     },
     {
-      "file": "README.md",
-      "bytes": 4158,
-      "sha256": "acef48adfde854275f88851217837684f8af769e0d007c3eb29f90ea95bac668"
+      "path": "README.md",
+      "bytes": 4670,
+      "sha256": "438c59155332f29350cc3b9ae6783ed80f342e65bde623a946c3768790400bbf"
     },
     {
-      "file": "illustration/README.md",
+      "path": "SHA256SUMS",
+      "bytes": 44484,
+      "sha256": "ab660caa00f3ee3aa323bce9d20dc12761a8c32a2391ffeec9ffda99c4f43f19"
+    },
+    {
+      "path": "illustration/README.md",
       "bytes": 1021,
       "sha256": "077f62318304942f4396e7c92da3fa1f52e746aaae883b3a75e703942291cb70"
     },
     {
-      "file": "illustration/lambda_one.py",
-      "bytes": 5039,
-      "sha256": "ff95c5a453938c692b7401d2e140b1292e432657aa7f11b04d384d6db21aea78"
-    },
-    {
-      "file": "illustration/run.stderr.log",
+      "path": "illustration/run.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "illustration/run.stdout.log",
+      "path": "illustration/run.stdout.log",
       "bytes": 1510,
       "sha256": "5d9fb9b9017511b37fe86aa5bc2229f8ba70b509f79c8f0e3551f473abad58d3"
     },
     {
-      "file": "illustration/test.stderr.log",
+      "path": "illustration/test.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "illustration/test.stdout.log",
+      "path": "illustration/test.stdout.log",
       "bytes": 13,
       "sha256": "fe57e664bcff3dea7ec404334cbf77b833fa2f27841075e943dd5da8e5ee98f8"
     },
     {
-      "file": "interval/AST_EQUIVALENCE.json",
+      "path": "interval/AST_EQUIVALENCE.json",
       "bytes": 7609,
       "sha256": "0c1627d8b9c86cc3d2fc6c0d3b4972ab61048e4f8fdd68058b9277090dcbf77e"
     },
     {
-      "file": "interval/MANIFEST.json",
+      "path": "interval/MANIFEST.json",
       "bytes": 3898,
       "sha256": "5e79785b46f086185369621de3e283631649e222dc24d37adc032423cfd60dda"
     },
     {
-      "file": "interval/README.md",
+      "path": "interval/README.md",
       "bytes": 5856,
       "sha256": "c43cefec00c690aaa95a276bd3a16a818e2f62501f9ad8a236a7f280205390ba"
     },
     {
-      "file": "interval/REPLAY_DEPENDENCIES.json",
+      "path": "interval/REPLAY_DEPENDENCIES.json",
       "bytes": 969,
       "sha256": "6a23c60aa049001bdd5f0c025fceaa8e78e60c0d391f1f9ea6ea9caa0d863f3c"
     },
     {
-      "file": "interval/REPLAY_RECEIPT.json",
+      "path": "interval/REPLAY_RECEIPT.json",
       "bytes": 759,
       "sha256": "becde9e0aac6b301b3c39418dc35ad87a29f75907ced2abbe3402b52a89b167f"
     },
     {
-      "file": "interval/SOURCE_PROVENANCE.json",
+      "path": "interval/SOURCE_PROVENANCE.json",
       "bytes": 5915,
       "sha256": "31c20b188930360200bff8ba67b2e0a97b4afa1bd86a14a8d1faf4969c8fe6a1"
     },
     {
-      "file": "interval/SUPPLEMENTAL_MANIFEST.json",
+      "path": "interval/SUPPLEMENTAL_MANIFEST.json",
       "bytes": 455,
       "sha256": "d04419cd920c5208c8dae75acbffbae1c32ada33e411d7c22e1b42166c2d6e20"
     },
     {
-      "file": "interval/certify_wide_chord.py",
-      "bytes": 3651,
-      "sha256": "d4d0618182139ec7ba0dd2e338a61750ea13df9b4c0f870fba177eaf462d0f43"
-    },
-    {
-      "file": "interval/programs/arch_search.py",
-      "bytes": 7176,
-      "sha256": "f1925a10d22794bad60a0decbbe12125dfd5eeb272bf04498b96139037adf179"
-    },
-    {
-      "file": "interval/programs/boundary_bulk.py",
-      "bytes": 7060,
-      "sha256": "44c4a88d30ff08ccb0d2f0a29fc97a54eb272dfd0c6a0b1a685fd345c7d76da7"
-    },
-    {
-      "file": "interval/programs/boundary_bulk_extended.py",
-      "bytes": 9850,
-      "sha256": "c5449e9eb0e732928375e530aa267b2f597902b1972faf2af4f257b4ea71fed2"
-    },
-    {
-      "file": "interval/programs/boundary_sliver.py",
-      "bytes": 5949,
-      "sha256": "7b8c3e1bfbe6909dcd67b803d2078169660b319c4c90472665ceb8b5ec0497ba"
-    },
-    {
-      "file": "interval/programs/corner_comparison.py",
-      "bytes": 4604,
-      "sha256": "cf38788a11ef16051161c9d68badf2b68ed3fc2e929760dc5e7b93a759941e74"
-    },
-    {
-      "file": "interval/programs/local_threshold.py",
-      "bytes": 2969,
-      "sha256": "6e86d1ce014a87c5c9689e47b4b0efcc512984c2149d64c0389ead4284b65b9c"
-    },
-    {
-      "file": "interval/programs/omega_negative.py",
-      "bytes": 3647,
-      "sha256": "52d9fc08f515808be84100e382256c44860c59b6e81cfded72b4dd07c9caca72"
-    },
-    {
-      "file": "interval/programs/omega_negative_alternate.py",
-      "bytes": 3060,
-      "sha256": "a44c44150c5cc6b77db6da8fa412b677694dce1d3cfe4a97c10a3c15722c81fa"
-    },
-    {
-      "file": "interval/programs/omega_positive.py",
-      "bytes": 3620,
-      "sha256": "210a701014132bc588059b28dde3be53b54ec4b34cc189a28ae454cb3a35ae47"
-    },
-    {
-      "file": "interval/programs/omega_positive_alternate.py",
-      "bytes": 4116,
-      "sha256": "a082119375a6e5ae0b02171e7c9ec4baf7a474dc5f0692f14de7436f9e5dd719"
-    },
-    {
-      "file": "interval/programs/omega_positive_independent.py",
-      "bytes": 3910,
-      "sha256": "8e3e5bc6d8d006a87cc98ea46bd21bad7007d9de5fd9b1ccefdb1a9504ddfdb3"
-    },
-    {
-      "file": "interval/programs/pencil_search.py",
-      "bytes": 10434,
-      "sha256": "6a85149e3484d2fea51489af3d7691c43247623effcd8b9d35268cc6062eaa5e"
-    },
-    {
-      "file": "interval/programs/spline_certificate.py",
-      "bytes": 7310,
-      "sha256": "3c68e47617d16d75ea9182dcffda68acb5340eac19714998b41a9034e6846f65"
-    },
-    {
-      "file": "interval/programs/strip_bulk.py",
-      "bytes": 14571,
-      "sha256": "c8e62b2e1bb4c92290e1bb409cdab7d36fc24fcc5e5e5e235b6e3f7e4b86ff75"
-    },
-    {
-      "file": "interval/programs/strip_bulk_independent.py",
-      "bytes": 14135,
-      "sha256": "d85c95c9694393c20ecbd8253c3c4671998fc5ca8f94b1070c8f3470185367a8"
-    },
-    {
-      "file": "interval/programs/strip_corner.py",
-      "bytes": 10577,
-      "sha256": "9f3e71f87dcc14f9a67f8355e6ae407085cde7f2a35e87e184ac2a08b3489514"
-    },
-    {
-      "file": "interval/programs/strip_corner_independent.py",
-      "bytes": 14775,
-      "sha256": "e2e14cb389ad24abc625a331869d567bdce2c6aebb54e3d6016a5f4072edeeb2"
-    },
-    {
-      "file": "interval/programs/wide_chord_comparison.py",
-      "bytes": 2570,
-      "sha256": "0171a8974b25f7382f0fc138308b99d55675311061742aa41f82c92b40491221"
-    },
-    {
-      "file": "interval/programs/wide_chord_independent.py",
-      "bytes": 4336,
-      "sha256": "8d4a496d0199ac13bcfd92a3e09ec3457879481bf5ab281293c51e39c20323d6"
-    },
-    {
-      "file": "interval/prop_6_3_check/README.md",
+      "path": "interval/prop_6_3_check/README.md",
       "bytes": 1121,
       "sha256": "4ed4de0fdc97fc12a9c1e3078959a696e9d1651a2fa8756aae4797b376b6ffb9"
     },
     {
-      "file": "interval/prop_6_3_check/certify_wide_chord.py",
-      "bytes": 3935,
-      "sha256": "b56afa4b3321cdb37541b5271654a565c7481b7489bbf12d97305ad04e665153"
-    },
-    {
-      "file": "interval/prop_6_3_check/test.stderr.log",
+      "path": "interval/prop_6_3_check/test.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/prop_6_3_check/test.stdout.log",
+      "path": "interval/prop_6_3_check/test.stdout.log",
       "bytes": 36,
       "sha256": "dcd0f660b6642f40cea863b4a7231b9f32c4c37c3b5b3956a862262415b19311"
     },
     {
-      "file": "interval/prop_6_3_check/verify.stderr.log",
+      "path": "interval/prop_6_3_check/verify.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/prop_6_3_check/verify.stdout.log",
+      "path": "interval/prop_6_3_check/verify.stdout.log",
       "bytes": 247,
       "sha256": "93a56a667b242c6685514773498929aa3c4dd790a51fcb8a58814d375587f8b0"
     },
     {
-      "file": "interval/replay_primary.py",
-      "bytes": 13723,
-      "sha256": "58e06af8dbd4a4461aaf984d8dec83ba1896de9b81a70a4faac412c8b450f9fc"
-    },
-    {
-      "file": "interval/replays/release_primary/EVIDENCE_MANIFEST.json",
+      "path": "interval/replays/release_primary/EVIDENCE_MANIFEST.json",
       "bytes": 8847,
       "sha256": "2b865f5ee054fc9e224f2a08d0f81c19595c9a68cea76abffc9be21458eb1545"
     },
     {
-      "file": "interval/replays/release_primary/SUMMARY.json",
+      "path": "interval/replays/release_primary/SUMMARY.json",
       "bytes": 18375,
       "sha256": "d8b7da39917392ce0ebf2f0fa4343bf7a0eca4242d091d28c42be6c95d115cb6"
     },
     {
-      "file": "interval/replays/release_primary/boundary_bulk_1.json",
+      "path": "interval/replays/release_primary/boundary_bulk_1.json",
       "bytes": 770,
       "sha256": "6d35d3c040613fc9eff5f43ff58f63a6f970c31f125fd02f73e8aaf616a3a2c4"
     },
     {
-      "file": "interval/replays/release_primary/boundary_bulk_1.stderr.log",
+      "path": "interval/replays/release_primary/boundary_bulk_1.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/boundary_bulk_1.stdout.log",
+      "path": "interval/replays/release_primary/boundary_bulk_1.stdout.log",
       "bytes": 149,
       "sha256": "8ec61282aef96cdaf3ee30037fa7e56bd55c0149f587a7eaa3851755b2a7aaa8"
     },
     {
-      "file": "interval/replays/release_primary/boundary_bulk_2.json",
+      "path": "interval/replays/release_primary/boundary_bulk_2.json",
       "bytes": 764,
       "sha256": "87425f954e2e2b78ad62d10165e4361d32d14ea614b713c0a9747f880eaf7e9f"
     },
     {
-      "file": "interval/replays/release_primary/boundary_bulk_2.stderr.log",
+      "path": "interval/replays/release_primary/boundary_bulk_2.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/boundary_bulk_2.stdout.log",
+      "path": "interval/replays/release_primary/boundary_bulk_2.stdout.log",
       "bytes": 143,
       "sha256": "71919bfbae7fd89bf4386c699e45d35facc9bf9e7fab469c21faa0c722fd292f"
     },
     {
-      "file": "interval/replays/release_primary/boundary_bulk_3.json",
+      "path": "interval/replays/release_primary/boundary_bulk_3.json",
       "bytes": 761,
       "sha256": "b6b10ff23f4099dbee70664d24c352d005d45d35699e6211b87361be3c865cef"
     },
     {
-      "file": "interval/replays/release_primary/boundary_bulk_3.stderr.log",
+      "path": "interval/replays/release_primary/boundary_bulk_3.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/boundary_bulk_3.stdout.log",
+      "path": "interval/replays/release_primary/boundary_bulk_3.stdout.log",
       "bytes": 138,
       "sha256": "329241a18bf59f31a131f1901c09cb80519138c161426212eba024838b547d24"
     },
     {
-      "file": "interval/replays/release_primary/boundary_bulk_test.json",
+      "path": "interval/replays/release_primary/boundary_bulk_test.json",
       "bytes": 534,
       "sha256": "da4be40f2456c2ea93da43442004ad82a5bf253395067a9aaac11ed7b60328c2"
     },
     {
-      "file": "interval/replays/release_primary/boundary_bulk_test.stderr.log",
+      "path": "interval/replays/release_primary/boundary_bulk_test.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/boundary_bulk_test.stdout.log",
+      "path": "interval/replays/release_primary/boundary_bulk_test.stdout.log",
       "bytes": 344,
       "sha256": "e2b6241bc15f377211fc895b06b81b7e0a3537b6d2fdc9fa44a026455f9350cc"
     },
     {
-      "file": "interval/replays/release_primary/boundary_sliver.json",
+      "path": "interval/replays/release_primary/boundary_sliver.json",
       "bytes": 634,
       "sha256": "94f804fd526a31338217eda7393e10ea4f99a03886f1171873307675b823c333"
     },
     {
-      "file": "interval/replays/release_primary/boundary_sliver.stderr.log",
+      "path": "interval/replays/release_primary/boundary_sliver.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/boundary_sliver.stdout.log",
+      "path": "interval/replays/release_primary/boundary_sliver.stdout.log",
       "bytes": 442,
       "sha256": "7bdb22494fd5e785a0b0edda38560113f57d20230f80a2293000c81d9ed5f3e4"
     },
     {
-      "file": "interval/replays/release_primary/boundary_sliver_test.json",
+      "path": "interval/replays/release_primary/boundary_sliver_test.json",
       "bytes": 546,
       "sha256": "6f3a4c4b706ce8eb08f8c16dd0972a3170bfff3573643039d45e835eb217d627"
     },
     {
-      "file": "interval/replays/release_primary/boundary_sliver_test.stderr.log",
+      "path": "interval/replays/release_primary/boundary_sliver_test.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/boundary_sliver_test.stdout.log",
+      "path": "interval/replays/release_primary/boundary_sliver_test.stdout.log",
       "bytes": 13,
       "sha256": "fe57e664bcff3dea7ec404334cbf77b833fa2f27841075e943dd5da8e5ee98f8"
     },
     {
-      "file": "interval/replays/release_primary/corner_control_c1.json",
+      "path": "interval/replays/release_primary/corner_control_c1.json",
       "bytes": 655,
       "sha256": "4cf9cb61bd77d9ad9882153dfc24df9b0b98c5597bef1366a6a7b5cf81d9dff5"
     },
     {
-      "file": "interval/replays/release_primary/corner_control_c1.stderr.log",
+      "path": "interval/replays/release_primary/corner_control_c1.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/corner_control_c1.stdout.log",
+      "path": "interval/replays/release_primary/corner_control_c1.stdout.log",
       "bytes": 840,
       "sha256": "b60c6874455a076807604e87ab1e6b376cba89e565877ee678434d3f0e9533fb"
     },
     {
-      "file": "interval/replays/release_primary/corner_control_c2.json",
+      "path": "interval/replays/release_primary/corner_control_c2.json",
       "bytes": 655,
       "sha256": "7b4953f0008a6c651ea33751b0e9274782a22c16a8943f737460dbc6096e8d02"
     },
     {
-      "file": "interval/replays/release_primary/corner_control_c2.stderr.log",
+      "path": "interval/replays/release_primary/corner_control_c2.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/corner_control_c2.stdout.log",
+      "path": "interval/replays/release_primary/corner_control_c2.stdout.log",
       "bytes": 840,
       "sha256": "f3779f86dd526e6f889d46d2e030b581faae37b4965dfdda922f06c70209edf2"
     },
     {
-      "file": "interval/replays/release_primary/local_threshold_root.json",
+      "path": "interval/replays/release_primary/local_threshold_root.json",
       "bytes": 597,
       "sha256": "3b85b778fb88a2c367d2dc28a247255f816d508f6c985c2fb53bf2512f3f9192"
     },
     {
-      "file": "interval/replays/release_primary/local_threshold_root.stderr.log",
+      "path": "interval/replays/release_primary/local_threshold_root.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/local_threshold_root.stdout.log",
+      "path": "interval/replays/release_primary/local_threshold_root.stdout.log",
       "bytes": 753,
       "sha256": "fa6a24a5e66527585c9630d5fceb545bd79cd9a479237a0cfde2e398047452fb"
     },
     {
-      "file": "interval/replays/release_primary/negative_omega.json",
+      "path": "interval/replays/release_primary/negative_omega.json",
       "bytes": 579,
       "sha256": "41b9b7f5158b364bab92a470b13068c7a43608ff9356054662b4ffbe9f52da51"
     },
     {
-      "file": "interval/replays/release_primary/negative_omega.stderr.log",
+      "path": "interval/replays/release_primary/negative_omega.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/negative_omega.stdout.log",
+      "path": "interval/replays/release_primary/negative_omega.stdout.log",
       "bytes": 317,
       "sha256": "bd5191ee2bf485b91a401022358968587937d92d0f543eb3e3d1c599083d7270"
     },
     {
-      "file": "interval/replays/release_primary/negative_omega_test.json",
+      "path": "interval/replays/release_primary/negative_omega_test.json",
       "bytes": 541,
       "sha256": "f50a7435aaac30cc4a8e9f66c27d970faa9ee51463af844c321287f3b31e0c2a"
     },
     {
-      "file": "interval/replays/release_primary/negative_omega_test.stderr.log",
+      "path": "interval/replays/release_primary/negative_omega_test.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/negative_omega_test.stdout.log",
+      "path": "interval/replays/release_primary/negative_omega_test.stdout.log",
       "bytes": 13,
       "sha256": "fe57e664bcff3dea7ec404334cbf77b833fa2f27841075e943dd5da8e5ee98f8"
     },
     {
-      "file": "interval/replays/release_primary/positive_omega_root.json",
+      "path": "interval/replays/release_primary/positive_omega_root.json",
       "bytes": 692,
       "sha256": "6e78f9933a69b0a2e1931f91b949f1dcb67c4cf5e51c4a42ba98bfda07467bce"
     },
     {
-      "file": "interval/replays/release_primary/positive_omega_root.stderr.log",
+      "path": "interval/replays/release_primary/positive_omega_root.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/positive_omega_root.stdout.log",
+      "path": "interval/replays/release_primary/positive_omega_root.stdout.log",
       "bytes": 677,
       "sha256": "fcb7397764834fcb0acf7811e76bc723b7cecf86609f47642307549b21163d3c"
     },
     {
-      "file": "interval/replays/release_primary/strip_bulk_main.json",
+      "path": "interval/replays/release_primary/strip_bulk_main.json",
       "bytes": 843,
       "sha256": "b25e31115645d2954736ec04d7acf455a374da70f4b1110ad4bc72483d0ca49a"
     },
     {
-      "file": "interval/replays/release_primary/strip_bulk_main.stderr.log",
+      "path": "interval/replays/release_primary/strip_bulk_main.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/strip_bulk_main.stdout.log",
+      "path": "interval/replays/release_primary/strip_bulk_main.stdout.log",
       "bytes": 772,
       "sha256": "555ee6eb38b68c39c49bd6c0af31354e9769823547d13f51dbe07508146b9f56"
     },
     {
-      "file": "interval/replays/release_primary/strip_bulk_test.json",
+      "path": "interval/replays/release_primary/strip_bulk_test.json",
       "bytes": 521,
       "sha256": "00ad0cb8cce63e79fba8261b7cd7022048e633716652d7bc3e6d6fea2834562a"
     },
     {
-      "file": "interval/replays/release_primary/strip_bulk_test.stderr.log",
+      "path": "interval/replays/release_primary/strip_bulk_test.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/strip_bulk_test.stdout.log",
+      "path": "interval/replays/release_primary/strip_bulk_test.stdout.log",
       "bytes": 13,
       "sha256": "fe57e664bcff3dea7ec404334cbf77b833fa2f27841075e943dd5da8e5ee98f8"
     },
     {
-      "file": "interval/replays/release_primary/strip_corner.json",
+      "path": "interval/replays/release_primary/strip_corner.json",
       "bytes": 685,
       "sha256": "cc2f3a6ebae6fa80f3aa25a8cfaf5e73f0363fc2ce50bcbcc03768e5ec2c83a5"
     },
     {
-      "file": "interval/replays/release_primary/strip_corner.stderr.log",
+      "path": "interval/replays/release_primary/strip_corner.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/strip_corner.stdout.log",
+      "path": "interval/replays/release_primary/strip_corner.stdout.log",
       "bytes": 425,
       "sha256": "c33426e5619c8b7d669daaa468e60c4612e84261b1d5509266239836a0c82149"
     },
     {
-      "file": "interval/replays/release_primary/strip_corner_test.json",
+      "path": "interval/replays/release_primary/strip_corner_test.json",
       "bytes": 619,
       "sha256": "ae5c7215d3d23ba59d10989da3eb150805ee033f14fee1a9e25d3606b21cb26d"
     },
     {
-      "file": "interval/replays/release_primary/strip_corner_test.stderr.log",
+      "path": "interval/replays/release_primary/strip_corner_test.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/strip_corner_test.stdout.log",
+      "path": "interval/replays/release_primary/strip_corner_test.stdout.log",
       "bytes": 228,
       "sha256": "275fd6d3cf54596d96b7192d9aabd5ef6740c9691d9489100f101b7ba0faec94"
     },
     {
-      "file": "interval/replays/release_primary/wide_chord_controls.json",
+      "path": "interval/replays/release_primary/wide_chord_controls.json",
       "bytes": 554,
       "sha256": "7bc08ecfc6c21e284e55ab266634e0faa672b5462b47e81821cf6ab6c1365dda"
     },
     {
-      "file": "interval/replays/release_primary/wide_chord_controls.stderr.log",
+      "path": "interval/replays/release_primary/wide_chord_controls.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/wide_chord_controls.stdout.log",
+      "path": "interval/replays/release_primary/wide_chord_controls.stdout.log",
       "bytes": 36,
       "sha256": "dcd0f660b6642f40cea863b4a7231b9f32c4c37c3b5b3956a862262415b19311"
     },
     {
-      "file": "interval/replays/release_primary/wide_chord_witnesses.json",
+      "path": "interval/replays/release_primary/wide_chord_witnesses.json",
       "bytes": 593,
       "sha256": "69e036e075b661bac7c502b0368079a1386c130eae718e4a17271c924bd1b63e"
     },
     {
-      "file": "interval/replays/release_primary/wide_chord_witnesses.stderr.log",
+      "path": "interval/replays/release_primary/wide_chord_witnesses.stderr.log",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "file": "interval/replays/release_primary/wide_chord_witnesses.stdout.log",
+      "path": "interval/replays/release_primary/wide_chord_witnesses.stdout.log",
       "bytes": 234,
       "sha256": "586794ed2ab3f2a34f588c64ef38f3e18b0e7a099998b02f6d3424341780a693"
     },
     {
-      "file": "paper/calculation_certificates.tex",
+      "path": "lean/.gitignore",
+      "bytes": 26,
+      "sha256": "e52a7a100958f7b3eb1e02b0e060d6fe5aaf0da73d4065dc1f29ae3861403fe4"
+    },
+    {
+      "path": "lean/AUDIT.md",
+      "bytes": 101694,
+      "sha256": "0365a73d56ad69ecff5b2992f368d1a90317c7c1f02bff04db4fe8334a2d7f93"
+    },
+    {
+      "path": "lean/AUDIT_NOTES.md",
+      "bytes": 11464,
+      "sha256": "164b7e32c0ce4182be6f68647d20511ae40cbc48a2ee855daac8191ab7e0369b"
+    },
+    {
+      "path": "lean/CLAIMS.json",
+      "bytes": 228141,
+      "sha256": "5e4746ee49af2fdda774e3cf9c6a27581faee46fd309b300c141a4f2967b1d30"
+    },
+    {
+      "path": "lean/GKSharp/Audit.lean",
+      "bytes": 48016,
+      "sha256": "5588f33655280f13ad82a499d80535839ef96e673085551b81fce0a300704387"
+    },
+    {
+      "path": "lean/GKSharp/Cited/HKV21.lean",
+      "bytes": 1480,
+      "sha256": "89b31843e89be0ef8f91b1aaa5b8580e507562556c5f3cba9ff439f0450cc9c7"
+    },
+    {
+      "path": "lean/GKSharp/Cited/HV2000.lean",
+      "bytes": 1003,
+      "sha256": "f3876a7f50b367850d93aa4d3a8a12fb0a7fe557e6d5726894ffd67e9e346b3f"
+    },
+    {
+      "path": "lean/GKSharp/Cited/HV2000RealLine.lean",
+      "bytes": 2011,
+      "sha256": "6872cf795201e997c42de95d47eb605dd17031b045c695b0cef9bd4091dd48b8"
+    },
+    {
+      "path": "lean/GKSharp/ComputerChecked.lean",
+      "bytes": 4363,
+      "sha256": "05fca0a938a4b49c67c2878bb040f10489522bed250ba36b504fbd2fc4242b5c"
+    },
+    {
+      "path": "lean/GKSharp/Defs/CriticalCurve.lean",
+      "bytes": 2067,
+      "sha256": "8d139fcdcdbb7d2f46ddbd9b2e818fc36bee4497ef0ffd171297e19d4d799fcf"
+    },
+    {
+      "path": "lean/GKSharp/Defs/CurveK.lean",
+      "bytes": 840,
+      "sha256": "150ff9aa51ab31d530059cb8d7ac3e36a125fa18ea09d278c20ff4892f5883dd"
+    },
+    {
+      "path": "lean/GKSharp/Defs/Envelope.lean",
+      "bytes": 736,
+      "sha256": "ce20e261c238e123cc3ba44a871f3287d0bfb8c3b71f2f896a31cb8e08fa9e1c"
+    },
+    {
+      "path": "lean/GKSharp/Defs/GK.lean",
+      "bytes": 1113,
+      "sha256": "807e5f615ff2eadb3a4866f4c65a7ebfd42a7255c8cf521e9589a450868e46d2"
+    },
+    {
+      "path": "lean/GKSharp/Defs/Monotonicity.lean",
+      "bytes": 907,
+      "sha256": "d25699975aecabdfaf69121c4df5516289187ddabf5f771f1e6d97f504524997"
+    },
+    {
+      "path": "lean/GKSharp/Defs/MonotonicityCurve.lean",
+      "bytes": 2864,
+      "sha256": "a7de49a14a893cf85ea3d09b0aef22b9fe66685c128e3a6e91f5b887bd215d87"
+    },
+    {
+      "path": "lean/GKSharp/Defs/Pencil.lean",
+      "bytes": 2468,
+      "sha256": "ac560a7ef7eebf83659c7d3e0a49e30940b53e672f18e30556ddaedc311ac3d6"
+    },
+    {
+      "path": "lean/GKSharp/Defs/PolarProfile.lean",
+      "bytes": 425,
+      "sha256": "2285d7fcb23c28c32e04521b5440a9538edf895e9f1bf544d869b451c7118fa3"
+    },
+    {
+      "path": "lean/GKSharp/Defs/Potential.lean",
+      "bytes": 6614,
+      "sha256": "8e06730a255080d361140124bf77821fd8527cc774555eea7b477160fd85d4b4"
+    },
+    {
+      "path": "lean/GKSharp/Defs/RealLine.lean",
+      "bytes": 1387,
+      "sha256": "5bde123ae98794a4b084dcf07bbe80b0310cfcfb12594d587e0ddb1cbe7117b5"
+    },
+    {
+      "path": "lean/GKSharp/Defs/RealLineFourier.lean",
+      "bytes": 700,
+      "sha256": "177c7ad6481aab363d7b286744793e2c93d2bda6c818fd0cc651176a43d9654e"
+    },
+    {
+      "path": "lean/GKSharp/Defs/Threshold.lean",
+      "bytes": 2066,
+      "sha256": "4afea0dc1c62c120ee64a2aefed631727965753246367b1233d17461432d6a77"
+    },
+    {
+      "path": "lean/GKSharp/Defs/ThresholdAnalysis.lean",
+      "bytes": 5534,
+      "sha256": "78a91bf33f8b1ed3717b575a0b95e12107aee8f71f91b5e0e69dc229a2dece58"
+    },
+    {
+      "path": "lean/GKSharp/Defs/Window.lean",
+      "bytes": 1097,
+      "sha256": "042ac9244c4b2f0685af71be3ce6682101578d8a8be419f4770b3e1ea013a385"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/Delta390Links.lean",
+      "bytes": 1321,
+      "sha256": "1d0a305326a234061fc31e13be188524e121fd86c4104f9d9f66801aefd18b07"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/FinalLinks.lean",
+      "bytes": 26652,
+      "sha256": "3f672608e3300282ff577d32fc40726eda01754ef920d6185d2f5a612bf61644"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/Q15Links.lean",
+      "bytes": 3604,
+      "sha256": "a0a6a975f708da81c64dc20309624a457f87f89a837ffd16d45810083eb643b9"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/Q16Links.lean",
+      "bytes": 8425,
+      "sha256": "c8b5831f0618776f730868ad6f5ff2af7f4cf8185db0615bc8a49cf50af779d8"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/Q17Links.lean",
+      "bytes": 4359,
+      "sha256": "ffe454cf7c522463ebfa77dcd1e7eb453095068079cc22f586535396207fbea5"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/Q18Links.lean",
+      "bytes": 4501,
+      "sha256": "6c8488284e2db32bc4c6c7209ccf6d64e972bf77f757c178329a50cb42c32e4c"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/Q19Links.lean",
+      "bytes": 13660,
+      "sha256": "17dd14a396dff6147d4c90a592546b9d32b75b771ac1b66f67de3ab4073f3cb8"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceA_Endpoint.lean",
+      "bytes": 1128,
+      "sha256": "6241de352015941f779a09b7dd5d9043b04d341cab415b0acaefc5347c7afcce"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceA_Operators.lean",
+      "bytes": 9862,
+      "sha256": "a2fa56cb234ec36be174e2206f179cec433d884999a0c945e2ceb2c16a4626a9"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceA_OperatorsDerived.lean",
+      "bytes": 4134,
+      "sha256": "02e1b06d08c2d1f1fe27863929b3994c081012fcea25f07e8d975ff585c81686"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceA_OperatorsLinks2.lean",
+      "bytes": 1508,
+      "sha256": "60191fe27e177868ae6cb0ace0dc3d72d8a83c56635a1eff0f57a51bbee47f6c"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceA_OperatorsLinks3.lean",
+      "bytes": 4127,
+      "sha256": "b9eeb9434c722b270002131010d711f1f83fd433a931a465e8dc683cc11abcaa"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceA_OperatorsLinks4.lean",
+      "bytes": 4669,
+      "sha256": "f6a455527de76a0025eecccc1f556f10c8832b9888453d9bed8aa7ef2586631b"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceA_OperatorsLinks5.lean",
+      "bytes": 2199,
+      "sha256": "0953fd14fcdaa7423f025743ed33750d4aea8a1751d45535f22e1fe904b6a32e"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceA_OperatorsLinks6.lean",
+      "bytes": 2104,
+      "sha256": "c42a4f43ce7163a630f480e13b84501324d5964b280c5e9cbdded196222c0c40"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceA_Potential.lean",
+      "bytes": 3859,
+      "sha256": "483e9d3c09edb79869fed64a5184696f70ffaca9da0d62e1bbd0f7349096dd61"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceA_PotentialDerived.lean",
+      "bytes": 13815,
+      "sha256": "aeb78bd66ea20e1bc7cb9fc927b832f1571363c716a389546eb5e3a41e07f4ab"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceA_PotentialDerived2.lean",
+      "bytes": 15809,
+      "sha256": "4d3c8925e50eec68f61267b4cf726ce18516129010b615510828af71b4727ddf"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceA_PotentialLinks2.lean",
+      "bytes": 3641,
+      "sha256": "5609ff2c860a73c077ca39ee9b5f193fcd66563e401841ad1d54ea6192788ec7"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceA_PotentialLinks3.lean",
+      "bytes": 3717,
+      "sha256": "29c74331b92181fd8fb071bad9f653811e5322c12eb2a96c3954f9c53ed66460"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceA_PotentialLinks4.lean",
+      "bytes": 2409,
+      "sha256": "8da45c134b96b6fc4e855aba034e47f72589aa9508cb3fa563e2765410db12bc"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceB.lean",
+      "bytes": 7209,
+      "sha256": "dcc2731f7f83d27032cb157275f70ce8530f6d7d8fcc9861b760cb79fcf43ea9"
+    },
+    {
+      "path": "lean/GKSharp/Paper/CoverageLinks/SliceD_Links1.lean",
+      "bytes": 1740,
+      "sha256": "82a384a422f32babff3e385c620217745bc207d114d46fe0f0faba855c0bc371"
+    },
+    {
+      "path": "lean/GKSharp/Paper/Statements.lean",
+      "bytes": 223397,
+      "sha256": "da9d25537fbfeaa1fa5cab9d480f17635dabba35a229cf40bfde17cc276193b5"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/A1.lean",
+      "bytes": 5703,
+      "sha256": "d60ec92129f9275a7bfea40acc9028441f3d554a15f6a1a42cda412d6d63eba8"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/A2Ift.lean",
+      "bytes": 12125,
+      "sha256": "194f85be355357f3d54b9ae25bacfc09ca54a56535af753f36d444f62ed886bf"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/A2Injective.lean",
+      "bytes": 5756,
+      "sha256": "03d373425255ca10309a268bbd2650608d7ab7b77ea29ed10e30db656263950b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/AnalyticLift.lean",
+      "bytes": 21182,
+      "sha256": "228b14573451cda6fa029f94bf2a20d9c1c4b09c8bc951aea5f8c95ba08fc2b6"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/AngularContact.lean",
+      "bytes": 1885,
+      "sha256": "ae1e7240a4b7a38b5d53cd7de67d3e53bc098861f3df9687c8534c3db0a4d428"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/AngularDistribution.lean",
+      "bytes": 1076,
+      "sha256": "e29e7785c5713212acf004ba25dc38e6538516d8ee2105efe0a37f14af6b42b9"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/AxisOrigin.lean",
+      "bytes": 4146,
+      "sha256": "d80496a143fbf8384e84d8dbf564420fdecd07ed10a6a57cc1e4a9bccb6db44b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/BandLimitedSchwartz.lean",
+      "bytes": 2708,
+      "sha256": "8fdbc72e510cc67bb864e5c16811155bda2b7b8a7eb5bda279684851ed30fcd6"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/BlaschkeLift.lean",
+      "bytes": 10368,
+      "sha256": "b0fb4edc6183602109b3de262bf551e7e3e7f1e9c1e001465606c65f4528b32a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ChordGK.lean",
+      "bytes": 4118,
+      "sha256": "75a419416dd8f18b3f8728bc9b4f136cc5da22b345f55dc1fd5906af10a14527"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ChordTent.lean",
+      "bytes": 7427,
+      "sha256": "283c6015f9b823acf742a2a2337839d7de2bf7b2bdbf277e5aea41e73adbff9f"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CircleExtrema.lean",
+      "bytes": 4884,
+      "sha256": "cf1a96184f656641ff2a814aa399749089233f449c6b433344999ab6815fb2a5"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CircleMapNorm.lean",
+      "bytes": 6497,
+      "sha256": "e7c84575093c6a19991ce99eba283ed593f3fdbdbde42ffc33ac413068d2957c"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ColeEnvelope.lean",
+      "bytes": 2789,
+      "sha256": "047b0189cd0c804a90b569783339ec4c24d06b947a3a035b4955ef6beeeca073"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ColeHom.lean",
+      "bytes": 10005,
+      "sha256": "2a874b93221660ebb9434af2892c0b9538c893a1bf379358e5682d93a066462d"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CompSubmeanGK.lean",
+      "bytes": 26199,
+      "sha256": "939904dc7e068f6d4fb79033cc09008ce268d58d0b9827a3cb1bdae09d1bc7f6"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Contact.lean",
+      "bytes": 22178,
+      "sha256": "8c83e930a2822627fa979b02c6b391e27b626ae96d344de8822fe70b9ca99ac9"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactDerivativeFull.lean",
+      "bytes": 3206,
+      "sha256": "27dc5fa3a6f2fee769426a57b66a3010258b83f39f0988ac74844101b6f504b9"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactDtGamma.lean",
+      "bytes": 11167,
+      "sha256": "831a95bb30594c1b7d984bd01563004baaea25115be2d4bd9f53f11859d5a9a5"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactEndpoint.lean",
+      "bytes": 5260,
+      "sha256": "458240ddfd7209f17971c42244fb154caa425477bd1d9876aa5f46fbf1c4008a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactEnvelope.lean",
+      "bytes": 6882,
+      "sha256": "539a833eee3f046ec9c4dfac7912a2b370f86392e3325ace48d3eeb1ddaf7479"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactExpanded.lean",
+      "bytes": 2410,
+      "sha256": "f6518c1ec3830595691cae73921e7a607021faf6df67057a9aa852cf73e0b3c5"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactHarmonic.lean",
+      "bytes": 19150,
+      "sha256": "e2707a45afc7be287dc899e9c85522dcbb941011fbb124b7bb5b03cc2ba29969"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactK.lean",
+      "bytes": 2324,
+      "sha256": "d6140a38cec80e7738d2417348bc9e6148dbfe14defd16942657b243fa25f4f3"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactLog.lean",
+      "bytes": 4114,
+      "sha256": "d887db9d045d740721f564663da8a7ac78743d8879c8f5b0749532e47a626c2a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactMinimum.lean",
+      "bytes": 2449,
+      "sha256": "aaddae84511dbfe0d5e9c699257c85c1e529882827e8c43d0a55bf86cac4492f"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactNegativePair.lean",
+      "bytes": 3298,
+      "sha256": "28ccbcab8d8cd09e95e51818a054911e22f557bc01ced22e2315926a90ab5c9b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactObstacle.lean",
+      "bytes": 6132,
+      "sha256": "5d0ac6ce2281077b895eb9b9fc68e857dc2eaf20110e59dd4ebb0056780ebcfe"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactObstacleEndpoint.lean",
+      "bytes": 3099,
+      "sha256": "70cd06cd014c56213d282caf74e8dd2ba92818988f8a3f8ffd45e04cb5434493"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactObstacleSmooth.lean",
+      "bytes": 1665,
+      "sha256": "606f8aaed43bf36e6194cd10e0056ed0d752cf521fa2cae0571feb7142f135b8"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactObstruction.lean",
+      "bytes": 2825,
+      "sha256": "20de3415553a1e8efbcac9ad126c6a99168337fe8556a46aee66c7605da5dd10"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactOperator.lean",
+      "bytes": 2137,
+      "sha256": "5962caf8f9a2730fcb5ca1b2e3f0b4cfc27a05b9f92190072c9db8718132287e"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactRay.lean",
+      "bytes": 4810,
+      "sha256": "47ae5dabd62bb6e7fc323d7cb8e84b113d635305032c2f2b88b2b76f033557fa"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactRayMaximum.lean",
+      "bytes": 4964,
+      "sha256": "37922866a19344f880b705ebd34c303cc7ae9872fcc4b2e5816ce64aa65d726f"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactScalar.lean",
+      "bytes": 5295,
+      "sha256": "9ce93320b82239477283c40c5158e966860a14c604ef2038546b60ab2d601bd4"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactScaling.lean",
+      "bytes": 6132,
+      "sha256": "65adb7190adc2ea101bd72b23a6e36c3e4c45dff2fe4a1766ad40f8d48c3dfd6"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactSchur.lean",
+      "bytes": 2496,
+      "sha256": "6a4104f5a819bccbc1844e1ba5103ec94f51e588d3c1dddc3f21d6c1155e5292"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactSign.lean",
+      "bytes": 4987,
+      "sha256": "002e829b40bf1b01e6c5a7d02d9b3e4b78602ec0dc7a66da6908340b22ec017b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactSmooth.lean",
+      "bytes": 6398,
+      "sha256": "b86af36bcc45630189914f827c6a1978d059709cf2852ff9d946bf9410ed4a67"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactSpecification.lean",
+      "bytes": 1387,
+      "sha256": "db1b392dccf44eec1812c4fe1c2e06832d3770b0c5c4113281cefc0d5f9b465a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ContactValues.lean",
+      "bytes": 8631,
+      "sha256": "aab5c0fe9af3a1b9901054bd818dbb9bd14553bf0d5e119de6dbed6964826ad0"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CoordinateDictionaryFull.lean",
+      "bytes": 1820,
+      "sha256": "356368fe21a33f7a14f447044e108fac6a28bedf42d531e21f02998d3b83597a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CosineCriterion.lean",
+      "bytes": 5659,
+      "sha256": "647105ac169d50179ddbecca5b3e1cfd7ec98ac02d14029466b89eea74002990"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CosineExteriorSupport.lean",
+      "bytes": 1460,
+      "sha256": "b8c1b0f429f2e2be4fab2d2863a4149aae9eff875aae2da8f9f5e01d23252b65"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CosineNecessity.lean",
+      "bytes": 5859,
+      "sha256": "1592f9f427e1b14dac11c472c042f4b9a3cab84ed0bdfe2bc896cae9c2c0cd14"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CriticalClassification.lean",
+      "bytes": 9105,
+      "sha256": "4db73345efc2a52285f5e022a49c3734d05024bca68685cbd9f4b982f59cc5bb"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CriticalCurve.lean",
+      "bytes": 17859,
+      "sha256": "e4cb08b5fb48f461ffe9cb683a5426de2e203b1ba12ad58716e9cf2c02285c6e"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CriticalMaximum.lean",
+      "bytes": 8662,
+      "sha256": "7f3afbef0198d25639de53b782b245153ec84a35d98da3f8c94abadc471972a2"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CstarBranch.lean",
+      "bytes": 2006,
+      "sha256": "f50722dd9d13670a878e01b4a8fb53d1fd4331b9a758dbb99b878e933c1093a5"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CstarContactCurvature.lean",
+      "bytes": 6331,
+      "sha256": "a8bd521065f69909992ec0bba72c69918bf27cdce54fb75b909d67141c450f7a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CstarCurve.lean",
+      "bytes": 13684,
+      "sha256": "c013430812d116e1160a2ad6929175fae1b2d381c294832c9d53616e8010d659"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CstarKfBelow.lean",
+      "bytes": 8468,
+      "sha256": "da49109b57b930b33fb289b81e7586b16677a2b53b408a21cb6812e92e57a141"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CstarLambdaPos.lean",
+      "bytes": 8001,
+      "sha256": "84a336eed2609460ad8c65ce1265ba8243186512b778aa92a22979a5338eda93"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CstarLambdaSecond.lean",
+      "bytes": 6393,
+      "sha256": "5b1f86010ce76b541ba355b8c7fce73a3b188c8cd8cf78e3d81746edd306cc45"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CstarProfileBridge.lean",
+      "bytes": 5852,
+      "sha256": "4f98ad1d7557bc31c6f0ae928448a9733fd6257710c2ee73427390e9733da4ba"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CstarSegment.lean",
+      "bytes": 3459,
+      "sha256": "93b9c2a31954802b7eed85c3e20b1d8b283d7f2d1aedc29a79f989baf476a304"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CstarSlope.lean",
+      "bytes": 5680,
+      "sha256": "0140ceed847fdc199b94e029901eb3acb7b54e13d0e22644a5f20ebd561e1965"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CurveDict.lean",
+      "bytes": 4994,
+      "sha256": "0612aff36029d9cc0386e3be1a4ca25e599963c694b0d588d2a6aaf74679474f"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/CurveK.lean",
+      "bytes": 11546,
+      "sha256": "6aa6f57999805e2ad01997c565c729610b61ba5d12021305309846f042be2c90"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/DiscFromPairs.lean",
+      "bytes": 5208,
+      "sha256": "8b38439e47705080820afac84afca5b37ed43b973874ba4cf49663dc54b6f751"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/DiscRescale.lean",
+      "bytes": 3924,
+      "sha256": "61027dfb1bd45c58395153defb9093ea0770b703b427e3f5fc8e95ba785af7e1"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EllipseCalculus.lean",
+      "bytes": 6545,
+      "sha256": "4d1c9ec57f66ca7688dcbd61dd569f3f3d6913faf12da436535209674a2be4f7"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EllipseSecond.lean",
+      "bytes": 5216,
+      "sha256": "f74f43373c7823814f17da900be9594f67cd8891a556c9a4266ed0d4c621c9dd"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointBridge.lean",
+      "bytes": 3368,
+      "sha256": "3bf8a6b9f1dcac0e66c56218b8d0ba6db7c1571cadccbb9e3112581d1d442f82"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointContact.lean",
+      "bytes": 4922,
+      "sha256": "e4a5d27620074bae3816d2fc7ecb087ccf66443aa205bcf9eff546bdfda20586"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointContactK.lean",
+      "bytes": 3300,
+      "sha256": "e82401d3b433c4deb5e794c3cdf2f0e986b930499eebaa7ecaf4579131489433"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointElementary.lean",
+      "bytes": 4519,
+      "sha256": "9053f86995d91cf2386767b333db8eb17d8c7cf948a7803ecd23356d25d422e7"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointEnclosure.lean",
+      "bytes": 5847,
+      "sha256": "db8b9a85f822e90111902a23d336326d14a329de25e24df085ed3cf88ed8c255"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointErrorMonotone.lean",
+      "bytes": 3141,
+      "sha256": "6709d5224859d870868df0febd025aa33711c6745b1afd03f766207a3490125a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointErrorNumeric.lean",
+      "bytes": 3173,
+      "sha256": "ef6c16e2b605b3ff783cbd30fba932a5adc2c3c47d0fadbd1e0a3ef6f63a31e9"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointEstimate.lean",
+      "bytes": 5319,
+      "sha256": "00effb6120c945f4faa43fb00655eb7f977f6f5713c4039c1b730d3c4cc62a66"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointGK.lean",
+      "bytes": 4932,
+      "sha256": "01103906663ca348d7cf3a3f01fb831bdaeae5b4ac6a43ad40c6e9a2844fb483"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointKError.lean",
+      "bytes": 3831,
+      "sha256": "b9314f4841288298a18d78834d83f4de8dd5c72a67a5514da2b86d7ef45fedaa"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointKLower.lean",
+      "bytes": 5449,
+      "sha256": "8743a792aec9eea4edaa7416ec8cacc184d835a814665f64abe99b9aefc7dfc8"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointLog.lean",
+      "bytes": 2957,
+      "sha256": "1a50a6d4cec377870a0f29647f7cb4ec02218c2324e27f9d9be2f97dc837c054"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointScale.lean",
+      "bytes": 3395,
+      "sha256": "cf102ac858612fcab4873bf7c0ded9546c1543c07207b088262e4e333d4b300a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointTerms.lean",
+      "bytes": 2772,
+      "sha256": "8ae063a74de4d3dfba59978da52e3ed00ae04eec7d129f3f757d0faeb31c0d07"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/EndpointThreshold.lean",
+      "bytes": 2215,
+      "sha256": "1f36d16ab46d58ff5b2f88de530bb76f8d8aa51bc1c559a9c389e227930d1982"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Envelope.lean",
+      "bytes": 11893,
+      "sha256": "31ef0fca282c3210c8b5c6929ed8416d34203cf91424cad393a80290f55ae928"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ExponentialLift.lean",
+      "bytes": 8796,
+      "sha256": "babc44190385f1c49e13fb227d675f905b08bd8c82cc4dfd8e47373ddd4c50e0"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/FejerAE.lean",
+      "bytes": 5324,
+      "sha256": "2496fd2ff26014854fbfcfa238db01295f5963d530f40a3fd96a495ba2854094"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/FejerKernel.lean",
+      "bytes": 9134,
+      "sha256": "5ff4a6e3478c712fdc169f727b30257db8c0db7ec27270ca05d20cb83f6d7a2d"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/FejerLebesgue.lean",
+      "bytes": 3065,
+      "sha256": "c51a3757ea8baf7b56a118084a200e348fdc777191b5eba0922c76bf7067db88"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/FejerLimit.lean",
+      "bytes": 8069,
+      "sha256": "79a0724065df329755384df9bf15172f9220a82927b0872cd06108a405633bbd"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/FejerMeans.lean",
+      "bytes": 5255,
+      "sha256": "c53759e387dfaae0d918d1728e6b737b1b5b23ec138f1466f2735201b1ffe60e"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/FinalRows.lean",
+      "bytes": 18654,
+      "sha256": "e50c64337066c42477b0e0e3f24bd3ff656c06feb84f21ab993ded958e22ed1b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/FourierDensity.lean",
+      "bytes": 15376,
+      "sha256": "180bc3715d57743de019c0cc2f34482d375c2d927f38f89acc557a8d99651fba"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/GKInvariance.lean",
+      "bytes": 2410,
+      "sha256": "e6051c5ef31d628d127e710088f3159a49bb7b4aed977b5dfd52ee286f7f6eeb"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/GKLowerAll.lean",
+      "bytes": 2885,
+      "sha256": "d05bdedeedf4c18f9c91f33052c42cea47982b5ebcbd68cc05a7f8ac8850ba83"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/GKLowerReal.lean",
+      "bytes": 6445,
+      "sha256": "10ec1e7511a25dc39cd2a71e2b4757eb81ab78440d06df8a8300536d6e2da327"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/GKMinusOne.lean",
+      "bytes": 2652,
+      "sha256": "d6289bf52c75825260e4cff89277945e5c232532d70e67add693f82f09ed31e0"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/GKProps.lean",
+      "bytes": 7778,
+      "sha256": "b36c7fd01c89bb0604aeb709253c531bf39b0486451a825ec8eb99138fe60d89"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/GKRoot.lean",
+      "bytes": 11025,
+      "sha256": "4600e221c712e8621ff6f98816fbdacc80332e70e629b77dd52bb1ebff7bff10"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/GKSingular.lean",
+      "bytes": 7859,
+      "sha256": "8fe307b02a69396888aab8254245f69e43c2c2bc75af9c81685e2ab1adf3f5ea"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/GKSymm.lean",
+      "bytes": 908,
+      "sha256": "92a6f07c12374a8fe2db4c21a4985a612f841cc03faa0425083f17381f979dc4"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Gamma.lean",
+      "bytes": 9286,
+      "sha256": "902c07ec07f488d13fb187b5cbd163856fcfe50ef6d2e17f643f07bb7fffd14a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/GammaAsymptotics.lean",
+      "bytes": 5481,
+      "sha256": "aa9516794ef60212053d43babf830d3dbd617f28925e2879a0b3d86350f897b4"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/GammaCoercive.lean",
+      "bytes": 8614,
+      "sha256": "fe86c6d10e4f3f2922eeec78059590df1562af2a5c7271bd03b87f723d8da0ab"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/GammaDerivative.lean",
+      "bytes": 1648,
+      "sha256": "106d16a0e5d76aafeb8f00c73d15c9ffb437d450f1359097c11efc83a92c71d2"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/HomogeneousFiniteCore.lean",
+      "bytes": 9036,
+      "sha256": "ea3ef153f0b93e7785d45628c95b0f334aebaae4b6179ffef212159ce0a83596"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/InverseCritical.lean",
+      "bytes": 6111,
+      "sha256": "508ca87d7f0ba613cb4f7ed7852414aae7b17448b097bf5f8fa8b6d059e0c7a2"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/KConst.lean",
+      "bytes": 2432,
+      "sha256": "5201ee0a25b1fc7037d2ae369bc1ba64c9445a31fb219fb9d1681b2546e8f772"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/LemmaA.lean",
+      "bytes": 10872,
+      "sha256": "3756949668cfaaf66332f864cf0e4420425e01439869ccdf99f691be3c9984df"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/LemmaASteps.lean",
+      "bytes": 4390,
+      "sha256": "90a409e396553527570885bd470c8a9e31634c0257578bb614d04ca557a50fff"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/LemmaEContact.lean",
+      "bytes": 5303,
+      "sha256": "dc33111a9940f6f4a924856174e479f7eb934e22220b337bf3879163d489a38c"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/LemmaI.lean",
+      "bytes": 8660,
+      "sha256": "67ae3406bcc1900055aa38c9161e636d12f18b1b76acf70c2d28f7e7e6ef7636"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/LocGlobGK.lean",
+      "bytes": 9905,
+      "sha256": "b9e102bbbd6fbd4850eb3f2af7eb46ff0e0c0db1a44df35219b55b97dbc525b8"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/LocalConsequences.lean",
+      "bytes": 3270,
+      "sha256": "3166933eceaa781de3ef86fcec5d6a41d9d392fc7a2133c52696ed0d8c47f27d"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/LocalFCertificate.lean",
+      "bytes": 4504,
+      "sha256": "bae38729d19b22dc175afe95ab2daa2975d8374bfa60abe884e12d36c5ecf543"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/LocalGapCertificate.lean",
+      "bytes": 5689,
+      "sha256": "ee59207046b79db7c647c738259a0392458c8c41420e57f319efc8dfdc56b79d"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MobiusDict.lean",
+      "bytes": 14970,
+      "sha256": "9a5fb0a13916014f33e45cfae8c31ff4dafefe15b78f50755b736aee95cd00f4"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneBplusA.lean",
+      "bytes": 6226,
+      "sha256": "b46714d0863dfb44383ee141eeff519b07d345df353e519d1288172f2e25f524"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneBplusB.lean",
+      "bytes": 12914,
+      "sha256": "65fb029a69de52f25b573c83f77450bb7134356983223525e152a5e849e91688"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneCurveAlgebra.lean",
+      "bytes": 5595,
+      "sha256": "6e8a8cb209ecd40471f6ba80dc6389ad9f36efbe2479855b80b3e266bafc9a3f"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneDetAlgebra.lean",
+      "bytes": 6244,
+      "sha256": "4691c3b2a2fe010ce2aa6ffa35a13fef2cfad3fecafcbf7d929e89edac6478bd"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneDeterminant.lean",
+      "bytes": 1999,
+      "sha256": "e0c036e23cc9ffc6f2d10c85bac2a94ce930f3e1c873848f8c9ce257fcab9227"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneElementary.lean",
+      "bytes": 2644,
+      "sha256": "88d675184c25748991d90ef2bf9b3a91a701af1c9cf8c325f57b3ca6f671fc6c"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneFactorization.lean",
+      "bytes": 4844,
+      "sha256": "bce423f00473a5317bc97c34a0de4a881c7ad9b732abc4ef84b96f21589c0a48"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneGamma.lean",
+      "bytes": 5454,
+      "sha256": "86aa081e11520dfada2fc1b338ea62719d4a26845ba16a1de3666d5fd2aa98f5"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneIdentities.lean",
+      "bytes": 7075,
+      "sha256": "e66d9250854393f8c83f7cade0ee37dc8d49e1fd13a1207cb42908cfe20a0fa3"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneKfLog.lean",
+      "bytes": 6685,
+      "sha256": "2c2fc53e679ad5852cc8601333451c3085a78bed7348b3b7ad07158bd760e0be"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneLambdaZero.lean",
+      "bytes": 10504,
+      "sha256": "027bc5401621ebc5877b601782040480ae2e2f79ec5534c3fbe126a524b74cf1"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneLemmaB.lean",
+      "bytes": 2594,
+      "sha256": "6ae714a272799ef44b270c9adc7fad10b50168c61c53d17e444e556fa1828624"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneLevel.lean",
+      "bytes": 3692,
+      "sha256": "8eb38e5f95fa33afda59ac35e2fa2cd5ea02d506392b9a18aecf921f20fbf670"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneLevelDerivative.lean",
+      "bytes": 5227,
+      "sha256": "a7dd41026059676e5e41cad81a9cd978e216548e95a593af3467a74a2a0496e4"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneLogM.lean",
+      "bytes": 7490,
+      "sha256": "9a31dd2fc1311f84d4c1371697905008397602d94d67bd772c3fed8622e97fb0"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotonePartials.lean",
+      "bytes": 3193,
+      "sha256": "3aca0d86ceb0c5c7e8927c182a62fb36ae5a9c319ecf02f95721fe92910b652c"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotonePi.lean",
+      "bytes": 2679,
+      "sha256": "c5fb9687beb95fd0928a28b594e0d8f1cef8ae78bd846149e935202d539db90e"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotonePiPsi.lean",
+      "bytes": 6402,
+      "sha256": "7445007134126c8ba73a39db5cefcb19375e770c1f74464347cc212df19e4c22"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneSign.lean",
+      "bytes": 6676,
+      "sha256": "f6e03ef00a7fb3a238d230320771f288881885e1cf4294748757d242a5158390"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneSinc.lean",
+      "bytes": 831,
+      "sha256": "90b272dd77f745cc86e4560108f9a48896d00cd03a327d0af730b69b7a9c55cf"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneSine.lean",
+      "bytes": 2202,
+      "sha256": "a6afc9e01e2467488522b93b70ac85a9d41fed02ac922c617d772cf83c044c61"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneUA.lean",
+      "bytes": 4624,
+      "sha256": "17cb94c6a6525ffe17c4c56ef83c0fb6a4b70535dbbe2d4caa5e6cbcad3c2cd5"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneUB.lean",
+      "bytes": 5505,
+      "sha256": "9caa2f44a1b8088420dd5e1f49efec1c2d864f46e44295269d061baee1c47738"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneUC.lean",
+      "bytes": 15776,
+      "sha256": "72b30946f9da5083dc73aad9230b5b5926b35e17d24b990c8e18a6677da3fbaa"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneUD.lean",
+      "bytes": 4974,
+      "sha256": "4c766223c7a1c88c5432c5556aca89dc19b6ac78d33db09616630293010d8df7"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/MonotoneUE.lean",
+      "bytes": 11796,
+      "sha256": "37fd0e9a60a2c066addb8f7abb80de8ad2e7e4c76b0b68e95905f5ea89e24d5b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/N02Final.lean",
+      "bytes": 1018,
+      "sha256": "6706d123d95fa1baf156b0eb0acf6a99238b57d2915cff7eb0cb190aad435366"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/N05Averaging.lean",
+      "bytes": 11735,
+      "sha256": "043e5b32484214c3e638c62f7ca3ba935e3553c974ca3b3264492ec2c9a40cdc"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/N06Final.lean",
+      "bytes": 1121,
+      "sha256": "9f943263115e7c1e4264aa567237c3c2b3aacfc7e78492ce739faf9631c25f02"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/N06Forward.lean",
+      "bytes": 13736,
+      "sha256": "6b0d00d8d110a4971c671ad1fbe46768a7e516f9ca703eb3cb44f2b831fa306a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/N09Periodization.lean",
+      "bytes": 15984,
+      "sha256": "3c198cbeace251c3852a4e8501e5484850eac1d507cc333126fe3b4058b607ad"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/N10Density.lean",
+      "bytes": 23531,
+      "sha256": "35b38f3b83debee34a2295dde6a112ef40785f08cc69a4964c88dea36e083d4f"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/NearMinSelect.lean",
+      "bytes": 8475,
+      "sha256": "8483b25123496285a4ca3aec446c850d637b81b477447b4286673cb37b71fec0"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/NegativeContact.lean",
+      "bytes": 1007,
+      "sha256": "4b579ce6cded0627838994206b949f1a89a8d8c41e6cd95cc39f77c4ddf848a8"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/NormCorrespondence.lean",
+      "bytes": 2088,
+      "sha256": "fb9054105e42a72124ab1ef177d88cf38bf658c136ecc958e86187463149381f"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/NormDisc.lean",
+      "bytes": 1064,
+      "sha256": "44cd365732fe48d6d2666a603e37e1985a4b782f48fdccac3dabe7dd0a63a40d"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/NormReduce.lean",
+      "bytes": 4774,
+      "sha256": "9372a66280689303feacfd29ef21a67d48da2a8cd7262cbb22bbb323137fee90"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/NormTransference.lean",
+      "bytes": 2843,
+      "sha256": "c9bd124c01a13fffb08660f1f9bb2dcab7e2b8364a0a94b34160e2f4ff74d044"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ObstacleMinimum.lean",
+      "bytes": 5375,
+      "sha256": "e3ec23b86ade97d9a350ea7acea2e29e14ca3c7f3d3473b0dce1683108ed3214"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Pencil.lean",
+      "bytes": 4933,
+      "sha256": "10bd91c51928091eb6acb1bd54c8147f62eccfe0a8c0a344879a900ae0ce2820"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PencilDual.lean",
+      "bytes": 18342,
+      "sha256": "d1ed6546144dbe14fba57e169bf36d68b3aeb11bc30e983cc5f3f8d2174816c1"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PencilL2.lean",
+      "bytes": 3765,
+      "sha256": "e367a70ee23411fcfc12e55e23dc87a2878ff61d3c46068598f672e83e5b0e28"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PencilModes.lean",
+      "bytes": 5993,
+      "sha256": "8021618729dc34116132967f0714e4cdf020eefb88b0cc6fdb6f1c23269f5a4b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PencilPairs.lean",
+      "bytes": 5632,
+      "sha256": "49b4758b240aa37ae35f87a0b0257a1c54ee09ab5799661ec3e6c089e03df904"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PencilSymm.lean",
+      "bytes": 12315,
+      "sha256": "16a2537cfb4ec316aa70e89fe35ae06310250fa8123feacb7708eb712c382238"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PeriodizationNormLimit.lean",
+      "bytes": 2412,
+      "sha256": "5a42e4e2bce7037386a77c5f782f46ae1308ffc67f23d2ee7eaf9da41d5353ac"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PolarLaplacian.lean",
+      "bytes": 9665,
+      "sha256": "28a11254cf7e04558fb2c8927700264b3cae0c2d0df5779a22ea0715bd4777a2"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PolynomialPairs.lean",
+      "bytes": 7313,
+      "sha256": "83c21955ff299a5f33e6697c0670b95bb944bc50f77f77677857297aba075a53"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PotentialCoordinates.lean",
+      "bytes": 5114,
+      "sha256": "225790f0a878ec3d65c8e197bb1edbc7c4dd55c3cb98d478e6cca052118feac3"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PotentialLeaves.lean",
+      "bytes": 3504,
+      "sha256": "26f19ce7a9bc9da48fd2cd7cba163665c78f53a21dd2328b0f722c49991bd15c"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PropS.lean",
+      "bytes": 4743,
+      "sha256": "868075b039b57e4b80a34932095e4bafddef5a8222ac8ffa829df00449efbbc2"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PropSFinal.lean",
+      "bytes": 1391,
+      "sha256": "c273df5131dd5a1325a177fa956f1b4bdc7f319edf916e6f293024275eeb45af"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PropositionEdge.lean",
+      "bytes": 2426,
+      "sha256": "f972bc9f92ccf911eb3a2664dad2347674c4fb7d62782866fd625e28bda0da54"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PropositionQ.lean",
+      "bytes": 4455,
+      "sha256": "edbbad63ab1b541e75433c676bfa3dbe526ec3c4716d3067a7a205f744113942"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/PropositionQFull.lean",
+      "bytes": 3630,
+      "sha256": "6e23eaa58faaf30ed4c966ca7b579e13be78b2628935951e5cb817a2758e542b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Q15Contact.lean",
+      "bytes": 18344,
+      "sha256": "7e40150def6328190b1ab2a1d9e388ba8695ea6403c0c926cbc5baa3e1365399"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Q15Misc.lean",
+      "bytes": 11010,
+      "sha256": "15e3eb754c5dda61035e7278ef55c489f9c08990742aee1e33e68bffdbeff24b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Q15Monotone.lean",
+      "bytes": 19413,
+      "sha256": "f2279e4e5f1cab8ff3a98ebfdbcb443295fc7111c1f81e129564503bd2664062"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Q19Rows.lean",
+      "bytes": 12816,
+      "sha256": "39df6566a584954a80d3a51ba9809426dc525d79d52dd6ea7bbb9bde708f3614"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/QEnds.lean",
+      "bytes": 3072,
+      "sha256": "eed23598fde3966929b395fc6d5487a6e9f86c6e2c9b83f3ca11437cf880b10b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/QSubAllPositive.lean",
+      "bytes": 1309,
+      "sha256": "b1a8fb07fea4d21696777cca136168bbe14c460c5730a72a446a82c289c6a235"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/QSubLocal.lean",
+      "bytes": 8403,
+      "sha256": "596701d967ec1759f1c8f02a24b61bc8081a0a89e15275b1694ed1dd02e3e626"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/RadialMinusOne.lean",
+      "bytes": 6221,
+      "sha256": "cfb45954f40039a8179fe419729b5d2c68f7f9860fee096561c2a149abfbc3ee"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/RealGradients.lean",
+      "bytes": 4285,
+      "sha256": "07dcf825ec9cc52e6dbbc1a8b0fd685c5ee7406b58fc978d59c32064cd10d2d8"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/RealLineExists.lean",
+      "bytes": 10341,
+      "sha256": "83da6c9d3a0d8244793b76e4cd37dad0aa84968b6a762d144552d599de9119ae"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/RealLineFinal.lean",
+      "bytes": 2584,
+      "sha256": "821b79c9a05e084db39fe0df46915b35e1e44c5497d77bb436a8ab32a322ffd1"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/RealLineLocal.lean",
+      "bytes": 13013,
+      "sha256": "6faa74284a4c827e43013a49e24a878a98ab9a233a9e340724458f156c1ee6df"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/RealLineUnique.lean",
+      "bytes": 14478,
+      "sha256": "064d8451d78347263f5f6a83e970e91c07b10a1779fe32f688321db85614c1dc"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/RealSegment.lean",
+      "bytes": 6392,
+      "sha256": "20a57b04b8223a6ec21733de5161e94302bff6d63d875057c0876e5804753064"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/RealSegmentSign.lean",
+      "bytes": 1097,
+      "sha256": "c1805b4ea65f41d1c73db2c65a62a33fb55352eaa4c1a68f82d5603b8b3bd1ff"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Reduction.lean",
+      "bytes": 25458,
+      "sha256": "b193749238df3db39ad722da8713d59aaf6f9518df6052b9880c98a7bb57af8b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ReductionStep1.lean",
+      "bytes": 6426,
+      "sha256": "b70f8542c6ddb530a7601d779d0e7c81e9a30d835866abdde4dec06a1aa61f33"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ReductionStep2.lean",
+      "bytes": 17533,
+      "sha256": "216ae2fa437ebc4dbe50e220cb55a350957fe4b96b06e08273fe97b2a4342f66"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ReductionStep4.lean",
+      "bytes": 8800,
+      "sha256": "fb8ac082cd1fd37b5d998ecfba33853b7a4239a31aa921b7497d54e88e4dbe4e"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ReverseNorm.lean",
+      "bytes": 3542,
+      "sha256": "adcc603899c6577fc7d7c799dcc894a21275af02ee1eff6528618f49511efab7"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ReverseNormCircle.lean",
+      "bytes": 3239,
+      "sha256": "18e24f4850881ca650418b3dfa02b94a8abcdb0ef8f5f3ba3e977b58d54ded1b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ReverseNormFinal.lean",
+      "bytes": 940,
+      "sha256": "eec0ea24d56750cfac7038caece19713b950874d40a0a6bc40f8a654e5ac3830"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SchwartzPencil.lean",
+      "bytes": 2749,
+      "sha256": "83703691b77a10e8d557098ebebed7de095358d776ddfeaf967f9cf8d9786b44"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SchwartzPencilFinal.lean",
+      "bytes": 2001,
+      "sha256": "6b1cac4d3ad8d7c10ae785de5c7f4553ce621e311dcf2d8a3e8c752527175409"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SchwartzPencilOutput.lean",
+      "bytes": 4187,
+      "sha256": "670e425547f6f8ef2558e5aea4d85af518fbaceaf6b18a432af2d6fc003b2393"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SchwartzPencilPeriodization.lean",
+      "bytes": 3635,
+      "sha256": "7c3d665adcd86b044f3d278bbf2362ca7a1e8500ba08af87142b251ec42597ce"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SchwartzPencilTests.lean",
+      "bytes": 2962,
+      "sha256": "7e55d8a4517a29a573c108d853ae0044c14e5a2c325193f5e9bad5aef6cb0175"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SchwartzPeriodization.lean",
+      "bytes": 3359,
+      "sha256": "bf05acb34add7b73bd52a50a63e7d8ebf8a3e3e5ca033ed9d65800d62aa947bb"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SchwartzPeriodizationMain.lean",
+      "bytes": 3493,
+      "sha256": "f203733d5017c862684a67081dc40eafd74411a27772ea9d0e2adbfa3d0a6ccd"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec3Geom.lean",
+      "bytes": 48847,
+      "sha256": "705b3bb4e41375bc6b86067ffdbd5b43dc4562e39c53167d10c5fda6c19fe14b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4Continuity.lean",
+      "bytes": 10862,
+      "sha256": "f700486c1f487f6310f3fb602aad85c7f151147cff2cf6d12bea16af6d0943fa"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4Coverage.lean",
+      "bytes": 6508,
+      "sha256": "06a4d574f45a3135fdf2f355a49c03f6a0ca9919fe2c19814cdc4520064caccf"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4Dual.lean",
+      "bytes": 4831,
+      "sha256": "02cac8d04b71305c37ce5df575bf47d5e937f99caab079dd1bf4b6794fa3108d"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4JointCont.lean",
+      "bytes": 4630,
+      "sha256": "c0302136101cb8418b427fd80f9fba9d9d4dbf8dc822ca0f2858a8427e7d0335"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4Limits.lean",
+      "bytes": 4176,
+      "sha256": "62a8d53f602b8d985e8f1aa76a7e824c4077bf1250e80a5a08062c7158a07694"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4Limsup.lean",
+      "bytes": 2269,
+      "sha256": "d2b9acffb238d2c6cd0651d800c98f8b6bac9f59f9a948be6c2912dd6c9460c3"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4Near.lean",
+      "bytes": 9627,
+      "sha256": "984ff526dc44dd6986a4847d8485785e0b074734de48a199d5688b915b2e806b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4Quad.lean",
+      "bytes": 5395,
+      "sha256": "f9ea17969253a1e8103fcb6097a114cb8ee522874890b527de45895eedade197"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4aAngular.lean",
+      "bytes": 8888,
+      "sha256": "998df6c3b7e4e4dfcee0a2f1daa773719fef12536bfc92f5733836126ec0999a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4aArch.lean",
+      "bytes": 11981,
+      "sha256": "df113ac78adaaf092eec2345b87e7727175feeec34941334f2cf292a138f8cb0"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4aBasic.lean",
+      "bytes": 7116,
+      "sha256": "28f27a1c168b9614665575ab1957b19b54f4fb2bfb524f3233bd53e2d212ba4e"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4aEndpoint.lean",
+      "bytes": 11050,
+      "sha256": "5013ae6519557e04c4d1f3413421ba58e3a55f735fe97daf32d0748ef24e8b87"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4aOmega.lean",
+      "bytes": 9237,
+      "sha256": "283772bffe054dc383e332a4387679c78a764e04237f885f169656cc33d37d6a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4bAxis.lean",
+      "bytes": 7163,
+      "sha256": "30bf76a148d1e498ea53b05f8b6710f51c4aa822a85a7295c1160f38f8d6c8c5"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4bChecks.lean",
+      "bytes": 9815,
+      "sha256": "df6c169488f47e32d659eee82caeeb57ca6a13154713ec9ad4cfaf225300c6f3"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4bContactDeriv.lean",
+      "bytes": 25479,
+      "sha256": "3ec91d142a68847839d2f5cfe54295e36b3e384212372012eeee3db3b9d36d8a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec4bLocal.lean",
+      "bytes": 8402,
+      "sha256": "b37348f25dad10dd612aa882eb24c7ad571148c5a444dcb403cadf05adb2ccef"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec5Eq58.lean",
+      "bytes": 5683,
+      "sha256": "8fcd5c4f149f3f2aadc42a9cc749a31d1359f0aa7b930deb8d871d966ce62156"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec5GradPhi.lean",
+      "bytes": 7400,
+      "sha256": "4b4917ee6ca5d7740ec90f7fa8c549753f89f5a99608c03af5e62e237f8e7197"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec5Lambda.lean",
+      "bytes": 1819,
+      "sha256": "b48010b5bffe15370c655fa9b86510787f85d6ca2e9efc72b77fd384f58f4b0b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Sec5ReVbar.lean",
+      "bytes": 4719,
+      "sha256": "b776218e27137a7279eee40efc79bd28e3fc68b8afa4ec0acb7c26a5f8cc0c4a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SectorGK.lean",
+      "bytes": 38875,
+      "sha256": "a68a3f025011736d75da3daba54753c86e70a44936822d201cbad2cacbb6ddd6"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SectorLocal.lean",
+      "bytes": 18252,
+      "sha256": "cc7e2e3c16c48a73454b5debbeb5210b2281f574dc73005b958dce3c3f1bb839"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Select.lean",
+      "bytes": 17215,
+      "sha256": "ec572b2624c9c35e496f5fc7cb5f08db82ecff7c099efb205ada63c814a63733"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SharpA2.lean",
+      "bytes": 21415,
+      "sha256": "1499cc8d7d3464bf0bb4bad21a5c0a646b1862276a0985c9fd7c87648cf65438"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SharpA3.lean",
+      "bytes": 7195,
+      "sha256": "38abd21c0cc8fe68e20f9cd3e8dc859dd8f4954cd8d89c29b22725e4b7b867d6"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SharpA3Calculus.lean",
+      "bytes": 3987,
+      "sha256": "c02bd71a5ea61a7fbf683eafc934e80c9d0919205242895589f9e4dcba62dd90"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SharpA3Final.lean",
+      "bytes": 1431,
+      "sha256": "59cedc28147e264347ef76a77d2b850df8148ee305d6ff91b943350f85cfcac5"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SliceO23.lean",
+      "bytes": 2709,
+      "sha256": "5918c5e92d3d9694fe8a0811da460d44754db24316226d8f1c6cae8e55e3e5f8"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/StripAnalytic.lean",
+      "bytes": 9189,
+      "sha256": "387943df12a5f5dbfe4686d54ff2c9cec20eba7205cdbaae4751e2c2cb8fb809"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/StripAssembly.lean",
+      "bytes": 2064,
+      "sha256": "8d4b8050a750228e53e7e10528ac2072acf0f5cfa0d728c6ed928d52303caf67"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/StripCorner.lean",
+      "bytes": 997,
+      "sha256": "682029cd138c347a671d00118b7ff9226edd122ebebd856f61bc7420cf9f929d"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/StripCornerPos.lean",
+      "bytes": 3767,
+      "sha256": "0e4cc82d6c2ec8715edacc527cd7a1d91bc3e3323e56ed79d9a9afdec5395e39"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/StripCriterion.lean",
+      "bytes": 1459,
+      "sha256": "417e16b51373c3d79dda08419abed79204b3be7c896737ca8d26237749705d60"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/StripExtras.lean",
+      "bytes": 2012,
+      "sha256": "135ef41bbc9a0b46b02a0270af3cd13e1698a621906c9910b5c6a16dce936c80"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/StripInvolution.lean",
+      "bytes": 12527,
+      "sha256": "7701364f7f708ecd693a0a811261b071362163d2a1dd9fccf63f1be68b445ed9"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/StripLeaves.lean",
+      "bytes": 14058,
+      "sha256": "a303257ae07f066521fcd7acca77946dd3ab60c74f8ca0b592a367f15c3b465d"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/StripMinimum.lean",
+      "bytes": 9985,
+      "sha256": "4b6a02965f80111a0ce2cb54c9ffc236a72ab1e6adcd0438581afce07ba1076a"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SubharmonicBasic.lean",
+      "bytes": 2882,
+      "sha256": "481c140fdfacbba84d5d4e43be271d5541531c99a11a4e392543781b2bc7b698"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/SymmetricTaylor.lean",
+      "bytes": 2984,
+      "sha256": "689ed458d44e6dabc02c673bab0b03e61d8accbd6e44b58e8d8a22ffcc9e96b9"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/TheoremC1.lean",
+      "bytes": 4553,
+      "sha256": "a4e6fcf2c5c2c78024414bceed154beae51f157cafabef891a34adbe0c5a2e74"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/TheoremCstar.lean",
+      "bytes": 5247,
+      "sha256": "0cec671e074c03c720c0b127d4ec7ce7848e1c34b6a60d52de79b10d25f25034"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/TheoremCstarFinal.lean",
+      "bytes": 1199,
+      "sha256": "7d6ac914292367963186e0e16897f7e5de770a1dcde53bff5a394fcf032f7501"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/TheoremR.lean",
+      "bytes": 5579,
+      "sha256": "3b395f56bcc6cd9aa5fed2e69e3e8a9f2fc1db954c33dab458215d7bec913f5d"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/TheoremRIf.lean",
+      "bytes": 11313,
+      "sha256": "1ce4eeedbdb37bcbedb11983e1ba31f9eb833be15df7044786638203cfe45a0c"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ThmBa.lean",
+      "bytes": 6968,
+      "sha256": "fa8aa541d96df03bf80306c4da4a212678ee7cf08a2bb7c1dbdd2d46189088a1"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ThmBb.lean",
+      "bytes": 3831,
+      "sha256": "da342d0a5c53b506ef0db1d0c2b68c261d7ea5eac08983df484dc188280bbd96"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ThmClass.lean",
+      "bytes": 4199,
+      "sha256": "6733b1b5af01f6d5f6640441535997cea670cde4d3548983d7a7842213094c17"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ThresholdAlgebra.lean",
+      "bytes": 3914,
+      "sha256": "7b684401ba676e904375e0cc20c7739501da6a68a8dd86b8d19f1a2e7f893145"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/ThresholdGammaLinks.lean",
+      "bytes": 1447,
+      "sha256": "8249f3bc4954f17e46ebbc4da5685037eb4befb26db6e9ab831d508a1dfedf0b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/TrigContGK.lean",
+      "bytes": 9316,
+      "sha256": "aa53ca2610e2cb174d5b40de08e65ffddcba45253a007a69778f585f8de79add"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/TrigDistribution.lean",
+      "bytes": 28415,
+      "sha256": "96f8d8cfe54dceb0f0f42dc808e1256b250d46507624ff771f5c576db743759b"
+    },
+    {
+      "path": "lean/GKSharp/Proofs/Window.lean",
+      "bytes": 12415,
+      "sha256": "664bbb402854081d86b8963540cc84c574f51a16075147901432df58fa7bd89d"
+    },
+    {
+      "path": "lean/GKSharp.lean",
+      "bytes": 122,
+      "sha256": "16d6ed42463a97691ef2a1332d6dafd98d34fe7ceb1edfaa0faa52d9577e4be5"
+    },
+    {
+      "path": "lean/OPEN_ROWS.txt",
+      "bytes": 331,
+      "sha256": "748ab1078d713926f1a611a2d83e625153d8104702de6950ed9a776e4799f184"
+    },
+    {
+      "path": "lean/README.md",
+      "bytes": 1024,
+      "sha256": "8f4fd7d0c09b2bea1ca4a1f1e370fd04bf51ce5653d199737baf0214d5347b7e"
+    },
+    {
+      "path": "lean/check.sh",
+      "bytes": 268,
+      "sha256": "f1ae974bdcaaa1ba315a5961a7effde527c900063e497dbfd7789a703ef25f19"
+    },
+    {
+      "path": "lean/lake-manifest.json",
+      "bytes": 3133,
+      "sha256": "9c5a085f417e098ebb94d19b18b63bd75e8cdb0d36f8c89bb1cb843c12739b78"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "bytes": 427,
+      "sha256": "8f8ad7ee6ec1d453aef5166bf1231fbceebaf3da29ec730ba31c70d4f1e2c9a9"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "bytes": 25,
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    {
+      "path": "lean/scripts/audit.py",
+      "bytes": 16202,
+      "sha256": "2598f36bcd2c09f55b90c4036175c6f406d881c976f7082042325d9594d2c307"
+    },
+    {
+      "path": "lean/scripts/audit_checks.lean.inc",
+      "bytes": 2341,
+      "sha256": "3de30b836d2293940f780049f666bf17775139101b5075f1a4e0f9c197eefd0d"
+    },
+    {
+      "path": "lean/scripts/check.sh",
+      "bytes": 7563,
+      "sha256": "ea4a6de42a4d7caeebc2672c3f0fb6d0295cf6c0938747ef325c04ca72f33643"
+    },
+    {
+      "path": "lean/scripts/ci_check.sh",
+      "bytes": 230,
+      "sha256": "3a9c6e2f6f75aef6873ccc27c017c3167668262d45921adf0c3512f23ed22c20"
+    },
+    {
+      "path": "lean/scripts/cited_inputs.json",
+      "bytes": 2498,
+      "sha256": "f6b9c9159437d28127f3c00f8e4644132daf36eaada6a5384ac9eb43b8918ec7"
+    },
+    {
+      "path": "lean/scripts/final_gate.py",
+      "bytes": 6234,
+      "sha256": "dc2d6f3b7bf8e31f8df4578edbb155b01b4c427d69997bbfc127d2d83b617fc2"
+    },
+    {
+      "path": "lean/scripts/kernel_replay.sh",
+      "bytes": 30252,
+      "sha256": "8521f98097413f449da793bccfcb0ac6ef62b5b2f6a06ef27753d28e2fff29be"
+    },
+    {
+      "path": "lean/scripts/test_kernel_replay.py",
+      "bytes": 5696,
+      "sha256": "d29de215705293a6afa90ac9538f8c53f46126e9ca1f71085f0813e7b29a8269"
+    },
+    {
+      "path": "paper/calculation_certificates.tex",
       "bytes": 4919,
       "sha256": "88eca3ff202c3e7b77d7ddbc90ba0625b1c61cf1fd3bb0f8868cdf3f768fcf36"
     },
     {
-      "file": "paper/endpoint_estimate.tex",
+      "path": "paper/endpoint_estimate.tex",
       "bytes": 3210,
       "sha256": "ea832ad2a5fce383b3acfc802c2c356dfd5c0626f788a52af954fbb33faed604"
     },
     {
-      "file": "paper/fig_disk.tex",
+      "path": "paper/fig_disk.tex",
       "bytes": 2140,
       "sha256": "dd3917e5047bc06e39a9ed04e683a890bfb27ebfeca7c6327e2dbe21db4234ac"
     },
     {
-      "file": "paper/fig_obstacle.tex",
+      "path": "paper/fig_obstacle.tex",
       "bytes": 79159,
       "sha256": "111f58006e539bf6d75ef7b76a1a1f60b5d01f9e3e2d4f3dbefdcec88f1afefa"
     },
     {
-      "file": "paper/fig_regions.tex",
+      "path": "paper/fig_regions.tex",
       "bytes": 9096,
       "sha256": "9ca568000e6c632735a2fb9f5ea9ed7beb786abc7917b56d05afe0cacbd7f379"
     },
     {
-      "file": "paper/fig_regions_pair.tex",
+      "path": "paper/fig_regions_pair.tex",
       "bytes": 9961,
       "sha256": "293535e5c876414a5bf6e959a351b8277c70048adefd8c9bc5d2eceed4e985b6"
     },
     {
-      "file": "paper/gohberg_krupnik_sharpness_short_v4.11.pdf",
+      "path": "paper/gohberg_krupnik_sharpness_short_v4.11.pdf",
       "bytes": 754384,
       "sha256": "3632fd9f99c3e39b23be4ebd8a99455ee88945335e673992e5d83cb3febd2366"
     },
     {
-      "file": "paper/gohberg_krupnik_sharpness_short_v4.11.tex",
+      "path": "paper/gohberg_krupnik_sharpness_short_v4.11.tex",
       "bytes": 31686,
       "sha256": "98b9e120f11a31376d6c3888f189aeefe0ac9c215db1f9980f19b65a3c355817"
     },
     {
-      "file": "paper/norm_correspondence.tex",
+      "path": "paper/gohberg_krupnik_sharpness_short_v5.pdf",
+      "bytes": 760349,
+      "sha256": "3c52870ae2d7b83bf2e93d8ef24db39d908c595f0f03eeb7386ae80cff18a9c8"
+    },
+    {
+      "path": "paper/gohberg_krupnik_sharpness_short_v5.tex",
+      "bytes": 32770,
+      "sha256": "ad2bc8af91e557e8def99cb00c87d155e768b291c33dd1d20b7553e504251c54"
+    },
+    {
+      "path": "paper/norm_correspondence.tex",
       "bytes": 2907,
       "sha256": "04146a0fa5d3182f66ed5abd022711c3195c52b39e7f4ea0bd323a91d5c77afd"
     },
     {
-      "file": "paper/preamble.tex",
+      "path": "paper/preamble.tex",
       "bytes": 1015,
       "sha256": "62a406e3e20616e8a677892cecdd2613bbf856ae39da39053f371e3c2c5e6996"
     },
     {
-      "file": "paper/sec2_obstacle.tex",
+      "path": "paper/sec2_obstacle.tex",
       "bytes": 9957,
       "sha256": "dbef93849682fd6e026747683e73d1eea708143cbd93cffcd106370526520ee9"
     },
     {
-      "file": "paper/sec3_nonreal.tex",
+      "path": "paper/sec3_nonreal.tex",
       "bytes": 6236,
       "sha256": "bb3845db0d2831caed2e3004df13880c1f855af1c7b87f3f1d1f61692bd4ca6e"
     },
     {
-      "file": "paper/sec4a_criterion.tex",
+      "path": "paper/sec4a_criterion.tex",
       "bytes": 9452,
       "sha256": "ef65f5b1afe74a97ca6a1ec48a99558d5cb701688a995c2f7c789e818690e996"
     },
     {
-      "file": "paper/sec4b_failure.tex",
+      "path": "paper/sec4b_failure.tex",
       "bytes": 13372,
       "sha256": "bbbed307109ded081d55b16b0d6d6c5c2591609c6708a1da11d2e7d636204518"
     },
     {
-      "file": "paper/sec5_sharp_inequality.tex",
+      "path": "paper/sec5_sharp_inequality.tex",
       "bytes": 12875,
       "sha256": "e2b32c04b9dcfb7d8cc086af80be5cfa23909fba046ee6e49bb4ca9520f35862"
     },
     {
-      "file": "paper/sec5d_monotone.tex",
+      "path": "paper/sec5d_monotone.tex",
       "bytes": 15971,
       "sha256": "fd59678f3c2adeea23fae4423980f6bc809c515ab168def842980c6b909c1070"
     },
     {
-      "file": "paper/sec5e_cstar.tex",
+      "path": "paper/sec5e_cstar.tex",
       "bytes": 2887,
       "sha256": "72f0c729968945e73c7c1552b9dd11e05ffef084b555b76f0f9fff4ddb711465"
     },
     {
-      "file": "paper/sec5f_strip.tex",
+      "path": "paper/sec5f_strip.tex",
       "bytes": 6548,
       "sha256": "3e6e1c98eddae0001299748c153e9538309347cb7b1a56e1b0cc84b0ee0faf51"
+    },
+    {
+      "path": "timestamps/v4.11/SHA256SUMS.txt",
+      "bytes": 32986,
+      "sha256": "728b759d5f8cd09c96beb56e1065817da9ad2e589968f1d1987b6e76d7bc97fa"
+    },
+    {
+      "path": "timestamps/v4.11/SHA256SUMS.txt.ots",
+      "bytes": 2983,
+      "sha256": "7c09c4ddcfd99ba918c3630fd73203bb0baf621ce4cc8dd6217df92392b6ae95"
+    },
+    {
+      "path": "timestamps/v4.11/SHA256SUMS.txt.tsr",
+      "bytes": 6007,
+      "sha256": "b0d2f17e6325cf73fbafea2f79a2d7082f1d337d328861039ed97faec33d80d3"
+    },
+    {
+      "path": "timestamps/v4.11/TIMESTAMP_PROOF.md",
+      "bytes": 42576,
+      "sha256": "8483ba515f2244a6d4d82319b70d709884a1d191b6d0653304c1c8ca5a5840fe"
+    },
+    {
+      "path": "timestamps/v4.11/TIMESTAMP_PROOF.txt",
+      "bytes": 40683,
+      "sha256": "cc55da9cecf71458967fa701d682972176c239d50180c71232e8ff60fd1abafc"
+    },
+    {
+      "path": "timestamps/v4.11/gohberg_krupnik_sharpness_short_v4.11.pdf.ots",
+      "bytes": 2983,
+      "sha256": "1d210dbc8985f694215f42ddf20d6153073b2f92111145ff0b5da1a12b75eaaf"
+    },
+    {
+      "path": "timestamps/v4.11/gohberg_krupnik_sharpness_short_v4.11.pdf.tsr",
+      "bytes": 6006,
+      "sha256": "b75c3083bb2c2a74060ab6fe2fd0278c5d22f359ce3728985d7080df5cccefe7"
     }
   ]
 }
