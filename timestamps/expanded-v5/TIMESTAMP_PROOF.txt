@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-22 20:50:02 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: ee5f133e367377a16376fd947b7c4a2608e01ae7e83cbfeb0fd71ec743ba7ca0
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-22 20:50:00 UTC (signed by DigiCert, serial 0x88FE8112A6644F950C35B920DA354F02; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-22 20:50 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981229 at 2026-12-22 21:34:03 UTC (block hash 000000000000000000013401ed400639473660f8a0b69121b1cd2b0e0f4b7349; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 ee5f133e367377a16376fd947b7c4a2608e01ae7e83cbfeb0fd71ec743ba7ca0) at 2026-12-22 20:50:00 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): gohberg_krupnik_sharpness_miscellanea_v5.pdf.tsr certifies gohberg_krupnik_sharpness_miscellanea_v5.pdf (SHA-256 73d28e73657e6743c3442f817b443f5ccc1f0e2ec9f9874b914c0da5826736c7) at 2026-12-22 20:50:00 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 ee5f133e367377a16376fd947b7c4a2608e01ae7e83cbfeb0fd71ec743ba7ca0) — Pending Bitcoin confirmation — submitted 2026-12-22 20:50 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): gohberg_krupnik_sharpness_miscellanea_v5.pdf.ots certifies gohberg_krupnik_sharpness_miscellanea_v5.pdf (SHA-256 73d28e73657e6743c3442f817b443f5ccc1f0e2ec9f9874b914c0da5826736c7) — Pending Bitcoin confirmation — submitted 2026-12-22 20:50 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 ee5f133e367377a16376fd947b7c4a2608e01ae7e83cbfeb0fd71ec743ba7ca0) — Confirmed in Bitcoin block #981229 at 2026-12-22 21:34:03 UTC (block 000000000000000000013401ed400639473660f8a0b69121b1cd2b0e0f4b7349).
+- OpenTimestamps (.ots): gohberg_krupnik_sharpness_miscellanea_v5.pdf.ots certifies gohberg_krupnik_sharpness_miscellanea_v5.pdf (SHA-256 73d28e73657e6743c3442f817b443f5ccc1f0e2ec9f9874b914c0da5826736c7) — Confirmed in Bitcoin block #981229 at 2026-12-22 21:34:03 UTC (block 000000000000000000013401ed400639473660f8a0b69121b1cd2b0e0f4b7349).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
